@@ -1,0 +1,31 @@
+\doxysection{Users\+Manager.\+cpp}
+\hypertarget{UsersManager_8cpp_source}{}\label{UsersManager_8cpp_source}\mbox{\hyperlink{UsersManager_8cpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{UsersManager_8h}{UsersManager.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00002}00002\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Doctor_8h}{Doctor.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00003}00003\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Patient_8h}{Patient.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00004}00004\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Admin_8h}{Admin.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00005}00005\ }
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00006}00006\ \textcolor{comment}{//\ Inicializar\ el\ mapa\ estático}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00007}00007\ std::map<std::string,\ std::shared\_ptr<Users>>\ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{UsersManager::usersTypes}};}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00008}00008\ }
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00009}00009\ \textcolor{comment}{//\ Inicializar\ prototipos}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00010}\mbox{\hyperlink{classUsersManager_a05b936ed1ed6260b98d14903e4852d68}{00010}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classUsersManager_a05b936ed1ed6260b98d14903e4852d68}{UsersManager::startPrototypes}}(sqlite3*\ db)\ \{}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00011}00011\ \ \ \ \ \textcolor{comment}{//\ IMPORTANTE:\ Guardamos\ la\ conexión\ a\ BD\ en\ los\ prototipos}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00012}00012\ \ \ \ \ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}}[\textcolor{stringliteral}{"{}doctor"{}}]\ =\ std::make\_shared<Doctor>(0,\ \textcolor{stringliteral}{"{}"{}},\ db);\ \textcolor{comment}{//\ prototipos\ vacíos}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00013}00013\ \ \ \ \ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}}[\textcolor{stringliteral}{"{}patient"{}}]\ =\ std::make\_shared<Patient>(0,\ \textcolor{stringliteral}{"{}"{}},\ db);}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00014}00014\ \ \ \ \ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}}[\textcolor{stringliteral}{"{}admin"{}}]\ =\ std::make\_shared<Admin>(0,\ \textcolor{stringliteral}{"{}"{}},\ db);}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00015}00015\ \}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00017}\mbox{\hyperlink{classUsersManager_a36d738d872a9f1d0a7f3892c97104631}{00017}}\ std::shared\_ptr<Users>\ \mbox{\hyperlink{classUsersManager_a36d738d872a9f1d0a7f3892c97104631}{UsersManager::makeUsers}}(\textcolor{keyword}{const}\ std::string\&\ role,\ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ password)\{}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00018}00018\ \ \ \ \ \textcolor{comment}{/*}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00019}00019\ \textcolor{comment}{\ \ \ \ auto\ it\ =\ usersTypes.find(role);}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00020}00020\ \textcolor{comment}{\ \ \ \ if\ (it\ !=\ usersTypes.end())\{}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00021}00021\ \textcolor{comment}{\ \ \ \ \ \ \ \ return\ it-\/>second-\/>clone(id,\ password);}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00022}00022\ \textcolor{comment}{\ \ \ \ \}}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00023}00023\ \textcolor{comment}{\ \ \ \ return\ nullptr;}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00024}00024\ \textcolor{comment}{\ \ \ \ */}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00025}00025\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}}.at(role)-\/>clone(\textcolor{keywordtype}{id},\ password);}
+\DoxyCodeLine{\Hypertarget{UsersManager_8cpp_source_l00026}00026\ \}}
+
+\end{DoxyCode}

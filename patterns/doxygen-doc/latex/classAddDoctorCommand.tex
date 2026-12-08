@@ -1,0 +1,112 @@
+\doxysection{Add\+Doctor\+Command Class Reference}
+\hypertarget{classAddDoctorCommand}{}\label{classAddDoctorCommand}\index{AddDoctorCommand@{AddDoctorCommand}}
+
+
+{\ttfamily \#include $<$Add\+Doctor\+Command.\+h$>$}
+
+
+
+Inheritance diagram for Add\+Doctor\+Command\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=210pt]{classAddDoctorCommand__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Add\+Doctor\+Command\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{classAddDoctorCommand__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAddDoctorCommand_a5c91e274411219c0e592bf70cdb6a7b2}{Add\+Doctor\+Command}} (\mbox{\hyperlink{classAdmin}{Admin}} \texorpdfstring{$\ast$}{*}adm)
+\item 
+void \mbox{\hyperlink{classAddDoctorCommand_add7ae30483c2a269f26e571cdfc225ac}{execute}} () override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classCommand}{Command}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCommand_a83ec1e2b449412901a24b920d4baf3e9}{Command}} (\mbox{\hyperlink{classAdmin}{Admin}} \texorpdfstring{$\ast$}{*}adm)
+\item 
+virtual \mbox{\hyperlink{classCommand_aa545a53d35818f9efb936daf3fa16c61}{\texorpdfstring{$\sim$}{\string~}\+Command}} ()=default
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{classCommand}{Command}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAdmin}{Admin}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classCommand_a84266f1bbe5db9fbd1c4be4e6472aa30}{admin}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{AddDoctorCommand_8h_source_l00008}{8}} of file \mbox{\hyperlink{AddDoctorCommand_8h_source}{Add\+Doctor\+Command.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classAddDoctorCommand_a5c91e274411219c0e592bf70cdb6a7b2}\label{classAddDoctorCommand_a5c91e274411219c0e592bf70cdb6a7b2} 
+\index{AddDoctorCommand@{AddDoctorCommand}!AddDoctorCommand@{AddDoctorCommand}}
+\index{AddDoctorCommand@{AddDoctorCommand}!AddDoctorCommand@{AddDoctorCommand}}
+\doxysubsubsection{\texorpdfstring{AddDoctorCommand()}{AddDoctorCommand()}}
+{\footnotesize\ttfamily Add\+Doctor\+Command\+::\+Add\+Doctor\+Command (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classAdmin}{Admin}} \texorpdfstring{$\ast$}{*}}]{adm }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line \mbox{\hyperlink{AddDoctorCommand_8h_source_l00010}{10}} of file \mbox{\hyperlink{AddDoctorCommand_8h_source}{Add\+Doctor\+Command.\+h}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00010\ :\ \mbox{\hyperlink{classCommand}{Command}}\ (adm)\{\}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classAddDoctorCommand_add7ae30483c2a269f26e571cdfc225ac}\label{classAddDoctorCommand_add7ae30483c2a269f26e571cdfc225ac} 
+\index{AddDoctorCommand@{AddDoctorCommand}!execute@{execute}}
+\index{execute@{execute}!AddDoctorCommand@{AddDoctorCommand}}
+\doxysubsubsection{\texorpdfstring{execute()}{execute()}}
+{\footnotesize\ttfamily void Add\+Doctor\+Command\+::execute (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classCommand_a6fd7d9bd8df8bfc881e4d6c7cd1878b7}{Command}}.
+
+
+
+Definition at line \mbox{\hyperlink{AddDoctorCommand_8h_source_l00011}{11}} of file \mbox{\hyperlink{AddDoctorCommand_8h_source}{Add\+Doctor\+Command.\+h}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classCommand_a84266f1bbe5db9fbd1c4be4e6472aa30}{admin}}-\/>\mbox{\hyperlink{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0}{addDoctor}}();}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0}{Admin\+::add\+Doctor()}}, and \mbox{\hyperlink{classCommand_a84266f1bbe5db9fbd1c4be4e6472aa30}{Command\+::admin}}.
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classAddDoctorCommand_add7ae30483c2a269f26e571cdfc225ac_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{AddDoctorCommand_8h}{Add\+Doctor\+Command.\+h}}\end{DoxyCompactItemize}

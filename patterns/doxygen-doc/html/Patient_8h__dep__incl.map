@@ -1,0 +1,24 @@
+<map id="Patient.h" name="Patient.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="613,5,692,31"/>
+<area shape="rect" id="Node000002" href="$Patient_8cpp.html" title=" " alt="" coords="453,79,548,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="617,39,527,81,524,76,615,34"/>
+<area shape="rect" id="Node000003" href="$System_8h.html" title="Declaración de la clase System, que se encarga de gestionar el flujo principal del sistema hospitalar..." alt="" coords="573,79,655,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="642,44,623,80,618,77,637,42"/>
+<area shape="rect" id="Node000009" href="$main_8cpp.html" title=" " alt="" coords="771,152,854,177"/>
+<area shape="poly" id="edge12_Node000001_Node000009" title=" " alt="" coords="669,40,692,71,721,102,757,129,791,150,789,154,754,133,718,106,688,75,665,44"/>
+<area shape="rect" id="Node000010" href="$UsersManager_8cpp.html" title=" " alt="" coords="731,79,873,104"/>
+<area shape="poly" id="edge11_Node000001_Node000010" title=" " alt="" coords="690,34,779,76,776,81,688,39"/>
+<area shape="rect" id="Node000004" href="$AddDoctorCommand_8h.html" title=" " alt="" coords="5,152,175,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="559,107,175,156,175,150,558,101"/>
+<area shape="rect" id="Node000006" href="$HospitalScheduleCommand_8h.html" title=" " alt="" coords="199,152,413,177"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="560,108,356,155,355,149,559,103"/>
+<area shape="rect" id="Node000007" href="$ShowDoctorsCommand_8h.html" title=" " alt="" coords="438,152,625,177"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="592,115,547,154,543,150,589,111"/>
+<area shape="rect" id="Node000008" href="$System_8cpp.html" title=" " alt="" coords="649,152,747,177"/>
+<area shape="poly" id="edge9_Node000003_Node000008" title=" " alt="" coords="640,111,686,150,683,154,636,115"/>
+<area shape="poly" id="edge10_Node000003_Node000009" title=" " alt="" coords="660,106,781,149,779,154,658,111"/>
+<area shape="rect" id="Node000005" href="$Admin_8cpp.html" title=" " alt="" coords="261,225,351,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="139,179,272,223,270,228,137,184"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="309,191,309,225,303,225,303,191"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="483,184,343,228,342,223,481,179"/>
+</map>

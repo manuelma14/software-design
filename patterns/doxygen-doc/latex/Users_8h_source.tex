@@ -1,0 +1,41 @@
+\doxysection{Users.\+h}
+\hypertarget{Users_8h_source}{}\label{Users_8h_source}\mbox{\hyperlink{Users_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ USERS\_H}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ USERS\_H}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00007}\mbox{\hyperlink{structContactData}{00007}}\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structContactData}{ContactData}}\ \{}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00008}\mbox{\hyperlink{structContactData_ab5decaede6e6eb52efd0256be94cb324}{00008}}\ \ \ \ \ std::string\ \mbox{\hyperlink{structContactData_ab5decaede6e6eb52efd0256be94cb324}{name}};}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00009}\mbox{\hyperlink{structContactData_a74892f349cf4a3c9e2bf8b45077e88e7}{00009}}\ \ \ \ \ std::string\ \mbox{\hyperlink{structContactData_a74892f349cf4a3c9e2bf8b45077e88e7}{email}};}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00010}\mbox{\hyperlink{structContactData_a794bc508f5c4b20c8ea8320760434885}{00010}}\ \ \ \ \ std::string\ \mbox{\hyperlink{structContactData_a794bc508f5c4b20c8ea8320760434885}{birthDate}};}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00011}00011\ \};}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00013}\mbox{\hyperlink{classUsers}{00013}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classUsers}{Users}}\ \{}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00014}00014\ \ \ \ \ \textcolor{keyword}{protected}:}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00015}\mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{00015}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}};}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00016}\mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{00016}}\ \ \ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}};}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00017}00017\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00018}\mbox{\hyperlink{classUsers_adb64134edd86abefc1e6cac04d78df03}{00018}}\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{structContactData}{ContactData}}\ \mbox{\hyperlink{classUsers_adb64134edd86abefc1e6cac04d78df03}{data}};}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00019}00019\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00020}00020\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classUsers}{Users}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}});}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00021}\mbox{\hyperlink{classUsers_a33ff9aadcaef989bf3c8570358f791f6}{00021}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{virtual}\ \mbox{\hyperlink{classUsers_a33ff9aadcaef989bf3c8570358f791f6}{\string~Users}}();}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00022}00022\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classUsers_a89125317b70d49621ca16d6e8d8f1568}{getId}}();}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00023}00023\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Polimorfismo}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00024}\mbox{\hyperlink{classUsers_a344e31848eda421a0e30ad7cf74b9be9}{00024}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classUsers_a344e31848eda421a0e30ad7cf74b9be9}{run}}()\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00025}\mbox{\hyperlink{classUsers_adcdc893f844f37e1e9f900cca113f91a}{00025}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{virtual}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classUsers_adcdc893f844f37e1e9f900cca113f91a}{showMenu}}()\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00026}\mbox{\hyperlink{classUsers_abe811b82208d664e092da2206f447e17}{00026}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{virtual}\ std::string\ \mbox{\hyperlink{classUsers_abe811b82208d664e092da2206f447e17}{getRole}}()\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00027}00027\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ PATRÓN\ PROTOTYPE\ -\/-\/-\/-\/}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00028}\mbox{\hyperlink{classUsers_ad2876fc5768a4ea27a17b6472af14913}{00028}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{virtual}\ std::shared\_ptr<Users>\ \mbox{\hyperlink{classUsers_ad2876fc5768a4ea27a17b6472af14913}{clone}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}})\ \textcolor{keyword}{const}\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00029}00029\ }
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00030}00030\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ setters:}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00031}\mbox{\hyperlink{classUsers_acf7169ce944cb468a985ee9a8208682c}{00031}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classUsers_acf7169ce944cb468a985ee9a8208682c}{setId}}(\textcolor{keywordtype}{int}\ newId)\{\ \textcolor{keywordtype}{id}\ =\ newId;\ \}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00032}\mbox{\hyperlink{classUsers_a2585872059094b69a9a1fe0b411435e7}{00032}}\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classUsers_a2585872059094b69a9a1fe0b411435e7}{setPassword}}(\textcolor{keyword}{const}\ std::string\&\ newPassword)\{\ \mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}}\ =\ newPassword;\ \}}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00034}00034\ \};}
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00035}00035\ }
+\DoxyCodeLine{\Hypertarget{Users_8h_source_l00036}00036\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

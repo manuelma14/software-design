@@ -1,0 +1,88 @@
+\doxysection{Patient.\+cpp}
+\hypertarget{Patient_8cpp_source}{}\label{Patient_8cpp_source}\mbox{\hyperlink{Patient_8cpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Patient_8h}{Patient.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00002}00002\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00004}00004\ \textcolor{comment}{//\ constructor}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00005}\mbox{\hyperlink{classPatient_afa3ee9cd0a1ecd186dc3080e8c89a0f7}{00005}}\ \mbox{\hyperlink{classPatient_afa3ee9cd0a1ecd186dc3080e8c89a0f7}{Patient::Patient}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ password,\ sqlite3*\ db)\ :\ \mbox{\hyperlink{classUsers}{Users}}(id,\ password),\ db(db),\ rc(0),\ option(0)\ \{\}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00006}00006\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00007}\mbox{\hyperlink{classPatient_ae66bdad0de1e4928cd36249cbd843e22}{00007}}\ std::shared\_ptr<Users>\ \mbox{\hyperlink{classPatient_ae66bdad0de1e4928cd36249cbd843e22}{Patient::clone}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ password)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00008}00008\ \ \ \ \ \textcolor{keywordflow}{return}\ std::make\_shared<Patient>(\textcolor{keywordtype}{id},\ \mbox{\hyperlink{classPatient_a9cc05cbc4b16e2b38128a660c4390971}{password}},\ this-\/>\mbox{\hyperlink{classPatient_a687635171319711cbe893a7b5520ea13}{db}});}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00009}00009\ \}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00011}\mbox{\hyperlink{classPatient_a15108c2675c15205cb1c5a69679546e8}{00011}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a15108c2675c15205cb1c5a69679546e8}{Patient::run}}()\{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00012}00012\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}}\ !=\ 3)\ \{\ \textcolor{comment}{//\ protección\ de\ la\ entrada}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00013}00013\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classPatient_a037305c60089fdfe1596ec046d32bd5a}{showMenu}}();\ \textcolor{comment}{//\ cout\ del\ menú}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00014}00014\ \ \ \ \ \ \ \ \ std::cin\ >>\ \mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}};\ \textcolor{comment}{//\ lectura\ por\ terminal}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00015}00015\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classPatient_a773ff9fa11dc2c7efa2cc651bdb15d63}{handleOption}}(\mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}});\ \textcolor{comment}{//\ llamada\ a\ la\ función\ que\ deriva\ a\ un\ switch\ para\ cada\ caso}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00016}00016\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00017}00017\ \}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00018}00018\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00019}\mbox{\hyperlink{classPatient_a037305c60089fdfe1596ec046d32bd5a}{00019}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a037305c60089fdfe1596ec046d32bd5a}{Patient::showMenu}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00020}00020\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00021}00021\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;209m"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00022}00022\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}MENÚ\ PACIENTE\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00023}00023\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Seleccione\ una\ opción:\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00024}00024\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}1.\ Solicitar\ cita\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00025}00025\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}2.\ Ver\ mis\ citas\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00026}00026\ \ \ \ \ \textcolor{comment}{//\ modificar/eliminar\ cita}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00027}00027\ \ \ \ \ \textcolor{comment}{//\ confirmar\ asistencia}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00028}00028\ \ \ \ \ \textcolor{comment}{//\ modificación\ datos\ personales}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00029}00029\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}3.\ Cerrar\ sesión\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00030}00030\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00031}00031\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00032}00032\ \}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00033}00033\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00034}\mbox{\hyperlink{classPatient_a773ff9fa11dc2c7efa2cc651bdb15d63}{00034}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a773ff9fa11dc2c7efa2cc651bdb15d63}{Patient::handleOption}}(\textcolor{keywordtype}{int}\ option)\ \{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00035}00035\ \ \ \ \ \textcolor{keywordflow}{switch}\ (\mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}})\ \{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00036}00036\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ requestAppointment();}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00038}00038\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Solicitando\ cita...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00040}00040\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00041}00041\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ showAppointments();}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Consultando\ historial\ de\ citas...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00044}00044\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00045}00045\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Cerrando\ sesión...\ Regresando\ al\ menú\ prinicipal\ \(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00046}00046\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00047}00047\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Opción\ no\ válida.\ Intente\ de\ nuevo.\(\backslash\)n"{}};\ \textcolor{comment}{//\ vuelve\ a\ derivar\ al\ menú\ y\ luego\ al\ cin}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00049}00049\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00050}00050\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00051}00051\ \}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00054}\mbox{\hyperlink{classPatient_ab27a57605f01e0774de87e7e8c0a9ad7}{00054}}\ std::string\ \mbox{\hyperlink{classPatient_ab27a57605f01e0774de87e7e8c0a9ad7}{Patient::getRole}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00055}00055\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}patient"{}};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00056}00056\ \}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00057}00057\ \textcolor{comment}{/*}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00058}00058\ \textcolor{comment}{Appointment\ Patient::requestAppointment()\ \{}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00059}00059\ \textcolor{comment}{\ \ \ \ std::cout\ <<\ "{}Solicitando\ cita...\(\backslash\)n"{};}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00060}00060\ \textcolor{comment}{\ \ \ \ return\ Appointment();}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00061}00061\ \textcolor{comment}{\ \ \ \ //\ deberá\ crear\ una\ nueva\ appointment\ con\ un\ puntero\ probablemente}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00062}00062\ \textcolor{comment}{\}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00063}00063\ \textcolor{comment}{*/}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00064}00064\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00065}\mbox{\hyperlink{classPatient_a0024a10d92239f7eb01af2ecb6ce2dfb}{00065}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a0024a10d92239f7eb01af2ecb6ce2dfb}{Patient::manageData}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00066}00066\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Gestionando\ datos\ del\ paciente...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00067}00067\ \ \ \ \ \textcolor{comment}{//\ getContactData();}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00068}00068\ \ \ \ \ \textcolor{comment}{//\ std::cout\ <<\ "{}Qué\ dato\ desea\ modificar:"{}\ ...}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00069}00069\ \}\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00070}00070\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00071}\mbox{\hyperlink{classPatient_af538c347c521bc086a318c05f8e80860}{00071}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_af538c347c521bc086a318c05f8e80860}{Patient::showAppointments}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00072}00072\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Consultando\ historial\ de\ citas...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00073}00073\ \}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00074}00074\ \textcolor{comment}{/*}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00075}00075\ \textcolor{comment}{Appointment\ Patient::modifyAppointment()\ \{}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00076}00076\ \textcolor{comment}{\ \ \ \ std::cout\ <<\ "{}Modificando\ cita...\(\backslash\)n"{};}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00077}00077\ \textcolor{comment}{\ \ \ \ return\ Appointment();}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00078}00078\ \textcolor{comment}{\}}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00079}00079\ \textcolor{comment}{*/}}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00080}00080\ }
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00081}\mbox{\hyperlink{classPatient_a48215cc43b7cddcfebf142ce989f2998}{00081}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a48215cc43b7cddcfebf142ce989f2998}{Patient::confirmAttendance}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00082}00082\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Confirmando\ asistencia...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Patient_8cpp_source_l00083}00083\ \}}
+
+\end{DoxyCode}

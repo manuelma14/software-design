@@ -1,0 +1,396 @@
+\doxysection{Assistant\+Robot Class Reference}
+\hypertarget{classAssistantRobot}{}\label{classAssistantRobot}\index{AssistantRobot@{AssistantRobot}}
+
+
+{\ttfamily \#include $<$Assistant\+Robot.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAssistantRobot_ab8a7abba0d39884e85f00ca5b1a97544}{Assistant\+Robot}} (int \mbox{\hyperlink{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}{id}}, std\+::string \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}, std\+::string \mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}})
+\item 
+std\+::string \mbox{\hyperlink{classAssistantRobot_aebb74d63a6cfb16766453016ac3b6cf4}{get\+Patient\+Id}} ()
+\item 
+std\+::string \mbox{\hyperlink{classAssistantRobot_a562c095257688397e7b0909a467b8d78}{get\+Appointment\+Id}} ()
+\item 
+void \mbox{\hyperlink{classAssistantRobot_a5df18ff16821464718a008694f157c30}{print\+Ticket}} ()
+\item 
+std\+::string \mbox{\hyperlink{classAssistantRobot_a92a1cf674c47b54a07dd3f3518552158}{get\+Status}} ()
+\item 
+int \mbox{\hyperlink{classAssistantRobot_afc75dc32cead5f62f13d0e0e432abf85}{get\+Id}} ()
+\item 
+std\+::string \mbox{\hyperlink{classAssistantRobot_a3de1e94b22d8d2697745e615e0aa86d1}{get\+Name}} ()
+\item 
+std\+::chrono\+::steady\+\_\+clock\+::time\+\_\+point \mbox{\hyperlink{classAssistantRobot_aa867482b4dbd12f32d4f257dfd17ccc9}{get\+Activity}} ()
+\item 
+void \mbox{\hyperlink{classAssistantRobot_a7bd3c04789c73809782d59caff124b56}{guide\+Patient}} (int seconds)
+\item 
+bool \mbox{\hyperlink{classAssistantRobot_a795c382eac8bef0e44ea0f35f78f28e1}{operator$<$}} (const \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \&other) const
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}{id}}
+\item 
+std\+::string \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}
+\item 
+std\+::string \mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}}
+\item 
+std\+::chrono\+::steady\+\_\+clock\+::time\+\_\+point \mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}}
+\item 
+std\+::mutex \mbox{\hyperlink{classAssistantRobot_a6fef8eb91a843f69bfd8ee10a9f126b5}{mtx}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classLIDARSensor}{LIDARSensor}} $>$ \mbox{\hyperlink{classAssistantRobot_aa0531defbed3551bbc4cbc3dbd577027}{robot\+LIDAR}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classLineSensor}{Line\+Sensor}} $>$ \mbox{\hyperlink{classAssistantRobot_a5dc1820edb9623a8f9643d1f4209c867}{robot\+Line}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classScreenActuator}{Screen\+Actuator}} $>$ \mbox{\hyperlink{classAssistantRobot_a3d8e38b0466bc863e44e90bb3caab4c5}{robot\+Screen}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classSpeakerActuator}{Speaker\+Actuator}} $>$ \mbox{\hyperlink{classAssistantRobot_ac56157a41ca9d8649dce0bf27d56d61a}{robot\+Speaker}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classUltrasonicSensor}{Ultrasonic\+Sensor}} $>$ \mbox{\hyperlink{classAssistantRobot_a2fea5f10f73c6fe025ab15e5b76a882f}{robot\+Ultrasonic}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Friends}
+\begin{DoxyCompactItemize}
+\item 
+std\+::ostream \& \mbox{\hyperlink{classAssistantRobot_af5d3516a7d216d272888bfd8e28e0572}{operator$<$$<$}} (std\+::ostream \&output, const \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \&robot)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00026}{26}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classAssistantRobot_ab8a7abba0d39884e85f00ca5b1a97544}\label{classAssistantRobot_ab8a7abba0d39884e85f00ca5b1a97544} 
+\index{AssistantRobot@{AssistantRobot}!AssistantRobot@{AssistantRobot}}
+\index{AssistantRobot@{AssistantRobot}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{AssistantRobot()}{AssistantRobot()}}
+{\footnotesize\ttfamily Assistant\+Robot\+::\+Assistant\+Robot (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{std\+::string}]{name,  }\item[{std\+::string}]{status }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00007}{7}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00008\ \ \ \ \ :\ \mbox{\hyperlink{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}{id}}(\textcolor{keywordtype}{id}),\ \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}(\mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}),\ \mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}}(\mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}})\ \{}
+\DoxyCodeLine{00009\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Robot\ asistente\ "{}}\ <<\ \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}\ <<\ \textcolor{stringliteral}{"{}\ creado\ con\ ID:\ "{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00010\ \ \ \ \ \mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}}\ =\ std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00011\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classAssistantRobot_aa867482b4dbd12f32d4f257dfd17ccc9}\label{classAssistantRobot_aa867482b4dbd12f32d4f257dfd17ccc9} 
+\index{AssistantRobot@{AssistantRobot}!getActivity@{getActivity}}
+\index{getActivity@{getActivity}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{getActivity()}{getActivity()}}
+{\footnotesize\ttfamily std\+::chrono\+::steady\+\_\+clock\+::time\+\_\+point Assistant\+Robot\+::get\+Activity (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00041}{41}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00042\ \ \ \ \ std::lock\_guard<std::mutex>\ lock(\mbox{\hyperlink{classAssistantRobot_a6fef8eb91a843f69bfd8ee10a9f126b5}{mtx}});}
+\DoxyCodeLine{00043\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}};}
+\DoxyCodeLine{00044\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAssistantRobot_a562c095257688397e7b0909a467b8d78}\label{classAssistantRobot_a562c095257688397e7b0909a467b8d78} 
+\index{AssistantRobot@{AssistantRobot}!getAppointmentId@{getAppointmentId}}
+\index{getAppointmentId@{getAppointmentId}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{getAppointmentId()}{getAppointmentId()}}
+{\footnotesize\ttfamily std\+::string Assistant\+Robot\+::get\+Appointment\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00020}{20}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00020\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00021\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Obteniendo\ ID\ de\ la\ cita...\(\backslash\)n"{}};}
+\DoxyCodeLine{00022\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}appointmentId"{}};}
+\DoxyCodeLine{00023\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAssistantRobot_afc75dc32cead5f62f13d0e0e432abf85}\label{classAssistantRobot_afc75dc32cead5f62f13d0e0e432abf85} 
+\index{AssistantRobot@{AssistantRobot}!getId@{getId}}
+\index{getId@{getId}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily int Assistant\+Robot\+::get\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00033}{33}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}{id}};}
+\DoxyCodeLine{00035\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAssistantRobot_a3de1e94b22d8d2697745e615e0aa86d1}\label{classAssistantRobot_a3de1e94b22d8d2697745e615e0aa86d1} 
+\index{AssistantRobot@{AssistantRobot}!getName@{getName}}
+\index{getName@{getName}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{getName()}{getName()}}
+{\footnotesize\ttfamily std\+::string Assistant\+Robot\+::get\+Name (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00037}{37}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}};}
+\DoxyCodeLine{00039\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAssistantRobot_aebb74d63a6cfb16766453016ac3b6cf4}\label{classAssistantRobot_aebb74d63a6cfb16766453016ac3b6cf4} 
+\index{AssistantRobot@{AssistantRobot}!getPatientId@{getPatientId}}
+\index{getPatientId@{getPatientId}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{getPatientId()}{getPatientId()}}
+{\footnotesize\ttfamily std\+::string Assistant\+Robot\+::get\+Patient\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00014}{14}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00014\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00015\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Obteniendo\ ID\ del\ paciente...\(\backslash\)n"{}};}
+\DoxyCodeLine{00016\ \ \ \ \ \textcolor{comment}{//\ getIdPaciente();}}
+\DoxyCodeLine{00017\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}idPaciente"{}};}
+\DoxyCodeLine{00018\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAssistantRobot_a92a1cf674c47b54a07dd3f3518552158}\label{classAssistantRobot_a92a1cf674c47b54a07dd3f3518552158} 
+\index{AssistantRobot@{AssistantRobot}!getStatus@{getStatus}}
+\index{getStatus@{getStatus}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{getStatus()}{getStatus()}}
+{\footnotesize\ttfamily std\+::string Assistant\+Robot\+::get\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00029}{29}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}};}
+\DoxyCodeLine{00031\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAssistantRobot_a7bd3c04789c73809782d59caff124b56}\label{classAssistantRobot_a7bd3c04789c73809782d59caff124b56} 
+\index{AssistantRobot@{AssistantRobot}!guidePatient@{guidePatient}}
+\index{guidePatient@{guidePatient}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{guidePatient()}{guidePatient()}}
+{\footnotesize\ttfamily void Assistant\+Robot\+::guide\+Patient (\begin{DoxyParamCaption}\item[{int}]{seconds }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00048}{48}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00049\ \ \ \ \ \textcolor{comment}{//\ hilo\ alternativo\ para\ no\ bloquear\ la\ función\ principal}}
+\DoxyCodeLine{00050\ \ \ \ \ \textcolor{comment}{//\ para\ que\ aparezca\ el\ acompañamiento\ antes\ del\ menú,\ usaremos\ el\ rojo\ por\ claridad\ visual\ para\ diferenciar\ estos\ mensajes\ del\ hilo\ principal}}
+\DoxyCodeLine{00051\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;196m"{}}\ <<\ \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}\ <<\ \textcolor{stringliteral}{"{}["{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}]\ acompañando\ por\ "{}}\ <<\ seconds\ <<\ \textcolor{stringliteral}{"{}\ segundos"{}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00052\ \ \ \ \ std::thread([\textcolor{keyword}{this},\ seconds]()\{}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00054\ \ \ \ \ \ \ \ \ \ \ \ \ std::lock\_guard<std::mutex>\ lock(\mbox{\hyperlink{classAssistantRobot_a6fef8eb91a843f69bfd8ee10a9f126b5}{mtx}});\ \textcolor{comment}{//\ protege\ el\ acceso\ al\ estado\ con\ mutex}}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}}\ =\ \textcolor{stringliteral}{"{}assisting"{}};}
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ std::this\_thread::sleep\_for(std::chrono::seconds(seconds));\ \textcolor{comment}{//\ simulación\ del\ acompañamiento}}
+\DoxyCodeLine{00058\ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \ \ \ \ std::lock\_guard<std::mutex>\ lock(\mbox{\hyperlink{classAssistantRobot_a6fef8eb91a843f69bfd8ee10a9f126b5}{mtx}});\ \textcolor{comment}{//\ protege\ el\ acceso\ al\ estado\ para\ cambiar\ el\ estado}}
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}}\ =\ \textcolor{stringliteral}{"{}available"{}};}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}}\ =\ std::chrono::steady\_clock::now();\ \textcolor{comment}{//\ refrescamos\ el\ tiempo}}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;196m"{}}\ <<\ \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}\ <<\ \textcolor{stringliteral}{"{}["{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}]\ finalizó\ el\ acompañamiento"{}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00063\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00064\ \ \ \ \ \}).detach();\ \textcolor{comment}{//\ hilo\ separado,\ no\ bloquea}}
+\DoxyCodeLine{00065\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAssistantRobot_a795c382eac8bef0e44ea0f35f78f28e1}\label{classAssistantRobot_a795c382eac8bef0e44ea0f35f78f28e1} 
+\index{AssistantRobot@{AssistantRobot}!operator$<$@{operator$<$}}
+\index{operator$<$@{operator$<$}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{operator$<$()}{operator<()}}
+{\footnotesize\ttfamily bool Assistant\+Robot\+::operator$<$ (\begin{DoxyParamCaption}\item[{const \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \&}]{other }\end{DoxyParamCaption}) const}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00070}{70}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00070\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00071\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}}\ <\ other.\mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}};}
+\DoxyCodeLine{00072\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAssistantRobot_a5df18ff16821464718a008694f157c30}\label{classAssistantRobot_a5df18ff16821464718a008694f157c30} 
+\index{AssistantRobot@{AssistantRobot}!printTicket@{printTicket}}
+\index{printTicket@{printTicket}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{printTicket()}{printTicket()}}
+{\footnotesize\ttfamily void Assistant\+Robot\+::print\+Ticket (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00025}{25}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00025\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00026\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Imprimiendo\ ticket...\(\backslash\)n"{}};}
+\DoxyCodeLine{00027\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Friends And Related Symbol Documentation}
+\Hypertarget{classAssistantRobot_af5d3516a7d216d272888bfd8e28e0572}\label{classAssistantRobot_af5d3516a7d216d272888bfd8e28e0572} 
+\index{AssistantRobot@{AssistantRobot}!operator$<$$<$@{operator$<$$<$}}
+\index{operator$<$$<$@{operator$<$$<$}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{operator$<$$<$}{operator<<}}
+{\footnotesize\ttfamily std\+::ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{output,  }\item[{const \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \&}]{robot }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [friend]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00075}{75}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \textcolor{comment}{//\ Calculamos\ el\ tiempo\ transcurrido\ desde\ la\ última\ actividad}}
+\DoxyCodeLine{00077\ \ \ \ \ \textcolor{keyword}{auto}\ now\ =\ std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keyword}{auto}\ elapsed\ =\ std::chrono::duration\_cast<std::chrono::seconds>(now\ -\/\ robot.\mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}}).count();}
+\DoxyCodeLine{00079\ \ \ \ \ output\ <<\ \textcolor{stringliteral}{"{}Nombre:\ "{}}\ <<\ robot.\mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)t\ -\/\ ID:\ "{}}\ <<\ robot.\mbox{\hyperlink{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}{id}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)t\ -\/\ Estado:\ "{}}\ <<\ robot.\mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}};}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordflow}{if}(robot.\mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}}\ ==\ \textcolor{stringliteral}{"{}available"{}})\{\ }
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ output\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)t\ -\/\ Tiempo\ libre:\ "{}}\ <<\ elapsed\ <<\ \textcolor{stringliteral}{"{}\ s"{}};}
+\DoxyCodeLine{00082\ \ \ \ \ \}}
+\DoxyCodeLine{00083\ \ \ \ \ \textcolor{keywordflow}{return}\ output;}
+\DoxyCodeLine{00084\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}\label{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0} 
+\index{AssistantRobot@{AssistantRobot}!activity@{activity}}
+\index{activity@{activity}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{activity}{activity}}
+{\footnotesize\ttfamily std\+::chrono\+::steady\+\_\+clock\+::time\+\_\+point Assistant\+Robot\+::activity\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00036}{36}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}\label{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe} 
+\index{AssistantRobot@{AssistantRobot}!id@{id}}
+\index{id@{id}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily int Assistant\+Robot\+::id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00032}{32}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_a6fef8eb91a843f69bfd8ee10a9f126b5}\label{classAssistantRobot_a6fef8eb91a843f69bfd8ee10a9f126b5} 
+\index{AssistantRobot@{AssistantRobot}!mtx@{mtx}}
+\index{mtx@{mtx}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{mtx}{mtx}}
+{\footnotesize\ttfamily std\+::mutex Assistant\+Robot\+::mtx\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00037}{37}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_a36312642ea369823297f37006fc5705a}\label{classAssistantRobot_a36312642ea369823297f37006fc5705a} 
+\index{AssistantRobot@{AssistantRobot}!name@{name}}
+\index{name@{name}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{name}{name}}
+{\footnotesize\ttfamily std\+::string Assistant\+Robot\+::name\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00033}{33}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_aa0531defbed3551bbc4cbc3dbd577027}\label{classAssistantRobot_aa0531defbed3551bbc4cbc3dbd577027} 
+\index{AssistantRobot@{AssistantRobot}!robotLIDAR@{robotLIDAR}}
+\index{robotLIDAR@{robotLIDAR}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{robotLIDAR}{robotLIDAR}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classLIDARSensor}{LIDARSensor}}$>$ Assistant\+Robot\+::robot\+LIDAR\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00040}{40}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_a5dc1820edb9623a8f9643d1f4209c867}\label{classAssistantRobot_a5dc1820edb9623a8f9643d1f4209c867} 
+\index{AssistantRobot@{AssistantRobot}!robotLine@{robotLine}}
+\index{robotLine@{robotLine}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{robotLine}{robotLine}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classLineSensor}{Line\+Sensor}}$>$ Assistant\+Robot\+::robot\+Line\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00041}{41}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_a3d8e38b0466bc863e44e90bb3caab4c5}\label{classAssistantRobot_a3d8e38b0466bc863e44e90bb3caab4c5} 
+\index{AssistantRobot@{AssistantRobot}!robotScreen@{robotScreen}}
+\index{robotScreen@{robotScreen}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{robotScreen}{robotScreen}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classScreenActuator}{Screen\+Actuator}}$>$ Assistant\+Robot\+::robot\+Screen\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00042}{42}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_ac56157a41ca9d8649dce0bf27d56d61a}\label{classAssistantRobot_ac56157a41ca9d8649dce0bf27d56d61a} 
+\index{AssistantRobot@{AssistantRobot}!robotSpeaker@{robotSpeaker}}
+\index{robotSpeaker@{robotSpeaker}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{robotSpeaker}{robotSpeaker}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classSpeakerActuator}{Speaker\+Actuator}}$>$ Assistant\+Robot\+::robot\+Speaker\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00043}{43}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_a2fea5f10f73c6fe025ab15e5b76a882f}\label{classAssistantRobot_a2fea5f10f73c6fe025ab15e5b76a882f} 
+\index{AssistantRobot@{AssistantRobot}!robotUltrasonic@{robotUltrasonic}}
+\index{robotUltrasonic@{robotUltrasonic}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{robotUltrasonic}{robotUltrasonic}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classUltrasonicSensor}{Ultrasonic\+Sensor}}$>$ Assistant\+Robot\+::robot\+Ultrasonic\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00044}{44}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+\Hypertarget{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}\label{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11} 
+\index{AssistantRobot@{AssistantRobot}!status@{status}}
+\index{status@{status}!AssistantRobot@{AssistantRobot}}
+\doxysubsubsection{\texorpdfstring{status}{status}}
+{\footnotesize\ttfamily std\+::string Assistant\+Robot\+::status\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8h_source_l00034}{34}} of file \mbox{\hyperlink{AssistantRobot_8h_source}{Assistant\+Robot.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{AssistantRobot_8h}{Assistant\+Robot.\+h}}\item 
+\mbox{\hyperlink{AssistantRobot_8cpp}{Assistant\+Robot.\+cpp}}\end{DoxyCompactItemize}

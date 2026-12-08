@@ -1,0 +1,29 @@
+<map id="Schedule.h" name="Schedule.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="124,5,217,31"/>
+<area shape="rect" id="Node000002" href="$Doctor_8h.html" title=" " alt="" coords="133,79,209,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="173,44,173,79,168,79,168,44"/>
+<area shape="rect" id="Node000009" href="$main_8cpp.html" title=" " alt="" coords="180,372,263,397"/>
+<area shape="poly" id="edge16_Node000001_Node000009" title=" " alt="" coords="127,38,87,58,49,86,32,102,20,121,11,141,8,164,8,239,13,268,26,292,46,313,70,331,127,357,180,373,179,378,125,362,68,335,42,317,22,295,8,269,3,240,3,163,6,140,15,118,28,99,45,82,85,54,124,34"/>
+<area shape="rect" id="Node000011" href="$Schedule_8cpp.html" title=" " alt="" coords="233,79,341,104"/>
+<area shape="poly" id="edge15_Node000001_Node000011" title=" " alt="" coords="202,35,269,76,266,81,199,40"/>
+<area shape="rect" id="Node000003" href="$Admin_8h.html" title=" " alt="" coords="271,152,347,177"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="206,108,288,149,285,154,204,113"/>
+<area shape="rect" id="Node000007" href="$System_8h.html" title="Declaración de la clase System, que se encarga de gestionar el flujo principal del sistema hospitalar..." alt="" coords="459,299,541,324"/>
+<area shape="poly" id="edge13_Node000002_Node000007" title=" " alt="" coords="223,102,300,123,388,152,466,186,494,204,513,224,520,244,519,264,508,299,503,298,514,264,514,244,508,227,491,209,463,191,386,157,298,128,221,107"/>
+<area shape="poly" id="edge14_Node000002_Node000009" title=" " alt="" coords="178,117,222,371,217,372,172,118"/>
+<area shape="rect" id="Node000010" href="$Doctor_8cpp.html" title=" " alt="" coords="43,152,133,177"/>
+<area shape="poly" id="edge12_Node000002_Node000010" title=" " alt="" coords="149,115,103,154,100,150,145,111"/>
+<area shape="rect" id="Node000004" href="$Admin_8cpp.html" title=" " alt="" coords="384,225,475,251"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="342,182,411,223,408,227,339,187"/>
+<area shape="rect" id="Node000005" href="$Developer_8h.html" title=" " alt="" coords="259,225,359,251"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="312,191,312,225,307,225,307,191"/>
+<area shape="poly" id="edge10_Node000003_Node000007" title=" " alt="" coords="362,167,394,173,428,183,461,200,489,224,499,242,504,263,504,299,499,299,499,263,494,244,485,227,458,204,426,188,393,178,361,172"/>
+<area shape="poly" id="edge11_Node000003_Node000009" title=" " alt="" coords="283,188,264,205,249,227,234,266,226,307,223,372,218,372,221,307,229,265,244,224,260,202,280,184"/>
+<area shape="rect" id="Node000006" href="$Developer_8cpp.html" title=" " alt="" coords="309,299,424,324"/>
+<area shape="poly" id="edge5_Node000005_Node000006" title=" " alt="" coords="329,260,359,297,355,300,325,263"/>
+<area shape="poly" id="edge6_Node000005_Node000007" title=" " alt="" coords="354,253,470,296,468,301,352,258"/>
+<area shape="poly" id="edge9_Node000005_Node000009" title=" " alt="" coords="297,264,231,373,226,370,293,261"/>
+<area shape="rect" id="Node000008" href="$System_8cpp.html" title=" " alt="" coords="451,372,549,397"/>
+<area shape="poly" id="edge7_Node000007_Node000008" title=" " alt="" coords="503,338,503,372,497,372,497,338"/>
+<area shape="poly" id="edge8_Node000007_Node000009" title=" " alt="" coords="446,329,264,375,262,370,445,324"/>
+</map>

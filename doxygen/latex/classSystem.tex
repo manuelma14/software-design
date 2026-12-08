@@ -1,0 +1,745 @@
+\doxysection{System Class Reference}
+\hypertarget{classSystem}{}\label{classSystem}\index{System@{System}}
+
+
+Clase principal del sistema hospitalario.  
+
+
+
+
+{\ttfamily \#include $<$System.\+h$>$}
+
+
+
+Collaboration diagram for System\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=170pt]{classSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSystem_ae317936c9bcf1374d61745572e0f2f8a}{System}} ()
+\begin{DoxyCompactList}\small\item\em Constructor de la clase \doxylink{classSystem}{System}. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSystem_afa39feb75f96798930f4bfb48205f40b}{run}} ()
+\begin{DoxyCompactList}\small\item\em Ejecuta el bucle principal del sistema. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+void \mbox{\hyperlink{classSystem_acf6110aa74958d3b85455824a49d2928}{show\+Menu}} ()
+\begin{DoxyCompactList}\small\item\em Muestra el menú principal del sistema. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSystem_aeb24369b2d5f490e75a05a382dcdab2f}{handle\+Option}} (int \mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}})
+\begin{DoxyCompactList}\small\item\em Gestiona la opción seleccionada por el usuario. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSystem_a01ac56db3a96444c590c6403f6952c51}{assign\+Robot}} ()
+\begin{DoxyCompactList}\small\item\em Asigna el robot asistente disponible con mayor tiempo libre. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSystem_a4c96729886ae2e4b67888f5616b1ba7d}{register\+User}} ()
+\begin{DoxyCompactList}\small\item\em Registra un nuevo usuario en la base de datos. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSystem_a5a9eaad6ba5fb38a8ccda6c1df50436b}{login\+User}} ()
+\begin{DoxyCompactList}\small\item\em Inicia sesión verificando usuario y contraseña. \end{DoxyCompactList}\item 
+void \mbox{\hyperlink{classSystem_aa7c169dcef67cef0b288222177b7c571}{list\+Users}} ()
+\begin{DoxyCompactList}\small\item\em Muestra todos los usuarios registrados en la base de datos. \end{DoxyCompactList}\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classDeveloper}{Developer}} $>$ \mbox{\hyperlink{classSystem_a9c013a1268ed0fa5bd1159c30483b107}{developer}}
+\begin{DoxyCompactList}\small\item\em Puntero a un desarrollador. \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classDoctor}{Doctor}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classSystem_a4059695643eb80777e35c298a9517c06}{doctors}}
+\begin{DoxyCompactList}\small\item\em Array de doctores. \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classPatient}{Patient}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classSystem_a03ab07466fca2faa5e3cc861d58eabb5}{patients}}
+\begin{DoxyCompactList}\small\item\em Array de pacientes. \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAdmin}{Admin}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classSystem_ad174c5ecd46015f75ecf95f0cb046bd0}{admins}}
+\begin{DoxyCompactList}\small\item\em Array de administradores. \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAppointment}{Appointment}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classSystem_abff92b9b1f6d08f8133990e1c08e29cc}{appointments}}
+\begin{DoxyCompactList}\small\item\em Array de citas médicas. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \mbox{\hyperlink{classSystem_a70327af4470d2cc030056142823617c6}{neko}}
+\begin{DoxyCompactList}\small\item\em Robot asistente 1. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \mbox{\hyperlink{classSystem_a0f9b3e6440a8e8384f4b1bc537abeb57}{trueno}}
+\begin{DoxyCompactList}\small\item\em Robot asistente 2. \end{DoxyCompactList}\item 
+\mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \mbox{\hyperlink{classSystem_ae4fbb48fb8cc2f9f8336cfe5ac7079a0}{nevado}}
+\begin{DoxyCompactList}\small\item\em Robot asistente 3. \end{DoxyCompactList}\item 
+std\+::queue$<$ \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \texorpdfstring{$\ast$}{*} $>$ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queue\+Robot}}
+\begin{DoxyCompactList}\small\item\em Cola FIFO de robots asistentes. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}}
+\begin{DoxyCompactList}\small\item\em Opción seleccionada en el menú principal. \end{DoxyCompactList}\item 
+sqlite3 \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}}
+\begin{DoxyCompactList}\small\item\em Conexión activa con SQLite3. \end{DoxyCompactList}\item 
+int \mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}
+\begin{DoxyCompactList}\small\item\em Código de retorno de operaciones SQLite. \end{DoxyCompactList}\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classSystem_a25de95f51cb92b1c2ca8434993cdc10b}{err\+Msg}} = 0
+\begin{DoxyCompactList}\small\item\em Mensaje temporal de error generado por SQLite. \end{DoxyCompactList}\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classUsers}{Users}} $>$ \mbox{\hyperlink{classSystem_acb7b1afd5a411be23040983f68f5e744}{user}}
+\begin{DoxyCompactList}\small\item\em Objeto polimórfico del usuario que ha iniciado sesión. \end{DoxyCompactList}\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+Clase principal del sistema hospitalario. 
+
+Gestiona la interacción con los usuarios, maneja y visualiza el menú principal, modifica la base de datos y se encarga de la asignación de robots asistentes.
+
+Mantiene una conexión abierta con la base de datos durante toda la ejecución.
+
+\begin{DoxyNote}{Note}
+Manejo de errores\+:
+\begin{DoxyItemize}
+\item \doxylink{classDatabaseError}{Database\+Error}\+: errores de SQLite3 en apertura, consultas o inserciones.
+\item \doxylink{classInvalidCredentialsError}{Invalid\+Credentials\+Error}\+: inicio de sesión con credenciales no válidas. 
+\end{DoxyItemize}
+\end{DoxyNote}
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00040}{40}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classSystem_ae317936c9bcf1374d61745572e0f2f8a}\label{classSystem_ae317936c9bcf1374d61745572e0f2f8a} 
+\index{System@{System}!System@{System}}
+\index{System@{System}!System@{System}}
+\doxysubsubsection{\texorpdfstring{System()}{System()}}
+{\footnotesize\ttfamily System\+::\+System (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Constructor de la clase \doxylink{classSystem}{System}. 
+
+Inicializa los robots, la cola FIFO y abre la base de datos.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em \doxylink{classDatabaseError}{Database\+Error}} & Si SQLite no puede abrir la base de datos \\
+\hline
+\end{DoxyExceptions}
+
+
+Definition at line \mbox{\hyperlink{System_8cpp_source_l00007}{7}} of file \mbox{\hyperlink{System_8cpp_source}{System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00007\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{classSystem_a70327af4470d2cc030056142823617c6}{neko}}(1,\ \textcolor{stringliteral}{"{}Nekito"{}},\ \textcolor{stringliteral}{"{}available"{}}),\ \mbox{\hyperlink{classSystem_a0f9b3e6440a8e8384f4b1bc537abeb57}{trueno}}(2,\ \textcolor{stringliteral}{"{}Trueno"{}},\ \textcolor{stringliteral}{"{}available"{}}),\ \mbox{\hyperlink{classSystem_ae4fbb48fb8cc2f9f8336cfe5ac7079a0}{nevado}}(3,\ \textcolor{stringliteral}{"{}Nevado"{}},\ \textcolor{stringliteral}{"{}available"{}}),\ \mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}}(0)\ \{}
+\DoxyCodeLine{00008\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Sistema\ hospitalario\ inicializado.\(\backslash\)n"{}};}
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{comment}{//\ Guardamos\ punteros\ a\ los\ robots\ en\ la\ cola}}
+\DoxyCodeLine{00010\ \ \ \ \ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queueRobot}}.push(\&\mbox{\hyperlink{classSystem_a70327af4470d2cc030056142823617c6}{neko}});}
+\DoxyCodeLine{00011\ \ \ \ \ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queueRobot}}.push(\&\mbox{\hyperlink{classSystem_a0f9b3e6440a8e8384f4b1bc537abeb57}{trueno}});}
+\DoxyCodeLine{00012\ \ \ \ \ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queueRobot}}.push(\&\mbox{\hyperlink{classSystem_ae4fbb48fb8cc2f9f8336cfe5ac7079a0}{nevado}});}
+\DoxyCodeLine{00013\ \ \ \ \ \textcolor{comment}{//\ ABRIMOS\ LA\ BASE\ DE\ DATOS\ EN\ EL\ CONSTRUCTOR,\ LA\ CERRAREMOS\ SOLO\ CUANDO\ ACABE\ EL\ PROGRAMA}}
+\DoxyCodeLine{00014\ \ \ \ \ \textcolor{keywordflow}{if}\ (sqlite3\_open(\textcolor{stringliteral}{"{}appointment\_system.db"{}},\ \&\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}})\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00015\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}No\ se\ pudo\ abrir\ la\ base\ de\ datos\(\backslash\)n"{}};}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ \mbox{\hyperlink{classDatabaseError}{DatabaseError}}(\textcolor{stringliteral}{"{}Database\ error:\ No\ se\ ha\ podido\ abrir\ la\ base\ de\ datos.\ "{}}\ +\ }
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \ \ \ \ std::string(sqlite3\_errmsg(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}})));}
+\DoxyCodeLine{00018\ \ \ \ \ \}}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{comment}{/*\ error\ al\ quitar\ permisos:}}
+\DoxyCodeLine{00020\ \textcolor{comment}{\ \ \ \ manuelma@f-\/l2009-\/pc36:\string~/Escritorio/DiseñoSoft/DS8/manuelma-\/P8\$\ ls\ -\/l\ ./appointment\_system.db}}
+\DoxyCodeLine{00021\ \textcolor{comment}{\ \ \ \ -\/rw-\/r-\/-\/r-\/-\/\ 1\ manuelma\ alumnos\ 20480\ nov\ 25\ 18:38\ ./appointment\_system.db}}
+\DoxyCodeLine{00022\ \textcolor{comment}{\ \ \ \ manuelma@f-\/l2009-\/pc36:\string~/Escritorio/DiseñoSoft/DS8/manuelma-\/P8\$\ chmod\ 000\ ./appointment\_system.db}}
+\DoxyCodeLine{00023\ \textcolor{comment}{\ \ \ \ manuelma@f-\/l2009-\/pc36:\string~/Escritorio/DiseñoSoft/DS8/manuelma-\/P8\$\ make}}
+\DoxyCodeLine{00024\ \textcolor{comment}{\ \ \ \ Creando\ base\ de\ datos...}}
+\DoxyCodeLine{00025\ \textcolor{comment}{\ \ \ \ No\ se\ pudo\ abrir\ la\ base\ de\ datos:\ unable\ to\ open\ database\ file}}
+\DoxyCodeLine{00026\ \textcolor{comment}{\ \ \ \ make:\ ***\ [Makefile:51:\ all]\ Error\ 255}}
+\DoxyCodeLine{00027\ \textcolor{comment}{\ \ \ \ manuelma@f-\/l2009-\/pc36:\string~/Escritorio/DiseñoSoft/DS8/manuelma-\/P8\$\ ./main}}
+\DoxyCodeLine{00028\ \textcolor{comment}{\ \ \ \ Robot\ asistente\ Nekito\ creado\ con\ ID:\ 1}}
+\DoxyCodeLine{00029\ \textcolor{comment}{\ \ \ \ Robot\ asistente\ Trueno\ creado\ con\ ID:\ 2}}
+\DoxyCodeLine{00030\ \textcolor{comment}{\ \ \ \ Robot\ asistente\ Nevado\ creado\ con\ ID:\ 3}}
+\DoxyCodeLine{00031\ \textcolor{comment}{\ \ \ \ Sistema\ hospitalario\ inicializado.}}
+\DoxyCodeLine{00032\ \textcolor{comment}{\ \ \ \ No\ se\ pudo\ abrir\ la\ base\ de\ datos}}
+\DoxyCodeLine{00033\ \textcolor{comment}{\ \ \ \ terminate\ called\ after\ throwing\ an\ instance\ of\ 'DatabaseError'}}
+\DoxyCodeLine{00034\ \textcolor{comment}{\ \ \ \ what():\ \ Database\ error:\ No\ se\ ha\ podido\ abrir\ la\ base\ de\ datos.\ unable\ to\ open\ database\ file}}
+\DoxyCodeLine{00035\ \textcolor{comment}{\ \ \ \ Abortado\ (`core'\ generado)}}
+\DoxyCodeLine{00036\ \textcolor{comment}{\ \ \ \ */}}
+\DoxyCodeLine{00037\ \ \ \ \ std::string\ enableFK\ =\ \textcolor{stringliteral}{"{}PRAGMA\ foreign\_keys\ =\ ON;"{}};}
+\DoxyCodeLine{00038\ \ \ \ \ \textcolor{keywordflow}{if}\ ((\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ =\ sqlite3\_exec(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}},\ enableFK.c\_str(),\ NULL,\ 0,\ \&\mbox{\hyperlink{classSystem_a25de95f51cb92b1c2ca8434993cdc10b}{errMsg}}))\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ std::string\ msg\ =\ \mbox{\hyperlink{classSystem_a25de95f51cb92b1c2ca8434993cdc10b}{errMsg}};}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ sqlite3\_free(\mbox{\hyperlink{classSystem_a25de95f51cb92b1c2ca8434993cdc10b}{errMsg}});}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ \mbox{\hyperlink{classDatabaseError}{DatabaseError}}(\textcolor{stringliteral}{"{}Database\ error:\ No\ se\ han\ podido\ activar\ las\ FK.\ "{}}\ +\ msg);}
+\DoxyCodeLine{00042\ \ \ \ \ \}}
+\DoxyCodeLine{00043\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classSystem_a01ac56db3a96444c590c6403f6952c51}\label{classSystem_a01ac56db3a96444c590c6403f6952c51} 
+\index{System@{System}!assignRobot@{assignRobot}}
+\index{assignRobot@{assignRobot}!System@{System}}
+\doxysubsubsection{\texorpdfstring{assignRobot()}{assignRobot()}}
+{\footnotesize\ttfamily void System\+::assign\+Robot (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Asigna el robot asistente disponible con mayor tiempo libre. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8cpp_source_l00231}{231}} of file \mbox{\hyperlink{System_8cpp_source}{System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00231\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00232\ \ \ \ \ \textcolor{keywordtype}{bool}\ found\ =\ \textcolor{keyword}{false};\ \textcolor{comment}{//\ ¿hemos\ encontrado\ el\ robot\ más\ "{}antiguo"{}?}}
+\DoxyCodeLine{00233\ \ \ \ \ \mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}*\ robotWithMostTime\ =\ \textcolor{keyword}{nullptr};\ \textcolor{comment}{//\ para\ que\ asigne\ al\ inicio\ el\ robotWithMostTime\ al\ primero\ de\ la\ cola}}
+\DoxyCodeLine{00234\ \ \ \ \ \textcolor{keywordtype}{size\_t}\ n\ =\ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queueRobot}}.size();\ \textcolor{comment}{//\ obtenemos\ los\ elementos\ de\ nuestra\ cola\ para\ recorrerlo,\ ya\ que\ no\ podemos\ usar\ un\ foreach\ porque\ la\ cola\ no\ implementa\ iteradores}}
+\DoxyCodeLine{00235\ }
+\DoxyCodeLine{00236\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Espere\ mientras\ se\ le\ asigna\ un\ robot...\(\backslash\)n"{}};\ \textcolor{comment}{//\ para\ hacerlo\ más\ "{}realista"{}\ y\ que\ no\ sea\ inmediato}}
+\DoxyCodeLine{00237\ \ \ \ \ \textcolor{keywordflow}{for}\ (\textcolor{keywordtype}{size\_t}\ i\ =\ 0;\ i\ <\ n;\ ++i)\ \{}
+\DoxyCodeLine{00238\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}*\ robot\ =\ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queueRobot}}.front();\ \textcolor{comment}{//\ toma\ la\ referenceria\ del\ primero\ en\ una\ copia}}
+\DoxyCodeLine{00239\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queueRobot}}.pop();\ \textcolor{comment}{//\ lo\ elimina}}
+\DoxyCodeLine{00240\ \ \ \ \ \ \ \ \ \textcolor{comment}{/*}}
+\DoxyCodeLine{00241\ \textcolor{comment}{\ \ \ \ \ \ \ \ //\ hacemos\ un\ dos\ por\ uno:\ obtenemos\ el\ mejor\ robot\ e\ imprimimos\ la\ lista\ de\ los\ robots\ con\ su\ estado}}
+\DoxyCodeLine{00242\ \textcolor{comment}{\ \ \ \ \ \ \ \ //\ sobrecarga\ del\ <<,\ imprimira\ lo\ siguiente:}}
+\DoxyCodeLine{00243\ \textcolor{comment}{\ \ \ \ \ \ \ \ //\ std::cout\ <<\ i\ +\ 1\ <<\ "{})\ Nombre:\ "{}\ <<\ robot-\/>getName()\ <<\ "{}\(\backslash\)t\ -\/\ ID:\ "{}\ <<\ robot-\/>getId()\ <<\ "{}\(\backslash\)t\ -\/\ Estado:\ "{}\ <<\ robot-\/>getStatus()\ <<\ "{}\(\backslash\)n"{};}}
+\DoxyCodeLine{00244\ \textcolor{comment}{\ \ \ \ \ \ \ \ */}}
+\DoxyCodeLine{00245\ \ \ \ \ \ \ \ \ std::cout\ <<\ i\ +\ 1\ <<\ \textcolor{stringliteral}{"{})\ "{}}\ <<\ *robot\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00246\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (robot-\/>getStatus()\ ==\ \textcolor{stringliteral}{"{}available"{}})\ \{\ \textcolor{comment}{//\ si\ se\ encuentra\ libre}}
+\DoxyCodeLine{00247\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (robotWithMostTime\ ==\ \textcolor{keyword}{nullptr}\ ||\ *robot\ <\ *robotWithMostTime)\ \{\ \textcolor{comment}{//\ sobrecargado,\ compara\ su\ activity\ para\ obtener\ el\ que\ más\ tiempo\ lleva\ libre}}
+\DoxyCodeLine{00248\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ estamos\ implementando\ un\ set\ de\ manera\ manual,\ debido\ a\ que\ la\ cola\ no\ tiene\ iteradores}}
+\DoxyCodeLine{00249\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ robotWithMostTime\ =\ robot;\ \textcolor{comment}{//\ asignación\ del\ robot\ con\ más\ tiempo\ al\ "{}temporal"{}}}
+\DoxyCodeLine{00250\ \ \ \ \ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00251\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00252\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queueRobot}}.push(robot);\ \textcolor{comment}{//\ lo\ volvemos\ a\ introducir\ a\ la\ cola}}
+\DoxyCodeLine{00253\ \ \ \ \ \}}
+\DoxyCodeLine{00254\ \ \ \ \ std::this\_thread::sleep\_for(std::chrono::seconds(2));\ \textcolor{comment}{//\ como\ he\ dicho,\ para\ hacerlo\ "{}realista"{}}}
+\DoxyCodeLine{00255\ \ \ \ \ \textcolor{keywordflow}{if}\ (robotWithMostTime)\ \{\ \textcolor{comment}{//\ si\ se\ ha\ encontrado\ un\ robot}}
+\DoxyCodeLine{00256\ \ \ \ \ \ \ \ \ found\ =\ \textcolor{keyword}{true};\ \textcolor{comment}{//\ lo\ hemos\ encontrado}}
+\DoxyCodeLine{00257\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nSe\ le\ ha\ asignado\ el\ robot\ identificado\ como\ "{}}\ <<\ robotWithMostTime-\/>\mbox{\hyperlink{classAssistantRobot_a3de1e94b22d8d2697745e615e0aa86d1}{getName}}()\ <<\ \textcolor{stringliteral}{"{}\ con\ ID\ "{}}\ <<\ robotWithMostTime-\/>\mbox{\hyperlink{classAssistantRobot_afc75dc32cead5f62f13d0e0e432abf85}{getId}}()\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n\(\backslash\)n"{}}}
+\DoxyCodeLine{00258\ \ \ \ \ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Procesamiento\ de\ los\ datos\ del\ paciente...\ \(\backslash\)n\(\backslash\)n"{}};}
+\DoxyCodeLine{00259\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ implementación\ a\ futuro...}}
+\DoxyCodeLine{00260\ \ \ \ \ \ \ \ \ robotWithMostTime-\/>\mbox{\hyperlink{classAssistantRobot_aebb74d63a6cfb16766453016ac3b6cf4}{getPatientId}}();\ \textcolor{comment}{//\ identificación\ del\ paciente}}
+\DoxyCodeLine{00261\ \ \ \ \ \ \ \ \ robotWithMostTime-\/>\mbox{\hyperlink{classAssistantRobot_a562c095257688397e7b0909a467b8d78}{getAppointmentId}}();\ \textcolor{comment}{//\ identificación\ de\ la\ cita}}
+\DoxyCodeLine{00262\ \ \ \ \ \ \ \ \ robotWithMostTime-\/>\mbox{\hyperlink{classAssistantRobot_a5df18ff16821464718a008694f157c30}{printTicket}}();\ \textcolor{comment}{//\ impresión\ del\ ticket}}
+\DoxyCodeLine{00263\ \ \ \ \ \ \ \ \ robotWithMostTime-\/>\mbox{\hyperlink{classAssistantRobot_a7bd3c04789c73809782d59caff124b56}{guidePatient}}(20);\ \textcolor{comment}{//\ 20\ segundos\ de\ acompañamiento}}
+\DoxyCodeLine{00264\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Espere\ 2\ segundos\ para\ regresar\ al\ menú\ principal...\(\backslash\)n"{}};\ \textcolor{comment}{//\ una\ pausa\ antes\ de\ mostrar\ de\ nuevo\ el\ menú}}
+\DoxyCodeLine{00265\ \ \ \ \ \ \ \ \ std::this\_thread::sleep\_for(std::chrono::seconds(2));}
+\DoxyCodeLine{00266\ \ \ \ \ \}}
+\DoxyCodeLine{00267\ \ \ \ \ \textcolor{keywordflow}{if}\ (!found)\ \{\ \textcolor{comment}{//\ caso\ en\ el\ que\ no\ hay\ robots\ disponibles}}
+\DoxyCodeLine{00268\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}No\ hay\ robots\ disponibles\ en\ este\ momento.\ Intentélo\ de\ nuevo\ más\ tarde.\(\backslash\)n"{}};}
+\DoxyCodeLine{00269\ \ \ \ \ \}}
+\DoxyCodeLine{00270\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classSystem_aeb24369b2d5f490e75a05a382dcdab2f}\label{classSystem_aeb24369b2d5f490e75a05a382dcdab2f} 
+\index{System@{System}!handleOption@{handleOption}}
+\index{handleOption@{handleOption}!System@{System}}
+\doxysubsubsection{\texorpdfstring{handleOption()}{handleOption()}}
+{\footnotesize\ttfamily void System\+::handle\+Option (\begin{DoxyParamCaption}\item[{int}]{option }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Gestiona la opción seleccionada por el usuario. 
+
+
+\begin{DoxyParams}{Parameters}
+{\em option} & Opción seleccionada desde el menú \\
+\hline
+\end{DoxyParams}
+
+
+Definition at line \mbox{\hyperlink{System_8cpp_source_l00080}{80}} of file \mbox{\hyperlink{System_8cpp_source}{System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00080\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \textcolor{keywordflow}{switch}\ (\mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}})\ \{}
+\DoxyCodeLine{00082\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_a4c96729886ae2e4b67888f5616b1ba7d}{registerUser}}();}
+\DoxyCodeLine{00084\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00085\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:}
+\DoxyCodeLine{00086\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_a5a9eaad6ba5fb38a8ccda6c1df50436b}{loginUser}}();}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00088\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:}
+\DoxyCodeLine{00089\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_aa7c169dcef67cef0b288222177b7c571}{listUsers}}();}
+\DoxyCodeLine{00090\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00091\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:}
+\DoxyCodeLine{00092\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_a01ac56db3a96444c590c6403f6952c51}{assignRobot}}();\ \textcolor{comment}{//\ derivamos\ a\ la\ función\ que\ asigna\ un\ robot\ al\ paciente}}
+\DoxyCodeLine{00093\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ CERRAMOS\ LA\ BASE\ DE\ DATOS}}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}});}
+\DoxyCodeLine{00097\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Saliendo\ del\ sistema\ hospitalario...\(\backslash\)n"{}};\ \textcolor{comment}{//\ deriva\ al\ return\ 0\ del\ main}}
+\DoxyCodeLine{00098\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00099\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{00100\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Opción\ no\ válida.\ Intente\ de\ nuevo.\(\backslash\)n"{}};\ \textcolor{comment}{//\ vuelve\ a\ derivar\ al\ menú\ y\ luego\ al\ cin}}
+\DoxyCodeLine{00101\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00102\ \ \ \ \ \}}
+\DoxyCodeLine{00103\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classSystem_aa7c169dcef67cef0b288222177b7c571}\label{classSystem_aa7c169dcef67cef0b288222177b7c571} 
+\index{System@{System}!listUsers@{listUsers}}
+\index{listUsers@{listUsers}!System@{System}}
+\doxysubsubsection{\texorpdfstring{listUsers()}{listUsers()}}
+{\footnotesize\ttfamily void System\+::list\+Users (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Muestra todos los usuarios registrados en la base de datos. 
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em \doxylink{classDatabaseError}{Database\+Error}} & Si falla la consulta SQL \\
+\hline
+\end{DoxyExceptions}
+
+
+Definition at line \mbox{\hyperlink{System_8cpp_source_l00190}{190}} of file \mbox{\hyperlink{System_8cpp_source}{System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00190\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00191\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Listado\ de\ usuarios:\(\backslash\)n"{}};}
+\DoxyCodeLine{00192\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ sql\ =\ \textcolor{stringliteral}{"{}SELECT\ ID,\ USERNAME,\ ROLE\ FROM\ USER;"{}};}
+\DoxyCodeLine{00193\ \ \ \ \ sqlite3\_stmt*\ stmt;}
+\DoxyCodeLine{00194\ \ \ \ \ }
+\DoxyCodeLine{00195\ \ \ \ \ \mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}},\ sql,\ -\/1,\ \&stmt,\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00196\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00197\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ \mbox{\hyperlink{classDatabaseError}{DatabaseError}}(\textcolor{stringliteral}{"{}Database\ error:\ No\ se\ ha\ podido\ preparar\ la\ consulta.\ "{}}\ +}
+\DoxyCodeLine{00198\ \ \ \ \ \ \ \ \ \ \ \ \ std::string(sqlite3\_errmsg(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}})));}
+\DoxyCodeLine{00199\ \ \ \ \ \}}
+\DoxyCodeLine{00200\ }
+\DoxyCodeLine{00201\ \ \ \ \ \textcolor{keywordtype}{bool}\ any\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00202\ \ \ \ \ \textcolor{keywordflow}{while}\ ((\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ =\ sqlite3\_step(stmt))\ ==\ SQLITE\_ROW)\ \{}
+\DoxyCodeLine{00203\ \ \ \ \ \ \ \ \ any\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00204\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id}\ =\ sqlite3\_column\_int(stmt,\ 0);}
+\DoxyCodeLine{00205\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}*\ username\ =\ sqlite3\_column\_text(stmt,\ 1);}
+\DoxyCodeLine{00206\ \ \ \ \ \ \ \ \ std::string\ role\ =\ \textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const\ }\textcolor{keywordtype}{char}*\textcolor{keyword}{>}(sqlite3\_column\_text(stmt,\ 2));}
+\DoxyCodeLine{00207\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (role\ ==\ \textcolor{stringliteral}{"{}doctor"{}})\ \{}
+\DoxyCodeLine{00208\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;33m"{}};}
+\DoxyCodeLine{00209\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00210\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (role\ ==\ \textcolor{stringliteral}{"{}patient"{}})\ \{}
+\DoxyCodeLine{00211\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;209m"{}};}
+\DoxyCodeLine{00212\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00213\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (role\ ==\ \textcolor{stringliteral}{"{}admin"{}})\ \{}
+\DoxyCodeLine{00214\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;11m"{}};}
+\DoxyCodeLine{00215\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00216\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}["{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}]\ -\/\ Usuario:\ "{}}\ <<\ username\ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m\ \(\backslash\)n"{}};}
+\DoxyCodeLine{00217\ \ \ \ \ \}}
+\DoxyCodeLine{00218\ \ \ \ \ \textcolor{keywordflow}{if}\ (!any)\ \{}
+\DoxyCodeLine{00219\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}No\ hay\ usuarios\ registrados.\(\backslash\)n"{}};}
+\DoxyCodeLine{00220\ \ \ \ \ \}}
+\DoxyCodeLine{00221\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ !=\ SQLITE\_DONE)\ \{}
+\DoxyCodeLine{00222\ \ \ \ \ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00223\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ \mbox{\hyperlink{classDatabaseError}{DatabaseError}}(\textcolor{stringliteral}{"{}Database\ error:\ Fallo\ en\ la\ lectura\ de\ usuarios.\ "{}}\ +}
+\DoxyCodeLine{00224\ \ \ \ \ \ \ \ \ \ \ \ \ std::string(sqlite3\_errmsg(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}})));}
+\DoxyCodeLine{00225\ \ \ \ \ \}}
+\DoxyCodeLine{00226\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00227\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nEspere\ 2\ segundos...\ \(\backslash\)n"{}};}
+\DoxyCodeLine{00228\ \ \ \ \ std::this\_thread::sleep\_for(std::chrono::seconds(2));}
+\DoxyCodeLine{00229\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classSystem_a5a9eaad6ba5fb38a8ccda6c1df50436b}\label{classSystem_a5a9eaad6ba5fb38a8ccda6c1df50436b} 
+\index{System@{System}!loginUser@{loginUser}}
+\index{loginUser@{loginUser}!System@{System}}
+\doxysubsubsection{\texorpdfstring{loginUser()}{loginUser()}}
+{\footnotesize\ttfamily void System\+::login\+User (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Inicia sesión verificando usuario y contraseña. 
+
+Crea dinámicamente un objeto del tipo correspondiente (\doxylink{classDoctor}{Doctor}, \doxylink{classPatient}{Patient} o \doxylink{classAdmin}{Admin}) si la autenticación es correcta.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em \doxylink{classDatabaseError}{Database\+Error}} & Si falla la consulta SQL \\
+\hline
+{\em \doxylink{classInvalidCredentialsError}{Invalid\+Credentials\+Error}} & Si las credenciales son incorrectas \\
+\hline
+\end{DoxyExceptions}
+
+
+Definition at line \mbox{\hyperlink{System_8cpp_source_l00139}{139}} of file \mbox{\hyperlink{System_8cpp_source}{System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00139\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{\ }
+\DoxyCodeLine{00140\ \ \ \ \ \textcolor{comment}{//\ Datos\ que\ necesitamos!}}
+\DoxyCodeLine{00141\ \ \ \ \ std::string\ enter,\ username,\ password;}
+\DoxyCodeLine{00142\ \ \ \ \ std::getline(std::cin,\ enter);}
+\DoxyCodeLine{00143\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ usuario:\ "{}};}
+\DoxyCodeLine{00144\ \ \ \ \ std::getline(std::cin,\ username);}
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{comment}{//\ con\ el\ código\ ANSI\ hacemos\ que\ no\ se\ vea\ la\ contraseña\ introducida.\ Se\ puede\ ver\ el\ repo\ donde\ se\ ha\ extraido\ la\ info\ en\ el\ main.cpp}}
+\DoxyCodeLine{00146\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ contraseña:\ \(\backslash\)033[8m"{}};}
+\DoxyCodeLine{00147\ \ \ \ \ std::getline(std::cin,\ password);}
+\DoxyCodeLine{00148\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[28m"{}};}
+\DoxyCodeLine{00149\ \ \ \ \ \textcolor{comment}{//\ 1.\ Preparar\ la\ sentencia:}}
+\DoxyCodeLine{00150\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}\ *sql\ =\ \textcolor{stringliteral}{"{}SELECT\ ID,\ USERNAME,\ PASSWORD,\ ROLE\ FROM\ USER\ WHERE\ USERNAME\ =\ ?\ AND\ PASSWORD\ =\ ?;"{}};}
+\DoxyCodeLine{00151\ \ \ \ \ sqlite3\_stmt\ *stmt;}
+\DoxyCodeLine{00152\ \ \ \ \ \textcolor{keywordflow}{if}\ ((\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}},\ sql,\ -\/1,\ \&stmt,\ \textcolor{keyword}{nullptr}))\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00153\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ \mbox{\hyperlink{classDatabaseError}{DatabaseError}}(\textcolor{stringliteral}{"{}Database\ error:\ No\ se\ ha\ podido\ preparar\ la\ consulta.\ "{}}\ +}
+\DoxyCodeLine{00154\ \ \ \ \ \ \ \ \ \ \ \ \ std::string(sqlite3\_errmsg(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}})));}
+\DoxyCodeLine{00155\ \ \ \ \ \}}
+\DoxyCodeLine{00156\ \ \ \ \ }
+\DoxyCodeLine{00157\ \ \ \ \ \textcolor{comment}{//\ 2.\ Enlazar\ los\ valores:}}
+\DoxyCodeLine{00158\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 1,\ username.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00159\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 2,\ password.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00160\ }
+\DoxyCodeLine{00161\ \ \ \ \ \textcolor{comment}{//\ 3.\ Ejecutar\ la\ sentencia:}}
+\DoxyCodeLine{00162\ \ \ \ \ \textcolor{keywordflow}{if}\ ((\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ =\ sqlite3\_step(stmt))\ ==\ SQLITE\_ROW)\ \{}
+\DoxyCodeLine{00163\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Obtención\ de\ los\ valores\ de\ la\ tabla:}}
+\DoxyCodeLine{00164\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id}\ =\ sqlite3\_column\_int(stmt,\ 0);}
+\DoxyCodeLine{00165\ \ \ \ \ \ \ \ \ std::string\ username\ =\ \textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const\ }\textcolor{keywordtype}{char}*\textcolor{keyword}{>}(sqlite3\_column\_text(stmt,\ 1));}
+\DoxyCodeLine{00166\ \ \ \ \ \ \ \ \ std::string\ password\ =\ \textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const\ }\textcolor{keywordtype}{char}*\textcolor{keyword}{>}(sqlite3\_column\_text(stmt,\ 2));}
+\DoxyCodeLine{00167\ \ \ \ \ \ \ \ \ std::string\ role\ =\ \textcolor{keyword}{reinterpret\_cast<}\textcolor{keyword}{const\ }\textcolor{keywordtype}{char}*\textcolor{keyword}{>}(sqlite3\_column\_text(stmt,\ 3));}
+\DoxyCodeLine{00168\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Mensaje\ de\ que\ todo\ está\ correcto}}
+\DoxyCodeLine{00169\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;198m"{}}\ <<\ \textcolor{stringliteral}{"{}Inicio\ de\ sesión\ exitoso.\ Bienvenido,\ "{}}\ <<\ username\ <<\ \textcolor{stringliteral}{"{}!\(\backslash\)n"{}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}};}
+\DoxyCodeLine{00170\ }
+\DoxyCodeLine{00171\ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ Creación\ del\ objeto\ dependiendo\ del\ rol:\ user\ esta\ definido\ como\ atributo\ (std::unique\_ptr<Users>\ user)}}
+\DoxyCodeLine{00172\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{if}\ (role\ ==\ \textcolor{stringliteral}{"{}doctor"{}})\ \{}
+\DoxyCodeLine{00173\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_acb7b1afd5a411be23040983f68f5e744}{user}}\ =\ std::make\_unique<Doctor>(\textcolor{keywordtype}{id},\ password,\ \mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}});}
+\DoxyCodeLine{00174\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00175\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (role\ ==\ \textcolor{stringliteral}{"{}patient"{}})\ \{}
+\DoxyCodeLine{00176\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_acb7b1afd5a411be23040983f68f5e744}{user}}\ =\ std::make\_unique<Patient>(\textcolor{keywordtype}{id},\ password);}
+\DoxyCodeLine{00177\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00178\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}\ (role\ ==\ \textcolor{stringliteral}{"{}admin"{}})\ \{}
+\DoxyCodeLine{00179\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_acb7b1afd5a411be23040983f68f5e744}{user}}\ =\ std::make\_unique<Admin>(\textcolor{keywordtype}{id},\ password,\ \mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}});}
+\DoxyCodeLine{00180\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00181\ \ \ \ \ \}}
+\DoxyCodeLine{00182\ \ \ \ \ \textcolor{keywordflow}{else}\ \{\ }
+\DoxyCodeLine{00183\ \ \ \ \ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00184\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ \mbox{\hyperlink{classInvalidCredentialsError}{InvalidCredentialsError}}();\ \textcolor{comment}{//\ ya\ tiene\ un\ mensaje\ }}
+\DoxyCodeLine{00185\ \ \ \ \ \}}
+\DoxyCodeLine{00186\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00187\ \ \ \ \ \mbox{\hyperlink{classSystem_acb7b1afd5a411be23040983f68f5e744}{user}}-\/>run();}
+\DoxyCodeLine{00188\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classSystem_a4c96729886ae2e4b67888f5616b1ba7d}\label{classSystem_a4c96729886ae2e4b67888f5616b1ba7d} 
+\index{System@{System}!registerUser@{registerUser}}
+\index{registerUser@{registerUser}!System@{System}}
+\doxysubsubsection{\texorpdfstring{registerUser()}{registerUser()}}
+{\footnotesize\ttfamily void System\+::register\+User (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Registra un nuevo usuario en la base de datos. 
+
+Solicita datos por consola y realiza la inserción mediante prepared statements.
+
+
+\begin{DoxyExceptions}{Exceptions}
+{\em \doxylink{classDatabaseError}{Database\+Error}} & Si falla la preparación o ejecución de la sentencia SQL \\
+\hline
+\end{DoxyExceptions}
+
+
+Definition at line \mbox{\hyperlink{System_8cpp_source_l00105}{105}} of file \mbox{\hyperlink{System_8cpp_source}{System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00106\ \ \ \ \ \textcolor{comment}{//\ Datos\ que\ necesitamos!}}
+\DoxyCodeLine{00107\ \ \ \ \ std::string\ enter,\ username,\ password,\ role;}
+\DoxyCodeLine{00108\ \ \ \ \ std::getline(std::cin,\ enter);}
+\DoxyCodeLine{00109\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ usuario:\ "{}};}
+\DoxyCodeLine{00110\ \ \ \ \ std::getline(std::cin,\ username);}
+\DoxyCodeLine{00111\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ contraseña:\ "{}};}
+\DoxyCodeLine{00112\ \ \ \ \ std::getline(std::cin,\ password);}
+\DoxyCodeLine{00113\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ rol\ (admin,\ doctor,\ patient):\ "{}};}
+\DoxyCodeLine{00114\ \ \ \ \ std::getline(std::cin,\ role);}
+\DoxyCodeLine{00115\ }
+\DoxyCodeLine{00116\ \ \ \ \ \textcolor{comment}{//\ 1.\ Preparar\ la\ sentencia:}}
+\DoxyCodeLine{00117\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ sql\ =\ \textcolor{stringliteral}{"{}INSERT\ INTO\ USER\ (USERNAME,\ PASSWORD,\ ROLE)\ VALUES\ (?,\ ?,\ ?);"{}};}
+\DoxyCodeLine{00118\ \ \ \ \ sqlite3\_stmt*\ stmt;}
+\DoxyCodeLine{00119\ \ \ \ \ \textcolor{keywordflow}{if}\ ((\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}},\ sql,\ -\/1,\ \&stmt,\ NULL))\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00120\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ \mbox{\hyperlink{classDatabaseError}{DatabaseError}}(\textcolor{stringliteral}{"{}Database\ error:\ No\ se\ ha\ podido\ preparar\ la\ consulta.\ "{}}\ +}
+\DoxyCodeLine{00121\ \ \ \ \ \ \ \ \ \ \ \ \ std::string(sqlite3\_errmsg(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}})));}
+\DoxyCodeLine{00122\ \ \ \ \ \}}
+\DoxyCodeLine{00123\ }
+\DoxyCodeLine{00124\ \ \ \ \ \textcolor{comment}{//\ 2.\ Enlazar\ los\ valores:}}
+\DoxyCodeLine{00125\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 1,\ username.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00126\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 2,\ password.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00127\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 3,\ role.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00128\ }
+\DoxyCodeLine{00129\ \ \ \ \ \textcolor{comment}{//\ 3.\ Ejecutar\ la\ sentencia:}}
+\DoxyCodeLine{00130\ \ \ \ \ \textcolor{keywordflow}{if}\ ((\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}}\ =\ sqlite3\_step(stmt))\ !=\ SQLITE\_DONE)\ \{}
+\DoxyCodeLine{00131\ \ \ \ \ \ \ \ \ std::string\ msg\ =\ sqlite3\_errmsg(\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}});}
+\DoxyCodeLine{00132\ \ \ \ \ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00133\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ \mbox{\hyperlink{classDatabaseError}{DatabaseError}}(\textcolor{stringliteral}{"{}Database\ error:\ Falló\ la\ inserción\ del\ usuario.\ "{}}\ +\ msg);}
+\DoxyCodeLine{00134\ \ \ \ \ \}\ }
+\DoxyCodeLine{00135\ \ \ \ \ \textcolor{keywordflow}{else}\ \{\ std::cout\ <<\ \textcolor{stringliteral}{"{}Datos\ insertados\ correctamente.\(\backslash\)n"{}};\ \}}
+\DoxyCodeLine{00136\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00137\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classSystem_afa39feb75f96798930f4bfb48205f40b}\label{classSystem_afa39feb75f96798930f4bfb48205f40b} 
+\index{System@{System}!run@{run}}
+\index{run@{run}!System@{System}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void System\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Ejecuta el bucle principal del sistema. 
+
+Contiene el bloque try-\/catch que captura\+:
+\begin{DoxyItemize}
+\item \doxylink{classDatabaseError}{Database\+Error}\+: errores relativos a la base de datos
+\item \doxylink{classInvalidCredentialsError}{Invalid\+Credentials\+Error}\+: errores de login
+\item std\+::exception\+: errores generales no contemplados
+\end{DoxyItemize}
+
+Permite que el sistema continúe operando sin abortar ante fallos. 
+
+Definition at line \mbox{\hyperlink{System_8cpp_source_l00045}{45}} of file \mbox{\hyperlink{System_8cpp_source}{System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00046\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}}\ !=\ 5)\ \{\ \textcolor{comment}{//\ protección\ de\ la\ entrada}}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{try}\{}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_acf6110aa74958d3b85455824a49d2928}{showMenu}}();\ \textcolor{comment}{//\ cout\ del\ menú}}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \ \ \ \ std::cin\ >>\ \mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}};\ \textcolor{comment}{//\ lectura\ por\ terminal}}
+\DoxyCodeLine{00050\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classSystem_aeb24369b2d5f490e75a05a382dcdab2f}{handleOption}}(\mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}});\ \textcolor{comment}{//\ llamada\ a\ la\ función\ que\ deriva\ a\ un\ switch\ para\ cada\ caso}}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00052\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ \mbox{\hyperlink{classInvalidCredentialsError}{InvalidCredentialsError}}\ \&e)\ \{}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ de\ Login:\ "{}}\ <<\ e.what()\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00054\ }
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \}\ }
+\DoxyCodeLine{00056\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ \mbox{\hyperlink{classDatabaseError}{DatabaseError}}\ \&e)\ \{}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ de\ Base\ de\ Datos:\ "{}}\ <<\ e.what()\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00058\ }
+\DoxyCodeLine{00059\ \ \ \ \ \ \ \ \ \}\ }
+\DoxyCodeLine{00060\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{catch}\ (\textcolor{keyword}{const}\ std::exception\ \&e)\ \{}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Ocurrió\ un\ error\ inesperado:\ "{}}\ <<\ e.what()\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \}}
+\DoxyCodeLine{00063\ \ \ \ \ \}}
+\DoxyCodeLine{00064\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classSystem_acf6110aa74958d3b85455824a49d2928}\label{classSystem_acf6110aa74958d3b85455824a49d2928} 
+\index{System@{System}!showMenu@{showMenu}}
+\index{showMenu@{showMenu}!System@{System}}
+\doxysubsubsection{\texorpdfstring{showMenu()}{showMenu()}}
+{\footnotesize\ttfamily void System\+::show\+Menu (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Muestra el menú principal del sistema. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8cpp_source_l00066}{66}} of file \mbox{\hyperlink{System_8cpp_source}{System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00066\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00067\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}}}
+\DoxyCodeLine{00068\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;32m"{}}\ \textcolor{comment}{//\ color\ verde\ para\ diferenciar\ de\ los\ demás\ mensajes\ enviados\ por\ terminal!}}
+\DoxyCodeLine{00069\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}SISTEMA\ HOSPITALARIO\(\backslash\)n"{}}}
+\DoxyCodeLine{00070\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Seleccione\ una\ opción:\(\backslash\)n"{}}}
+\DoxyCodeLine{00071\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}1.\ Registrar\ nuevo\ usuario\(\backslash\)n"{}}}
+\DoxyCodeLine{00072\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}2.\ Iniciar\ sesión\(\backslash\)n"{}}}
+\DoxyCodeLine{00073\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}3.\ Listado\ de\ usuarios\(\backslash\)n"{}}}
+\DoxyCodeLine{00074\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}4.\ Acompañamiento\ del\ robot\(\backslash\)n"{}}}
+\DoxyCodeLine{00075\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}5.\ Salir\(\backslash\)n"{}}}
+\DoxyCodeLine{00076\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}}
+\DoxyCodeLine{00077\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}};}
+\DoxyCodeLine{00078\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classSystem_ad174c5ecd46015f75ecf95f0cb046bd0}\label{classSystem_ad174c5ecd46015f75ecf95f0cb046bd0} 
+\index{System@{System}!admins@{admins}}
+\index{admins@{admins}!System@{System}}
+\doxysubsubsection{\texorpdfstring{admins}{admins}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classAdmin}{Admin}}\mbox{[}$\,$\mbox{]}$>$ System\+::admins\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Array de administradores. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00060}{60}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_abff92b9b1f6d08f8133990e1c08e29cc}\label{classSystem_abff92b9b1f6d08f8133990e1c08e29cc} 
+\index{System@{System}!appointments@{appointments}}
+\index{appointments@{appointments}!System@{System}}
+\doxysubsubsection{\texorpdfstring{appointments}{appointments}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classAppointment}{Appointment}}\mbox{[}$\,$\mbox{]}$>$ System\+::appointments\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Array de citas médicas. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00065}{65}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_a2470ff8cba8886557102da4fc48bb090}\label{classSystem_a2470ff8cba8886557102da4fc48bb090} 
+\index{System@{System}!db@{db}}
+\index{db@{db}!System@{System}}
+\doxysubsubsection{\texorpdfstring{db}{db}}
+{\footnotesize\ttfamily sqlite3\texorpdfstring{$\ast$}{*} System\+::db\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Conexión activa con SQLite3. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00095}{95}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_a9c013a1268ed0fa5bd1159c30483b107}\label{classSystem_a9c013a1268ed0fa5bd1159c30483b107} 
+\index{System@{System}!developer@{developer}}
+\index{developer@{developer}!System@{System}}
+\doxysubsubsection{\texorpdfstring{developer}{developer}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classDeveloper}{Developer}}$>$ System\+::developer\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Puntero a un desarrollador. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00045}{45}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_a4059695643eb80777e35c298a9517c06}\label{classSystem_a4059695643eb80777e35c298a9517c06} 
+\index{System@{System}!doctors@{doctors}}
+\index{doctors@{doctors}!System@{System}}
+\doxysubsubsection{\texorpdfstring{doctors}{doctors}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classDoctor}{Doctor}}\mbox{[}$\,$\mbox{]}$>$ System\+::doctors\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Array de doctores. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00050}{50}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_a25de95f51cb92b1c2ca8434993cdc10b}\label{classSystem_a25de95f51cb92b1c2ca8434993cdc10b} 
+\index{System@{System}!errMsg@{errMsg}}
+\index{errMsg@{errMsg}!System@{System}}
+\doxysubsubsection{\texorpdfstring{errMsg}{errMsg}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} System\+::err\+Msg = 0\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Mensaje temporal de error generado por SQLite. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00105}{105}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_a70327af4470d2cc030056142823617c6}\label{classSystem_a70327af4470d2cc030056142823617c6} 
+\index{System@{System}!neko@{neko}}
+\index{neko@{neko}!System@{System}}
+\doxysubsubsection{\texorpdfstring{neko}{neko}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} System\+::neko\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Robot asistente 1. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00070}{70}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_ae4fbb48fb8cc2f9f8336cfe5ac7079a0}\label{classSystem_ae4fbb48fb8cc2f9f8336cfe5ac7079a0} 
+\index{System@{System}!nevado@{nevado}}
+\index{nevado@{nevado}!System@{System}}
+\doxysubsubsection{\texorpdfstring{nevado}{nevado}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} System\+::nevado\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Robot asistente 3. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00080}{80}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_abffcad5690b15389dd3b135b92df6f94}\label{classSystem_abffcad5690b15389dd3b135b92df6f94} 
+\index{System@{System}!option@{option}}
+\index{option@{option}!System@{System}}
+\doxysubsubsection{\texorpdfstring{option}{option}}
+{\footnotesize\ttfamily int System\+::option\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Opción seleccionada en el menú principal. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00090}{90}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_a03ab07466fca2faa5e3cc861d58eabb5}\label{classSystem_a03ab07466fca2faa5e3cc861d58eabb5} 
+\index{System@{System}!patients@{patients}}
+\index{patients@{patients}!System@{System}}
+\doxysubsubsection{\texorpdfstring{patients}{patients}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classPatient}{Patient}}\mbox{[}$\,$\mbox{]}$>$ System\+::patients\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Array de pacientes. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00055}{55}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_a0618d74d329547aa8823a0b24ec1209b}\label{classSystem_a0618d74d329547aa8823a0b24ec1209b} 
+\index{System@{System}!queueRobot@{queueRobot}}
+\index{queueRobot@{queueRobot}!System@{System}}
+\doxysubsubsection{\texorpdfstring{queueRobot}{queueRobot}}
+{\footnotesize\ttfamily std\+::queue$<$\mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}}\texorpdfstring{$\ast$}{*}$>$ System\+::queue\+Robot\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Cola FIFO de robots asistentes. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00085}{85}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}\label{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d} 
+\index{System@{System}!rc@{rc}}
+\index{rc@{rc}!System@{System}}
+\doxysubsubsection{\texorpdfstring{rc}{rc}}
+{\footnotesize\ttfamily int System\+::rc\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Código de retorno de operaciones SQLite. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00100}{100}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_a0f9b3e6440a8e8384f4b1bc537abeb57}\label{classSystem_a0f9b3e6440a8e8384f4b1bc537abeb57} 
+\index{System@{System}!trueno@{trueno}}
+\index{trueno@{trueno}!System@{System}}
+\doxysubsubsection{\texorpdfstring{trueno}{trueno}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} System\+::trueno\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Robot asistente 2. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00075}{75}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+\Hypertarget{classSystem_acb7b1afd5a411be23040983f68f5e744}\label{classSystem_acb7b1afd5a411be23040983f68f5e744} 
+\index{System@{System}!user@{user}}
+\index{user@{user}!System@{System}}
+\doxysubsubsection{\texorpdfstring{user}{user}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classUsers}{Users}}$>$ System\+::user\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Objeto polimórfico del usuario que ha iniciado sesión. 
+
+
+
+Definition at line \mbox{\hyperlink{System_8h_source_l00110}{110}} of file \mbox{\hyperlink{System_8h_source}{System.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{System_8h}{System.\+h}}\item 
+\mbox{\hyperlink{System_8cpp}{System.\+cpp}}\end{DoxyCompactItemize}

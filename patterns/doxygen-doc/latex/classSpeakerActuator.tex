@@ -1,0 +1,116 @@
+\doxysection{Speaker\+Actuator Class Reference}
+\hypertarget{classSpeakerActuator}{}\label{classSpeakerActuator}\index{SpeakerActuator@{SpeakerActuator}}
+
+
+{\ttfamily \#include $<$Speaker\+Actuator.\+h$>$}
+
+
+
+Collaboration diagram for Speaker\+Actuator\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=189pt]{classSpeakerActuator__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classSpeakerActuator_a11577cc69ce14aedac61a79de968b7bd}{Speaker\+Actuator}} (std\+::string \mbox{\hyperlink{classSpeakerActuator_a8070029e78617a41b6c7856916d67d39}{type}}, std\+::string \mbox{\hyperlink{classSpeakerActuator_ae7f88c47435838d6e3024b37d2d3d8df}{actuator\+Id}})
+\item 
+void \mbox{\hyperlink{classSpeakerActuator_aa14430649d2c152b0e1fcb04cfeb77b4}{send\+Information}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classSpeakerActuator_a8070029e78617a41b6c7856916d67d39}{type}}
+\item 
+std\+::string \mbox{\hyperlink{classSpeakerActuator_ae7f88c47435838d6e3024b37d2d3d8df}{actuator\+Id}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{SpeakerActuator_8h_source_l00006}{6}} of file \mbox{\hyperlink{SpeakerActuator_8h_source}{Speaker\+Actuator.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classSpeakerActuator_a11577cc69ce14aedac61a79de968b7bd}\label{classSpeakerActuator_a11577cc69ce14aedac61a79de968b7bd} 
+\index{SpeakerActuator@{SpeakerActuator}!SpeakerActuator@{SpeakerActuator}}
+\index{SpeakerActuator@{SpeakerActuator}!SpeakerActuator@{SpeakerActuator}}
+\doxysubsubsection{\texorpdfstring{SpeakerActuator()}{SpeakerActuator()}}
+{\footnotesize\ttfamily Speaker\+Actuator\+::\+Speaker\+Actuator (\begin{DoxyParamCaption}\item[{std\+::string}]{type,  }\item[{std\+::string}]{actuator\+Id }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{SpeakerActuator_8cpp_source_l00005}{5}} of file \mbox{\hyperlink{SpeakerActuator_8cpp_source}{Speaker\+Actuator.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00006\ \ \ \ \ :\ \mbox{\hyperlink{classSpeakerActuator_a8070029e78617a41b6c7856916d67d39}{type}}(\mbox{\hyperlink{classSpeakerActuator_a8070029e78617a41b6c7856916d67d39}{type}}),\ \mbox{\hyperlink{classSpeakerActuator_ae7f88c47435838d6e3024b37d2d3d8df}{actuatorId}}(\mbox{\hyperlink{classSpeakerActuator_ae7f88c47435838d6e3024b37d2d3d8df}{actuatorId}})\{}
+\DoxyCodeLine{00007\ \ \ \ \ \textcolor{comment}{//\ this-\/>type\ =\ type;}}
+\DoxyCodeLine{00008\ \ \ \ \ \textcolor{comment}{//\ this-\/>actuatorId\ =\ actuatorId;}}
+\DoxyCodeLine{00009\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Altavoz\ creado\ con\ ID:\ "{}}\ <<\ \mbox{\hyperlink{classSpeakerActuator_ae7f88c47435838d6e3024b37d2d3d8df}{actuatorId}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00010\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classSpeakerActuator_ae7f88c47435838d6e3024b37d2d3d8df}{actuator\+Id}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classSpeakerActuator_aa14430649d2c152b0e1fcb04cfeb77b4}\label{classSpeakerActuator_aa14430649d2c152b0e1fcb04cfeb77b4} 
+\index{SpeakerActuator@{SpeakerActuator}!sendInformation@{sendInformation}}
+\index{sendInformation@{sendInformation}!SpeakerActuator@{SpeakerActuator}}
+\doxysubsubsection{\texorpdfstring{sendInformation()}{sendInformation()}}
+{\footnotesize\ttfamily void Speaker\+Actuator\+::send\+Information (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{SpeakerActuator_8cpp_source_l00011}{11}} of file \mbox{\hyperlink{SpeakerActuator_8cpp_source}{Speaker\+Actuator.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00012\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Enviando\ información\ desde\ el\ altavoz...\(\backslash\)n"{}};}
+\DoxyCodeLine{00013\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classSpeakerActuator_ae7f88c47435838d6e3024b37d2d3d8df}\label{classSpeakerActuator_ae7f88c47435838d6e3024b37d2d3d8df} 
+\index{SpeakerActuator@{SpeakerActuator}!actuatorId@{actuatorId}}
+\index{actuatorId@{actuatorId}!SpeakerActuator@{SpeakerActuator}}
+\doxysubsubsection{\texorpdfstring{actuatorId}{actuatorId}}
+{\footnotesize\ttfamily std\+::string Speaker\+Actuator\+::actuator\+Id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{SpeakerActuator_8h_source_l00009}{9}} of file \mbox{\hyperlink{SpeakerActuator_8h_source}{Speaker\+Actuator.\+h}}.
+
+
+
+Referenced by \mbox{\hyperlink{classSpeakerActuator_a11577cc69ce14aedac61a79de968b7bd}{Speaker\+Actuator()}}.
+
+\Hypertarget{classSpeakerActuator_a8070029e78617a41b6c7856916d67d39}\label{classSpeakerActuator_a8070029e78617a41b6c7856916d67d39} 
+\index{SpeakerActuator@{SpeakerActuator}!type@{type}}
+\index{type@{type}!SpeakerActuator@{SpeakerActuator}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily std\+::string Speaker\+Actuator\+::type\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{SpeakerActuator_8h_source_l00008}{8}} of file \mbox{\hyperlink{SpeakerActuator_8h_source}{Speaker\+Actuator.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+notused/\mbox{\hyperlink{SpeakerActuator_8h}{Speaker\+Actuator.\+h}}\item 
+notused/\mbox{\hyperlink{SpeakerActuator_8cpp}{Speaker\+Actuator.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,413 @@
+\doxysection{Doctor Class Reference}
+\hypertarget{classDoctor}{}\label{classDoctor}\index{Doctor@{Doctor}}
+
+
+{\ttfamily \#include $<$Doctor.\+h$>$}
+
+
+
+Inheritance diagram for Doctor\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=129pt]{classDoctor__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Doctor\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{classDoctor__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classDoctor_a358f759a815a561fab52c06470e957ce}{Doctor}} (int \mbox{\hyperlink{classDoctor_aa24051d1f302af4b03d502551c7361c7}{id}}, const std\+::string \&\mbox{\hyperlink{classDoctor_aad4bf4c3ad8420a3f45b72cbf01474bd}{password}}, sqlite3 \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{classDoctor_acb606109c10a45b727b2e511c599131d}{db}})
+\item 
+void \mbox{\hyperlink{classDoctor_a7d4edd588877c388761ea469d97e75b9}{run}} () override
+\item 
+void \mbox{\hyperlink{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea}{show\+Menu}} () override
+\item 
+void \mbox{\hyperlink{classDoctor_a00d4b1de8aba5561527f429cd8b94501}{handle\+Option}} (int \mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}})
+\item 
+std\+::string \mbox{\hyperlink{classDoctor_abdcd156d93c7aaa8a59af9c444229292}{get\+Role}} () const override
+\item 
+void \mbox{\hyperlink{classDoctor_aa71e0fb55a1f065cd461fc15a3d64a54}{modify\+Schedule}} ()
+\item 
+std\+::string \mbox{\hyperlink{classDoctor_ab036dca9306ff35920f71a167d0065e9}{get\+Agenda}} ()
+\item 
+void \mbox{\hyperlink{classDoctor_a29938870650f4d579ca329972b3eadaa}{register\+Attendance}} ()
+\item 
+void \mbox{\hyperlink{classDoctor_a8a7966ea2d16e97228beddc0da5afdea}{write\+Consult\+Notes}} ()
+\item 
+void \mbox{\hyperlink{classDoctor_a2a0aaa81ecdd840f471a939105028404}{show\+Schedule}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classUsers}{Users}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUsers_aba974f615f6764a0972fb7e398b8a770}{Users}} (int \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}}, const std\+::string \&\mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}})
+\item 
+virtual \mbox{\hyperlink{classUsers_a33ff9aadcaef989bf3c8570358f791f6}{\texorpdfstring{$\sim$}{\string~}\+Users}} ()
+\item 
+int \mbox{\hyperlink{classUsers_a89125317b70d49621ca16d6e8d8f1568}{get\+Id}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classDoctor_aa24051d1f302af4b03d502551c7361c7}{id}}
+\item 
+\mbox{\hyperlink{structContactData}{Contact\+Data}} \mbox{\hyperlink{classDoctor_a9985051e0177276839b82e7d2d0b3704}{data}}
+\item 
+std\+::string \mbox{\hyperlink{classDoctor_aad4bf4c3ad8420a3f45b72cbf01474bd}{password}}
+\item 
+std\+::string \mbox{\hyperlink{classDoctor_a0af6906851207d4d36aac959dd747d11}{specialty}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classSchedule}{Schedule}} $>$ \mbox{\hyperlink{classDoctor_a29554930d6ffb9b064a0e4560f7f99af}{doctor\+Agenda}}
+\item 
+sqlite3 \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classDoctor_acb606109c10a45b727b2e511c599131d}{db}}
+\item 
+int \mbox{\hyperlink{classDoctor_a8760c8b74a8bd99172fb1cf1dbb2b6b5}{rc}}
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classDoctor_a3e0dc9aff52336ae558441f43f738326}{err\+Msg}} = 0
+\item 
+int \mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00010}{10}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classDoctor_a358f759a815a561fab52c06470e957ce}\label{classDoctor_a358f759a815a561fab52c06470e957ce} 
+\index{Doctor@{Doctor}!Doctor@{Doctor}}
+\index{Doctor@{Doctor}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{Doctor()}{Doctor()}}
+{\footnotesize\ttfamily Doctor\+::\+Doctor (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{const std\+::string \&}]{password,  }\item[{sqlite3 \texorpdfstring{$\ast$}{*}}]{db }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00005}{5}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00005\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{classUsers}{Users}}(\textcolor{keywordtype}{id},\ \mbox{\hyperlink{classDoctor_aad4bf4c3ad8420a3f45b72cbf01474bd}{password}}),\ \mbox{\hyperlink{classDoctor_acb606109c10a45b727b2e511c599131d}{db}}(\mbox{\hyperlink{classDoctor_acb606109c10a45b727b2e511c599131d}{db}}),\ \mbox{\hyperlink{classDoctor_a8760c8b74a8bd99172fb1cf1dbb2b6b5}{rc}}(0)\ \{}
+\DoxyCodeLine{00006\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classDoctor_ab036dca9306ff35920f71a167d0065e9}\label{classDoctor_ab036dca9306ff35920f71a167d0065e9} 
+\index{Doctor@{Doctor}!getAgenda@{getAgenda}}
+\index{getAgenda@{getAgenda}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{getAgenda()}{getAgenda()}}
+{\footnotesize\ttfamily std\+::string Doctor\+::get\+Agenda (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00062}{62}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00062\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00063\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Obteniendo\ agenda\ médica...\(\backslash\)n"{}};}
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}Agenda\ Médica"{}};}
+\DoxyCodeLine{00065\ \ \ \ \ \textcolor{comment}{//\ return\ agenda.get();}}
+\DoxyCodeLine{00066\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDoctor_abdcd156d93c7aaa8a59af9c444229292}\label{classDoctor_abdcd156d93c7aaa8a59af9c444229292} 
+\index{Doctor@{Doctor}!getRole@{getRole}}
+\index{getRole@{getRole}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{getRole()}{getRole()}}
+{\footnotesize\ttfamily std\+::string Doctor\+::get\+Role (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_abe811b82208d664e092da2206f447e17}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00053}{53}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}doctor"{}};}
+\DoxyCodeLine{00055\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDoctor_a00d4b1de8aba5561527f429cd8b94501}\label{classDoctor_a00d4b1de8aba5561527f429cd8b94501} 
+\index{Doctor@{Doctor}!handleOption@{handleOption}}
+\index{handleOption@{handleOption}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{handleOption()}{handleOption()}}
+{\footnotesize\ttfamily void Doctor\+::handle\+Option (\begin{DoxyParamCaption}\item[{int}]{option }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00030}{30}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordflow}{switch}\ (\mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}})\ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a29938870650f4d579ca329972b3eadaa}{registerAttendance}}();}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_aa71e0fb55a1f065cd461fc15a3d64a54}{modifySchedule}}();}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a8a7966ea2d16e97228beddc0da5afdea}{writeConsultNotes}}();\ \textcolor{comment}{//\ derivamos\ a\ la\ función\ que\ asigna\ un\ robot\ al\ paciente}}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a2a0aaa81ecdd840f471a939105028404}{showSchedule}}();}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Cerrando\ sesión...\ Regresando\ al\ menú\ prinicipal\ \(\backslash\)n"{}};}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Opción\ no\ válida.\ Intente\ de\ nuevo.\(\backslash\)n"{}};\ \textcolor{comment}{//\ vuelve\ a\ derivar\ al\ menú\ y\ luego\ al\ cin}}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00050\ \ \ \ \ \}}
+\DoxyCodeLine{00051\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDoctor_aa71e0fb55a1f065cd461fc15a3d64a54}\label{classDoctor_aa71e0fb55a1f065cd461fc15a3d64a54} 
+\index{Doctor@{Doctor}!modifySchedule@{modifySchedule}}
+\index{modifySchedule@{modifySchedule}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{modifySchedule()}{modifySchedule()}}
+{\footnotesize\ttfamily void Doctor\+::modify\+Schedule (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00057}{57}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00058\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Mostrando\ horario\ médico...\(\backslash\)n"{}};}
+\DoxyCodeLine{00059\ \ \ \ \ \textcolor{comment}{//\ aún\ no\ sé\ muy\ bien\ como\ hacerlo}}
+\DoxyCodeLine{00060\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDoctor_a29938870650f4d579ca329972b3eadaa}\label{classDoctor_a29938870650f4d579ca329972b3eadaa} 
+\index{Doctor@{Doctor}!registerAttendance@{registerAttendance}}
+\index{registerAttendance@{registerAttendance}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{registerAttendance()}{registerAttendance()}}
+{\footnotesize\ttfamily void Doctor\+::register\+Attendance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00068}{68}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00068\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00069\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Registrando\ asistencia...\(\backslash\)n"{}};}
+\DoxyCodeLine{00070\ \ \ \ \ \textcolor{comment}{/*\  }}
+\DoxyCodeLine{00071\ \textcolor{comment}{\ \ \ \ Seleccione\ una\ opción: }}
+\DoxyCodeLine{00072\ \textcolor{comment}{\ \ \ \ \ \ \ \ 1.\ El\ paciente\ asistió }}
+\DoxyCodeLine{00073\ \textcolor{comment}{\ \ \ \ \ \ \ \ 2.\ El\ paciente\ no\ asistió }}
+\DoxyCodeLine{00074\ \textcolor{comment}{\ \ \ \ \ \ \ \ ... }}
+\DoxyCodeLine{00075\ \textcolor{comment}{\ \ \ \ */}}
+\DoxyCodeLine{00076\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDoctor_a7d4edd588877c388761ea469d97e75b9}\label{classDoctor_a7d4edd588877c388761ea469d97e75b9} 
+\index{Doctor@{Doctor}!run@{run}}
+\index{run@{run}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void Doctor\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_a344e31848eda421a0e30ad7cf74b9be9}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00008}{8}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00008\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}}\ !=\ 5)\ \{\ \textcolor{comment}{//\ protección\ de\ la\ entrada}}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea}{showMenu}}();\ \textcolor{comment}{//\ cout\ del\ menú}}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ std::cin\ >>\ \mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}};\ \textcolor{comment}{//\ lectura\ por\ terminal}}
+\DoxyCodeLine{00012\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a00d4b1de8aba5561527f429cd8b94501}{handleOption}}(\mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}});\ \textcolor{comment}{//\ llamada\ a\ la\ función\ que\ deriva\ a\ un\ switch\ para\ cada\ caso}}
+\DoxyCodeLine{00013\ \ \ \ \ \}}
+\DoxyCodeLine{00014\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea}\label{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea} 
+\index{Doctor@{Doctor}!showMenu@{showMenu}}
+\index{showMenu@{showMenu}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{showMenu()}{showMenu()}}
+{\footnotesize\ttfamily void Doctor\+::show\+Menu (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_adcdc893f844f37e1e9f900cca113f91a}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00016}{16}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00017\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}}}
+\DoxyCodeLine{00018\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;33m"{}}}
+\DoxyCodeLine{00019\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}MENÚ\ DOCTOR\(\backslash\)n"{}}}
+\DoxyCodeLine{00020\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Seleccione\ una\ opción:\(\backslash\)n"{}}}
+\DoxyCodeLine{00021\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}1.\ Confirmar\ asistencia\(\backslash\)n"{}}}
+\DoxyCodeLine{00022\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}2.\ Modificar\ agenda\(\backslash\)n"{}}}
+\DoxyCodeLine{00023\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}3.\ Añadir\ notas\ de\ cita\(\backslash\)n"{}}}
+\DoxyCodeLine{00024\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}4.\ Mostrar\ agenda\(\backslash\)n"{}}}
+\DoxyCodeLine{00025\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}5.\ Cerrar\ sesión\(\backslash\)n"{}}}
+\DoxyCodeLine{00026\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}}
+\DoxyCodeLine{00027\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}};}
+\DoxyCodeLine{00028\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDoctor_a2a0aaa81ecdd840f471a939105028404}\label{classDoctor_a2a0aaa81ecdd840f471a939105028404} 
+\index{Doctor@{Doctor}!showSchedule@{showSchedule}}
+\index{showSchedule@{showSchedule}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{showSchedule()}{showSchedule()}}
+{\footnotesize\ttfamily void Doctor\+::show\+Schedule (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00083}{83}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00083\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00084\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Mostrando\ su\ agenda...\(\backslash\)n"{}};}
+\DoxyCodeLine{00085\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDoctor_a8a7966ea2d16e97228beddc0da5afdea}\label{classDoctor_a8a7966ea2d16e97228beddc0da5afdea} 
+\index{Doctor@{Doctor}!writeConsultNotes@{writeConsultNotes}}
+\index{writeConsultNotes@{writeConsultNotes}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{writeConsultNotes()}{writeConsultNotes()}}
+{\footnotesize\ttfamily void Doctor\+::write\+Consult\+Notes (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8cpp_source_l00078}{78}} of file \mbox{\hyperlink{Doctor_8cpp_source}{Doctor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00078\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00079\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Agregando\ notas\ de\ consulta...\(\backslash\)n"{}};}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{comment}{//\ deberá\ poder\ añadir\ notas\ sobre\ la\ consulta\ mediante\ un\ std::cin}}
+\DoxyCodeLine{00081\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classDoctor_a9985051e0177276839b82e7d2d0b3704}\label{classDoctor_a9985051e0177276839b82e7d2d0b3704} 
+\index{Doctor@{Doctor}!data@{data}}
+\index{data@{data}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{data}{data}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structContactData}{Contact\+Data}} Doctor\+::data\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00014}{14}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+\Hypertarget{classDoctor_acb606109c10a45b727b2e511c599131d}\label{classDoctor_acb606109c10a45b727b2e511c599131d} 
+\index{Doctor@{Doctor}!db@{db}}
+\index{db@{db}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{db}{db}}
+{\footnotesize\ttfamily sqlite3\texorpdfstring{$\ast$}{*} Doctor\+::db\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00019}{19}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+\Hypertarget{classDoctor_a29554930d6ffb9b064a0e4560f7f99af}\label{classDoctor_a29554930d6ffb9b064a0e4560f7f99af} 
+\index{Doctor@{Doctor}!doctorAgenda@{doctorAgenda}}
+\index{doctorAgenda@{doctorAgenda}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{doctorAgenda}{doctorAgenda}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classSchedule}{Schedule}}$>$ Doctor\+::doctor\+Agenda\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00018}{18}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+\Hypertarget{classDoctor_a3e0dc9aff52336ae558441f43f738326}\label{classDoctor_a3e0dc9aff52336ae558441f43f738326} 
+\index{Doctor@{Doctor}!errMsg@{errMsg}}
+\index{errMsg@{errMsg}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{errMsg}{errMsg}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} Doctor\+::err\+Msg = 0\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00021}{21}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+\Hypertarget{classDoctor_aa24051d1f302af4b03d502551c7361c7}\label{classDoctor_aa24051d1f302af4b03d502551c7361c7} 
+\index{Doctor@{Doctor}!id@{id}}
+\index{id@{id}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily int Doctor\+::id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00012}{12}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+\Hypertarget{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}\label{classDoctor_ad7ebc0c389981fa8253c83dfa489d563} 
+\index{Doctor@{Doctor}!option@{option}}
+\index{option@{option}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{option}{option}}
+{\footnotesize\ttfamily int Doctor\+::option\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00022}{22}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+\Hypertarget{classDoctor_aad4bf4c3ad8420a3f45b72cbf01474bd}\label{classDoctor_aad4bf4c3ad8420a3f45b72cbf01474bd} 
+\index{Doctor@{Doctor}!password@{password}}
+\index{password@{password}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{password}{password}}
+{\footnotesize\ttfamily std\+::string Doctor\+::password\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00015}{15}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+\Hypertarget{classDoctor_a8760c8b74a8bd99172fb1cf1dbb2b6b5}\label{classDoctor_a8760c8b74a8bd99172fb1cf1dbb2b6b5} 
+\index{Doctor@{Doctor}!rc@{rc}}
+\index{rc@{rc}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{rc}{rc}}
+{\footnotesize\ttfamily int Doctor\+::rc\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00020}{20}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+\Hypertarget{classDoctor_a0af6906851207d4d36aac959dd747d11}\label{classDoctor_a0af6906851207d4d36aac959dd747d11} 
+\index{Doctor@{Doctor}!specialty@{specialty}}
+\index{specialty@{specialty}!Doctor@{Doctor}}
+\doxysubsubsection{\texorpdfstring{specialty}{specialty}}
+{\footnotesize\ttfamily std\+::string Doctor\+::specialty\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Doctor_8h_source_l00016}{16}} of file \mbox{\hyperlink{Doctor_8h_source}{Doctor.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Doctor_8h}{Doctor.\+h}}\item 
+\mbox{\hyperlink{Doctor_8cpp}{Doctor.\+cpp}}\end{DoxyCompactItemize}

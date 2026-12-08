@@ -1,0 +1,152 @@
+\doxysection{Developer Class Reference}
+\hypertarget{classDeveloper}{}\label{classDeveloper}\index{Developer@{Developer}}
+
+
+{\ttfamily \#include $<$Developer.\+h$>$}
+
+
+
+Collaboration diagram for Developer\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=169pt]{classDeveloper__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classDeveloper_a32aaad5b8cab59aab4cfc06420dbbceb}{Developer}} (std\+::string id, std\+::string \mbox{\hyperlink{classDeveloper_abf6465e4bbff83816f74f161b53a79ce}{data}}, std\+::string \mbox{\hyperlink{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d}{password}})
+\item 
+void \mbox{\hyperlink{classDeveloper_a51097f4466b6dc5d22ad82e7c90bad2d}{add\+Admin}} ()
+\item 
+void \mbox{\hyperlink{classDeveloper_a4bd3fe96da9d9c97b67692e77b06336f}{register\+User}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classDeveloper_ac501f0f5ec0702ed0eb844171e0b85d2}{developer\+Id}}
+\item 
+std\+::string \mbox{\hyperlink{classDeveloper_abf6465e4bbff83816f74f161b53a79ce}{data}}
+\item 
+std\+::string \mbox{\hyperlink{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d}{password}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAdmin}{Admin}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classDeveloper_a1f86c8237d47794ce1c09dd625c9b19b}{admins}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{Developer_8h_source_l00008}{8}} of file \mbox{\hyperlink{Developer_8h_source}{Developer.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classDeveloper_a32aaad5b8cab59aab4cfc06420dbbceb}\label{classDeveloper_a32aaad5b8cab59aab4cfc06420dbbceb} 
+\index{Developer@{Developer}!Developer@{Developer}}
+\index{Developer@{Developer}!Developer@{Developer}}
+\doxysubsubsection{\texorpdfstring{Developer()}{Developer()}}
+{\footnotesize\ttfamily Developer\+::\+Developer (\begin{DoxyParamCaption}\item[{std\+::string}]{id,  }\item[{std\+::string}]{data,  }\item[{std\+::string}]{password }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Developer_8cpp_source_l00005}{5}} of file \mbox{\hyperlink{Developer_8cpp_source}{Developer.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00006\ \ \ \ \ :\ \mbox{\hyperlink{classDeveloper_ac501f0f5ec0702ed0eb844171e0b85d2}{developerId}}(\textcolor{keywordtype}{id}),\ \mbox{\hyperlink{classDeveloper_abf6465e4bbff83816f74f161b53a79ce}{data}}(\mbox{\hyperlink{classDeveloper_abf6465e4bbff83816f74f161b53a79ce}{data}}),\ \mbox{\hyperlink{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d}{password}}(\mbox{\hyperlink{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d}{password}})\ \{}
+\DoxyCodeLine{00007\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Desarrollador\ creado\ con\ ID:\ "{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00008\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classDeveloper_a51097f4466b6dc5d22ad82e7c90bad2d}\label{classDeveloper_a51097f4466b6dc5d22ad82e7c90bad2d} 
+\index{Developer@{Developer}!addAdmin@{addAdmin}}
+\index{addAdmin@{addAdmin}!Developer@{Developer}}
+\doxysubsubsection{\texorpdfstring{addAdmin()}{addAdmin()}}
+{\footnotesize\ttfamily void Developer\+::add\+Admin (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Developer_8cpp_source_l00010}{10}} of file \mbox{\hyperlink{Developer_8cpp_source}{Developer.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00011\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Dando\ de\ alta\ un\ administrador...\(\backslash\)n"{}};}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{comment}{/*}}
+\DoxyCodeLine{00013\ \textcolor{comment}{\ \ \ \ FUTURO:\ std::unique\_ptr<Admin>\ nuevoAdmin\ =\ std::make\_unique<Admin>(...); }}
+\DoxyCodeLine{00014\ \textcolor{comment}{\ \ \ \ */}}
+\DoxyCodeLine{00015\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classDeveloper_a4bd3fe96da9d9c97b67692e77b06336f}\label{classDeveloper_a4bd3fe96da9d9c97b67692e77b06336f} 
+\index{Developer@{Developer}!registerUser@{registerUser}}
+\index{registerUser@{registerUser}!Developer@{Developer}}
+\doxysubsubsection{\texorpdfstring{registerUser()}{registerUser()}}
+{\footnotesize\ttfamily void Developer\+::register\+User (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Developer_8cpp_source_l00017}{17}} of file \mbox{\hyperlink{Developer_8cpp_source}{Developer.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00018\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Registrando\ desarrollador...\(\backslash\)n"{}};}
+\DoxyCodeLine{00019\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classDeveloper_a1f86c8237d47794ce1c09dd625c9b19b}\label{classDeveloper_a1f86c8237d47794ce1c09dd625c9b19b} 
+\index{Developer@{Developer}!admins@{admins}}
+\index{admins@{admins}!Developer@{Developer}}
+\doxysubsubsection{\texorpdfstring{admins}{admins}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classAdmin}{Admin}}\mbox{[}$\,$\mbox{]}$>$ Developer\+::admins\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Developer_8h_source_l00013}{13}} of file \mbox{\hyperlink{Developer_8h_source}{Developer.\+h}}.
+
+\Hypertarget{classDeveloper_abf6465e4bbff83816f74f161b53a79ce}\label{classDeveloper_abf6465e4bbff83816f74f161b53a79ce} 
+\index{Developer@{Developer}!data@{data}}
+\index{data@{data}!Developer@{Developer}}
+\doxysubsubsection{\texorpdfstring{data}{data}}
+{\footnotesize\ttfamily std\+::string Developer\+::data\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Developer_8h_source_l00011}{11}} of file \mbox{\hyperlink{Developer_8h_source}{Developer.\+h}}.
+
+\Hypertarget{classDeveloper_ac501f0f5ec0702ed0eb844171e0b85d2}\label{classDeveloper_ac501f0f5ec0702ed0eb844171e0b85d2} 
+\index{Developer@{Developer}!developerId@{developerId}}
+\index{developerId@{developerId}!Developer@{Developer}}
+\doxysubsubsection{\texorpdfstring{developerId}{developerId}}
+{\footnotesize\ttfamily std\+::string Developer\+::developer\+Id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Developer_8h_source_l00010}{10}} of file \mbox{\hyperlink{Developer_8h_source}{Developer.\+h}}.
+
+\Hypertarget{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d}\label{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d} 
+\index{Developer@{Developer}!password@{password}}
+\index{password@{password}!Developer@{Developer}}
+\doxysubsubsection{\texorpdfstring{password}{password}}
+{\footnotesize\ttfamily std\+::string Developer\+::password\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Developer_8h_source_l00012}{12}} of file \mbox{\hyperlink{Developer_8h_source}{Developer.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+notused/\mbox{\hyperlink{Developer_8h}{Developer.\+h}}\item 
+notused/\mbox{\hyperlink{Developer_8cpp}{Developer.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,44 @@
+\doxysection{Patient.\+h}
+\hypertarget{Patient_8h_source}{}\label{Patient_8h_source}\mbox{\hyperlink{Patient_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ PATIENT\_H}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ PATIENT\_H}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <sqlite3.h>}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00007}00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Users_8h}{Users.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00008}00008\ }
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00009}\mbox{\hyperlink{classPatient}{00009}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classPatient}{Patient}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classUsers}{Users}}\ \{}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00010}00010\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00011}\mbox{\hyperlink{classPatient_a32d1aca4b7a5b4fd8e90c78e81ce2bde}{00011}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classPatient_a32d1aca4b7a5b4fd8e90c78e81ce2bde}{id}};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00012}\mbox{\hyperlink{classPatient_a2af6f09f58e14a9a25961cb486654af1}{00012}}\ \ \ \ \ \mbox{\hyperlink{structContactData}{ContactData}}\ \mbox{\hyperlink{classPatient_a2af6f09f58e14a9a25961cb486654af1}{data}};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00013}\mbox{\hyperlink{classPatient_a9cc05cbc4b16e2b38128a660c4390971}{00013}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classPatient_a9cc05cbc4b16e2b38128a660c4390971}{password}};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00014}\mbox{\hyperlink{classPatient_a687635171319711cbe893a7b5520ea13}{00014}}\ \ \ \ \ sqlite3*\ \mbox{\hyperlink{classPatient_a687635171319711cbe893a7b5520ea13}{db}};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00015}\mbox{\hyperlink{classPatient_ad375c5e1fc36ada7b24ad45a1230d2c6}{00015}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classPatient_ad375c5e1fc36ada7b24ad45a1230d2c6}{rc}};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00016}\mbox{\hyperlink{classPatient_a708de50e7828540f19a2c20065343d25}{00016}}\ \ \ \ \ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{classPatient_a708de50e7828540f19a2c20065343d25}{errMsg}}\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00017}\mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{00017}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}};\ \textcolor{comment}{//\ será\ nuestro\ std::cin\ para\ seleccionar\ en\ el\ menú}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00018}00018\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00019}00019\ \ \ \ \ \textcolor{comment}{//\ constructor}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00020}00020\ \ \ \ \ \mbox{\hyperlink{classPatient}{Patient}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classPatient_a9cc05cbc4b16e2b38128a660c4390971}{password}},\ sqlite3*\ \mbox{\hyperlink{classPatient_a687635171319711cbe893a7b5520ea13}{db}});\ \ \ }
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00021}00021\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a15108c2675c15205cb1c5a69679546e8}{run}}()\ \textcolor{keyword}{override};\ }
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00022}00022\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a037305c60089fdfe1596ec046d32bd5a}{showMenu}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00023}00023\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a773ff9fa11dc2c7efa2cc651bdb15d63}{handleOption}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}});}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00024}00024\ \ \ \ \ std::string\ \mbox{\hyperlink{classPatient_ab27a57605f01e0774de87e7e8c0a9ad7}{getRole}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00025}00025\ \ \ \ \ \textcolor{comment}{//\ solicitud\ de\ una\ cita}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00026}00026\ \ \ \ \ \textcolor{comment}{//\ Appointment\ requestAppointment();}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00027}00027\ \ \ \ \ \textcolor{comment}{//\ modificación\ y\ gestión\ de\ los\ datos\ personales}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00028}00028\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a0024a10d92239f7eb01af2ecb6ce2dfb}{manageData}}();}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00029}00029\ \ \ \ \ \textcolor{comment}{//\ historial\ de\ citas}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00030}00030\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_af538c347c521bc086a318c05f8e80860}{showAppointments}}();}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00031}00031\ \ \ \ \ \textcolor{comment}{//\ modificación/cancelación\ de\ una\ cita}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00032}00032\ \ \ \ \ \textcolor{comment}{//\ Appointment\ modifyAppointment();}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00033}00033\ \ \ \ \ \textcolor{comment}{//\ confirmación\ de\ la\ asistencia\ a\ una\ cita\ o\ en\ su\ defecto\ su\ ausencia}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00034}00034\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classPatient_a48215cc43b7cddcfebf142ce989f2998}{confirmAttendance}}();}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00035}00035\ \ \ \ \ \textcolor{comment}{//\ patrón\ prototype\ -\/-\/-\/}}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00036}00036\ \ \ \ \ std::shared\_ptr<Users>\ \mbox{\hyperlink{classPatient_ae66bdad0de1e4928cd36249cbd843e22}{clone}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classPatient_a9cc05cbc4b16e2b38128a660c4390971}{password}})\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00037}00037\ \};}
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00038}00038\ }
+\DoxyCodeLine{\Hypertarget{Patient_8h_source_l00039}00039\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

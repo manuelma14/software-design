@@ -1,0 +1,7 @@
+<map id="System::getSystem" name="System::getSystem">
+<area shape="rect" id="Node000001" title="Devuelve la instancia del System." alt="" coords="5,5,155,31"/>
+<area shape="rect" id="Node000002" href="$classSystem.html#ae317936c9bcf1374d61745572e0f2f8a" title="Constructor de la clase System siguiendo el patrón Singlenton." alt="" coords="203,5,331,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="155,15,189,15,189,21,155,21"/>
+<area shape="rect" id="Node000003" href="$classUsersManager.html#a05b936ed1ed6260b98d14903e4852d68" title=" " alt="" coords="379,5,603,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="331,15,365,15,365,21,331,21"/>
+</map>

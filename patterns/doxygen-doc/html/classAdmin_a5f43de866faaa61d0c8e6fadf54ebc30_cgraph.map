@@ -1,0 +1,11 @@
+<map id="Admin::run" name="Admin::run">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,55,99,80"/>
+<area shape="rect" id="Node000002" href="$classAdmin.html#a3d86f15760675efd7c6a3d1eb24c73d0" title=" " alt="" coords="169,5,327,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="98,52,146,39,178,31,180,37,147,45,100,57"/>
+<area shape="rect" id="Node000003" href="$classAdmin.html#a2c192a226b865868b6197cd917a16fc5" title=" " alt="" coords="147,55,349,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="99,65,133,65,133,70,99,70"/>
+<area shape="rect" id="Node000005" href="$classAdmin.html#a4678430f3f060a79b3864ae40c50984e" title=" " alt="" coords="177,104,319,129"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="100,77,147,89,184,98,183,103,146,94,98,82"/>
+<area shape="rect" id="Node000004" href="$classAdmin.html#a0512d8c172440cc7f2c431e88b63e722" title=" " alt="" coords="397,55,580,80"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="350,65,383,65,383,70,350,70"/>
+</map>

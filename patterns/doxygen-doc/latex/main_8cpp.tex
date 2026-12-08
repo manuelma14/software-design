@@ -1,0 +1,62 @@
+\doxysection{main.\+cpp File Reference}
+\hypertarget{main_8cpp}{}\label{main_8cpp}\index{main.cpp@{main.cpp}}
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$queue$>$}\newline
+{\ttfamily \#include $<$thread$>$}\newline
+{\ttfamily \#include $<$memory$>$}\newline
+{\ttfamily \#include $<$chrono$>$}\newline
+{\ttfamily \#include "{}Admin.\+h"{}}\newline
+{\ttfamily \#include "{}Doctor.\+h"{}}\newline
+{\ttfamily \#include "{}Patient.\+h"{}}\newline
+{\ttfamily \#include "{}Assistant\+Robot.\+h"{}}\newline
+{\ttfamily \#include "{}System.\+h"{}}\newline
+{\ttfamily \#include "{}Users.\+h"{}}\newline
+{\ttfamily \#include "{}Errors.\+h"{}}\newline
+Include dependency graph for main.\+cpp\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{main_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}} ()
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}\label{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4} 
+\index{main.cpp@{main.cpp}!main@{main}}
+\index{main@{main}!main.cpp@{main.cpp}}
+\doxysubsubsection{\texorpdfstring{main()}{main()}}
+{\footnotesize\ttfamily int main (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{main_8cpp_source_l00029}{29}} of file \mbox{\hyperlink{main_8cpp_source}{main.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00029\ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00030\ \ \ \ \ \textcolor{comment}{//\ ver\ clase\ System\ para\ más\ profundidad!\ Usamos\ System\ para\ crear\ una\ claridad\ visual!}}
+\DoxyCodeLine{00031\ \ \ \ \ \mbox{\hyperlink{classSystem}{System}}*\ hospitalSystem\ =\ \mbox{\hyperlink{classSystem_afb7a4e0bb717e1f3eb46178609dc54d1}{System::getSystem}}();\ \textcolor{comment}{//\ patrón\ Singlenton}}
+\DoxyCodeLine{00032\ \ \ \ \ hospitalSystem-\/>\mbox{\hyperlink{classSystem_afa39feb75f96798930f4bfb48205f40b}{run}}();\ \textcolor{comment}{//\ corre\ el\ menú\ principal}}
+\DoxyCodeLine{00033\ \ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{00034\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classSystem_afb7a4e0bb717e1f3eb46178609dc54d1}{System\+::get\+System()}}, and \mbox{\hyperlink{classSystem_afa39feb75f96798930f4bfb48205f40b}{System\+::run()}}.
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{main_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4_cgraph}
+\end{center}
+\end{figure}

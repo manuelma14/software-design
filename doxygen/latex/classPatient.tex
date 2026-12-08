@@ -1,0 +1,356 @@
+\doxysection{Patient Class Reference}
+\hypertarget{classPatient}{}\label{classPatient}\index{Patient@{Patient}}
+
+
+{\ttfamily \#include $<$Patient.\+h$>$}
+
+
+
+Inheritance diagram for Patient\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=130pt]{classPatient__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Patient\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{classPatient__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classPatient_a357da74706d5c1ba09af9af09ced1b11}{Patient}} (int \mbox{\hyperlink{classPatient_a32d1aca4b7a5b4fd8e90c78e81ce2bde}{id}}, const std\+::string \&\mbox{\hyperlink{classPatient_a9cc05cbc4b16e2b38128a660c4390971}{password}})
+\item 
+void \mbox{\hyperlink{classPatient_a15108c2675c15205cb1c5a69679546e8}{run}} () override
+\item 
+void \mbox{\hyperlink{classPatient_a037305c60089fdfe1596ec046d32bd5a}{show\+Menu}} () override
+\item 
+void \mbox{\hyperlink{classPatient_a773ff9fa11dc2c7efa2cc651bdb15d63}{handle\+Option}} (int \mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}})
+\item 
+std\+::string \mbox{\hyperlink{classPatient_ab27a57605f01e0774de87e7e8c0a9ad7}{get\+Role}} () const override
+\item 
+\mbox{\hyperlink{classAppointment}{Appointment}} \mbox{\hyperlink{classPatient_a37ff67064f937f9283f238b17ebe10e5}{request\+Appointment}} ()
+\item 
+void \mbox{\hyperlink{classPatient_a0024a10d92239f7eb01af2ecb6ce2dfb}{manage\+Data}} ()
+\item 
+void \mbox{\hyperlink{classPatient_af538c347c521bc086a318c05f8e80860}{show\+Appointments}} ()
+\item 
+\mbox{\hyperlink{classAppointment}{Appointment}} \mbox{\hyperlink{classPatient_a505f9ce0d8ca6b4006aed4704923f43a}{modify\+Appointment}} ()
+\item 
+void \mbox{\hyperlink{classPatient_a48215cc43b7cddcfebf142ce989f2998}{confirm\+Attendance}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classUsers}{Users}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUsers_aba974f615f6764a0972fb7e398b8a770}{Users}} (int \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}}, const std\+::string \&\mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}})
+\item 
+virtual \mbox{\hyperlink{classUsers_a33ff9aadcaef989bf3c8570358f791f6}{\texorpdfstring{$\sim$}{\string~}\+Users}} ()
+\item 
+int \mbox{\hyperlink{classUsers_a89125317b70d49621ca16d6e8d8f1568}{get\+Id}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classPatient_a32d1aca4b7a5b4fd8e90c78e81ce2bde}{id}}
+\item 
+\mbox{\hyperlink{structContactData}{Contact\+Data}} \mbox{\hyperlink{classPatient_a2af6f09f58e14a9a25961cb486654af1}{data}}
+\item 
+std\+::string \mbox{\hyperlink{classPatient_a9cc05cbc4b16e2b38128a660c4390971}{password}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classAppointment}{Appointment}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classPatient_a4c1f485084bea00bb8ee679ce94fdc34}{appointments}}
+\item 
+int \mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{Patient_8h_source_l00009}{9}} of file \mbox{\hyperlink{Patient_8h_source}{Patient.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classPatient_a357da74706d5c1ba09af9af09ced1b11}\label{classPatient_a357da74706d5c1ba09af9af09ced1b11} 
+\index{Patient@{Patient}!Patient@{Patient}}
+\index{Patient@{Patient}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{Patient()}{Patient()}}
+{\footnotesize\ttfamily Patient\+::\+Patient (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{const std\+::string \&}]{password }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00005}{5}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00006\ \ \ \ \ :\ \mbox{\hyperlink{classUsers}{Users}}(\textcolor{keywordtype}{id},\ \mbox{\hyperlink{classPatient_a9cc05cbc4b16e2b38128a660c4390971}{password}})\ \{}
+\DoxyCodeLine{00007\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Paciente\ creado\ con\ ID:\ "{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00008\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classPatient_a48215cc43b7cddcfebf142ce989f2998}\label{classPatient_a48215cc43b7cddcfebf142ce989f2998} 
+\index{Patient@{Patient}!confirmAttendance@{confirmAttendance}}
+\index{confirmAttendance@{confirmAttendance}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{confirmAttendance()}{confirmAttendance()}}
+{\footnotesize\ttfamily void Patient\+::confirm\+Attendance (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00076}{76}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00076\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00077\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Confirmando\ asistencia...\(\backslash\)n"{}};}
+\DoxyCodeLine{00078\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classPatient_ab27a57605f01e0774de87e7e8c0a9ad7}\label{classPatient_ab27a57605f01e0774de87e7e8c0a9ad7} 
+\index{Patient@{Patient}!getRole@{getRole}}
+\index{getRole@{getRole}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{getRole()}{getRole()}}
+{\footnotesize\ttfamily std\+::string Patient\+::get\+Role (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_abe811b82208d664e092da2206f447e17}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00051}{51}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00051\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00052\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}patient"{}};}
+\DoxyCodeLine{00053\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classPatient_a773ff9fa11dc2c7efa2cc651bdb15d63}\label{classPatient_a773ff9fa11dc2c7efa2cc651bdb15d63} 
+\index{Patient@{Patient}!handleOption@{handleOption}}
+\index{handleOption@{handleOption}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{handleOption()}{handleOption()}}
+{\footnotesize\ttfamily void Patient\+::handle\+Option (\begin{DoxyParamCaption}\item[{int}]{option }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00033}{33}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00034\ \ \ \ \ \textcolor{keywordflow}{switch}\ (\mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}})\ \{}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classPatient_a37ff67064f937f9283f238b17ebe10e5}{requestAppointment}}();}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classPatient_af538c347c521bc086a318c05f8e80860}{showAppointments}}();}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Cerrando\ sesión...\ Regresando\ al\ menú\ prinicipal\ \(\backslash\)n"{}};}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Opción\ no\ válida.\ Intente\ de\ nuevo.\(\backslash\)n"{}};\ \textcolor{comment}{//\ vuelve\ a\ derivar\ al\ menú\ y\ luego\ al\ cin}}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00047\ \ \ \ \ \}}
+\DoxyCodeLine{00048\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classPatient_a0024a10d92239f7eb01af2ecb6ce2dfb}\label{classPatient_a0024a10d92239f7eb01af2ecb6ce2dfb} 
+\index{Patient@{Patient}!manageData@{manageData}}
+\index{manageData@{manageData}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{manageData()}{manageData()}}
+{\footnotesize\ttfamily void Patient\+::manage\+Data (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00061}{61}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00061\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00062\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Gestionando\ datos\ del\ paciente...\(\backslash\)n"{}};}
+\DoxyCodeLine{00063\ \ \ \ \ \textcolor{comment}{//\ getContactData();}}
+\DoxyCodeLine{00064\ \ \ \ \ \textcolor{comment}{//\ std::cout\ <<\ "{}Qué\ dato\ desea\ modificar:"{}\ ...}}
+\DoxyCodeLine{00065\ \}\ }
+
+\end{DoxyCode}
+\Hypertarget{classPatient_a505f9ce0d8ca6b4006aed4704923f43a}\label{classPatient_a505f9ce0d8ca6b4006aed4704923f43a} 
+\index{Patient@{Patient}!modifyAppointment@{modifyAppointment}}
+\index{modifyAppointment@{modifyAppointment}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{modifyAppointment()}{modifyAppointment()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classAppointment}{Appointment}} Patient\+::modify\+Appointment (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00071}{71}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00072\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Modificando\ cita...\(\backslash\)n"{}};}
+\DoxyCodeLine{00073\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAppointment}{Appointment}}();}
+\DoxyCodeLine{00074\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classPatient_a37ff67064f937f9283f238b17ebe10e5}\label{classPatient_a37ff67064f937f9283f238b17ebe10e5} 
+\index{Patient@{Patient}!requestAppointment@{requestAppointment}}
+\index{requestAppointment@{requestAppointment}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{requestAppointment()}{requestAppointment()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{classAppointment}{Appointment}} Patient\+::request\+Appointment (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00055}{55}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00055\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00056\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Solicitando\ cita...\(\backslash\)n"{}};}
+\DoxyCodeLine{00057\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAppointment}{Appointment}}();}
+\DoxyCodeLine{00058\ \ \ \ \ \textcolor{comment}{//\ deberá\ crear\ una\ nueva\ appointment\ con\ un\ puntero\ probablemente}}
+\DoxyCodeLine{00059\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classPatient_a15108c2675c15205cb1c5a69679546e8}\label{classPatient_a15108c2675c15205cb1c5a69679546e8} 
+\index{Patient@{Patient}!run@{run}}
+\index{run@{run}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void Patient\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_a344e31848eda421a0e30ad7cf74b9be9}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00010}{10}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}}\ !=\ 3)\ \{\ \textcolor{comment}{//\ protección\ de\ la\ entrada}}
+\DoxyCodeLine{00012\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classPatient_a037305c60089fdfe1596ec046d32bd5a}{showMenu}}();\ \textcolor{comment}{//\ cout\ del\ menú}}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ std::cin\ >>\ \mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}};\ \textcolor{comment}{//\ lectura\ por\ terminal}}
+\DoxyCodeLine{00014\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classPatient_a773ff9fa11dc2c7efa2cc651bdb15d63}{handleOption}}(\mbox{\hyperlink{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}{option}});\ \textcolor{comment}{//\ llamada\ a\ la\ función\ que\ deriva\ a\ un\ switch\ para\ cada\ caso}}
+\DoxyCodeLine{00015\ \ \ \ \ \}}
+\DoxyCodeLine{00016\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classPatient_af538c347c521bc086a318c05f8e80860}\label{classPatient_af538c347c521bc086a318c05f8e80860} 
+\index{Patient@{Patient}!showAppointments@{showAppointments}}
+\index{showAppointments@{showAppointments}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{showAppointments()}{showAppointments()}}
+{\footnotesize\ttfamily void Patient\+::show\+Appointments (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00067}{67}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00067\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00068\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Consultando\ historial\ de\ citas...\(\backslash\)n"{}};}
+\DoxyCodeLine{00069\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classPatient_a037305c60089fdfe1596ec046d32bd5a}\label{classPatient_a037305c60089fdfe1596ec046d32bd5a} 
+\index{Patient@{Patient}!showMenu@{showMenu}}
+\index{showMenu@{showMenu}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{showMenu()}{showMenu()}}
+{\footnotesize\ttfamily void Patient\+::show\+Menu (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_adcdc893f844f37e1e9f900cca113f91a}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8cpp_source_l00018}{18}} of file \mbox{\hyperlink{Patient_8cpp_source}{Patient.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00018\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00019\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}}}
+\DoxyCodeLine{00020\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;209m"{}}}
+\DoxyCodeLine{00021\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}MENÚ\ PACIENTE\(\backslash\)n"{}}}
+\DoxyCodeLine{00022\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Seleccione\ una\ opción:\(\backslash\)n"{}}}
+\DoxyCodeLine{00023\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}1.\ Solicitar\ cita\(\backslash\)n"{}}}
+\DoxyCodeLine{00024\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}2.\ Ver\ mis\ citas\(\backslash\)n"{}}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{comment}{//\ modificar/eliminar\ cita}}
+\DoxyCodeLine{00026\ \ \ \ \ \textcolor{comment}{//\ confirmar\ asistencia}}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{comment}{//\ modificación\ datos\ personales}}
+\DoxyCodeLine{00028\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}3.\ Cerrar\ sesión\(\backslash\)n"{}}}
+\DoxyCodeLine{00029\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}}
+\DoxyCodeLine{00030\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}};}
+\DoxyCodeLine{00031\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classPatient_a4c1f485084bea00bb8ee679ce94fdc34}\label{classPatient_a4c1f485084bea00bb8ee679ce94fdc34} 
+\index{Patient@{Patient}!appointments@{appointments}}
+\index{appointments@{appointments}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{appointments}{appointments}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classAppointment}{Appointment}}\mbox{[}$\,$\mbox{]}$>$ Patient\+::appointments\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8h_source_l00014}{14}} of file \mbox{\hyperlink{Patient_8h_source}{Patient.\+h}}.
+
+\Hypertarget{classPatient_a2af6f09f58e14a9a25961cb486654af1}\label{classPatient_a2af6f09f58e14a9a25961cb486654af1} 
+\index{Patient@{Patient}!data@{data}}
+\index{data@{data}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{data}{data}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structContactData}{Contact\+Data}} Patient\+::data\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8h_source_l00012}{12}} of file \mbox{\hyperlink{Patient_8h_source}{Patient.\+h}}.
+
+\Hypertarget{classPatient_a32d1aca4b7a5b4fd8e90c78e81ce2bde}\label{classPatient_a32d1aca4b7a5b4fd8e90c78e81ce2bde} 
+\index{Patient@{Patient}!id@{id}}
+\index{id@{id}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily int Patient\+::id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8h_source_l00011}{11}} of file \mbox{\hyperlink{Patient_8h_source}{Patient.\+h}}.
+
+\Hypertarget{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14}\label{classPatient_a36463e3d10dcfd9d1f1de5481d75ef14} 
+\index{Patient@{Patient}!option@{option}}
+\index{option@{option}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{option}{option}}
+{\footnotesize\ttfamily int Patient\+::option\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8h_source_l00015}{15}} of file \mbox{\hyperlink{Patient_8h_source}{Patient.\+h}}.
+
+\Hypertarget{classPatient_a9cc05cbc4b16e2b38128a660c4390971}\label{classPatient_a9cc05cbc4b16e2b38128a660c4390971} 
+\index{Patient@{Patient}!password@{password}}
+\index{password@{password}!Patient@{Patient}}
+\doxysubsubsection{\texorpdfstring{password}{password}}
+{\footnotesize\ttfamily std\+::string Patient\+::password\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Patient_8h_source_l00013}{13}} of file \mbox{\hyperlink{Patient_8h_source}{Patient.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Patient_8h}{Patient.\+h}}\item 
+\mbox{\hyperlink{Patient_8cpp}{Patient.\+cpp}}\end{DoxyCompactItemize}

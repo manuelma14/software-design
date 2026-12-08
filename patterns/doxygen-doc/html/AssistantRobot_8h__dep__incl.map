@@ -1,0 +1,22 @@
+<map id="AssistantRobot.h" name="AssistantRobot.h">
+<area shape="rect" id="Node000001" title=" " alt="" coords="516,5,648,31"/>
+<area shape="rect" id="Node000002" href="$AssistantRobot_8cpp.html" title=" " alt="" coords="370,79,517,104"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="549,39,467,81,465,76,546,34"/>
+<area shape="rect" id="Node000003" href="$System_8h.html" title="Declaración de la clase System, que se encarga de gestionar el flujo principal del sistema hospitalar..." alt="" coords="541,79,623,104"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="585,44,585,79,579,79,579,44"/>
+<area shape="rect" id="Node000009" href="$main_8cpp.html" title=" " alt="" coords="771,152,854,177"/>
+<area shape="poly" id="edge11_Node000001_Node000009" title=" " alt="" coords="614,36,796,149,793,154,611,41"/>
+<area shape="rect" id="Node000004" href="$AddDoctorCommand_8h.html" title=" " alt="" coords="5,152,175,177"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="527,107,175,155,175,150,526,102"/>
+<area shape="rect" id="Node000006" href="$HospitalScheduleCommand_8h.html" title=" " alt="" coords="199,152,413,177"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="527,109,351,154,350,149,526,104"/>
+<area shape="rect" id="Node000007" href="$ShowDoctorsCommand_8h.html" title=" " alt="" coords="438,152,625,177"/>
+<area shape="poly" id="edge7_Node000003_Node000007" title=" " alt="" coords="568,117,542,153,537,150,563,114"/>
+<area shape="rect" id="Node000008" href="$System_8cpp.html" title=" " alt="" coords="649,152,747,177"/>
+<area shape="poly" id="edge9_Node000003_Node000008" title=" " alt="" coords="614,109,680,149,678,154,611,113"/>
+<area shape="poly" id="edge10_Node000003_Node000009" title=" " alt="" coords="633,106,776,149,775,154,632,111"/>
+<area shape="rect" id="Node000005" href="$Admin_8cpp.html" title=" " alt="" coords="261,225,351,251"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="139,179,272,223,270,228,137,184"/>
+<area shape="poly" id="edge6_Node000006_Node000005" title=" " alt="" coords="309,191,309,225,303,225,303,191"/>
+<area shape="poly" id="edge8_Node000007_Node000005" title=" " alt="" coords="483,184,343,228,342,223,481,179"/>
+</map>

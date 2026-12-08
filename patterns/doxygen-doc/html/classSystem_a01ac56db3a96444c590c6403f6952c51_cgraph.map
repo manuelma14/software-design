@@ -1,0 +1,17 @@
+<map id="System::assignRobot" name="System::assignRobot">
+<area shape="rect" id="Node000001" title="Asigna el robot asistente disponible con mayor tiempo libre." alt="" coords="5,153,164,179"/>
+<area shape="rect" id="Node000002" href="$classAssistantRobot.html#a562c095257688397e7b0909a467b8d78" title=" " alt="" coords="212,5,457,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="93,151,139,97,172,65,211,40,225,33,228,38,213,44,176,70,143,100,97,155"/>
+<area shape="rect" id="Node000003" href="$classAssistantRobot.html#afc75dc32cead5f62f13d0e0e432abf85" title=" " alt="" coords="254,55,415,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="102,151,150,120,211,89,240,80,242,85,213,94,152,124,105,155"/>
+<area shape="rect" id="Node000004" href="$classAssistantRobot.html#a3de1e94b22d8d2697745e615e0aa86d1" title=" " alt="" coords="241,104,429,129"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="148,151,211,138,255,129,256,135,213,143,149,156"/>
+<area shape="rect" id="Node000005" href="$classAssistantRobot.html#aebb74d63a6cfb16766453016ac3b6cf4" title=" " alt="" coords="231,153,438,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="164,163,217,163,217,169,164,169"/>
+<area shape="rect" id="Node000006" href="$classAssistantRobot.html#a92a1cf674c47b54a07dd3f3518552158" title=" " alt="" coords="239,203,430,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="150,176,257,197,256,203,149,181"/>
+<area shape="rect" id="Node000007" href="$classAssistantRobot.html#a7bd3c04789c73809782d59caff124b56" title=" " alt="" coords="230,252,439,277"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="105,177,153,207,213,237,242,246,240,251,211,242,150,212,102,181"/>
+<area shape="rect" id="Node000008" href="$classAssistantRobot.html#a5df18ff16821464718a008694f157c30" title=" " alt="" coords="236,301,433,327"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="97,177,143,231,176,261,213,286,231,294,229,299,211,291,173,265,139,235,93,181"/>
+</map>

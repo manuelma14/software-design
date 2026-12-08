@@ -1,0 +1,9 @@
+<map id="Users" name="Users">
+<area shape="rect" id="Node000001" title=" " alt="" coords="221,5,341,271"/>
+<area shape="rect" id="Node000002" href="$classAdmin.html" title=" " alt="" coords="5,319,175,744"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="217,266,190,320,177,346,172,344,185,317,212,264"/>
+<area shape="rect" id="Node000003" href="$classDoctor.html" title=" " alt="" coords="199,329,362,734"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="283,285,283,328,278,328,278,285"/>
+<area shape="rect" id="Node000004" href="$classPatient.html" title=" " alt="" coords="387,359,551,704"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="349,263,376,318,395,357,390,359,372,320,344,265"/>
+</map>

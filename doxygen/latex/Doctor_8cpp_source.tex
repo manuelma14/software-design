@@ -1,0 +1,90 @@
+\doxysection{Doctor.\+cpp}
+\hypertarget{Doctor_8cpp_source}{}\label{Doctor_8cpp_source}\mbox{\hyperlink{Doctor_8cpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Doctor_8h}{Doctor.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00002}00002\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00004}00004\ \textcolor{comment}{//\ constructor\ de\ la\ clase}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00005}\mbox{\hyperlink{classDoctor_a358f759a815a561fab52c06470e957ce}{00005}}\ \mbox{\hyperlink{classDoctor_a358f759a815a561fab52c06470e957ce}{Doctor::Doctor}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ password,\ sqlite3*\ db)\ :\ \mbox{\hyperlink{classUsers}{Users}}(id,\ password),\ db(db),\ rc(0)\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00006}00006\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00008}\mbox{\hyperlink{classDoctor_a7d4edd588877c388761ea469d97e75b9}{00008}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a7d4edd588877c388761ea469d97e75b9}{Doctor::run}}()\{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00009}00009\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}}\ !=\ 5)\ \{\ \textcolor{comment}{//\ protección\ de\ la\ entrada}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00010}00010\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea}{showMenu}}();\ \textcolor{comment}{//\ cout\ del\ menú}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00011}00011\ \ \ \ \ \ \ \ \ std::cin\ >>\ \mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}};\ \textcolor{comment}{//\ lectura\ por\ terminal}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00012}00012\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a00d4b1de8aba5561527f429cd8b94501}{handleOption}}(\mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}});\ \textcolor{comment}{//\ llamada\ a\ la\ función\ que\ deriva\ a\ un\ switch\ para\ cada\ caso}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00013}00013\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00014}00014\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00015}00015\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00016}\mbox{\hyperlink{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea}{00016}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea}{Doctor::showMenu}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00017}00017\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00018}00018\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;33m"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00019}00019\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}MENÚ\ DOCTOR\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00020}00020\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Seleccione\ una\ opción:\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00021}00021\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}1.\ Confirmar\ asistencia\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00022}00022\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}2.\ Modificar\ agenda\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00023}00023\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}3.\ Añadir\ notas\ de\ cita\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00024}00024\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}4.\ Mostrar\ agenda\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00025}00025\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}5.\ Cerrar\ sesión\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00026}00026\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00027}00027\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00028}00028\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00029}00029\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00030}\mbox{\hyperlink{classDoctor_a00d4b1de8aba5561527f429cd8b94501}{00030}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a00d4b1de8aba5561527f429cd8b94501}{Doctor::handleOption}}(\textcolor{keywordtype}{int}\ option)\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00031}00031\ \ \ \ \ \textcolor{keywordflow}{switch}\ (\mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}})\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00032}00032\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a29938870650f4d579ca329972b3eadaa}{registerAttendance}}();}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00035}00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_aa71e0fb55a1f065cd461fc15a3d64a54}{modifySchedule}}();}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00037}00037\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00038}00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00039}00039\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a8a7966ea2d16e97228beddc0da5afdea}{writeConsultNotes}}();\ \textcolor{comment}{//\ derivamos\ a\ la\ función\ que\ asigna\ un\ robot\ al\ paciente}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00040}00040\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00041}00041\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00042}00042\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classDoctor_a2a0aaa81ecdd840f471a939105028404}{showSchedule}}();}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00043}00043\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00044}00044\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00045}00045\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Cerrando\ sesión...\ Regresando\ al\ menú\ prinicipal\ \(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00046}00046\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00047}00047\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00048}00048\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Opción\ no\ válida.\ Intente\ de\ nuevo.\(\backslash\)n"{}};\ \textcolor{comment}{//\ vuelve\ a\ derivar\ al\ menú\ y\ luego\ al\ cin}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00049}00049\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00050}00050\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00051}00051\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00053}\mbox{\hyperlink{classDoctor_abdcd156d93c7aaa8a59af9c444229292}{00053}}\ std::string\ \mbox{\hyperlink{classDoctor_abdcd156d93c7aaa8a59af9c444229292}{Doctor::getRole}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00054}00054\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}doctor"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00055}00055\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00057}\mbox{\hyperlink{classDoctor_aa71e0fb55a1f065cd461fc15a3d64a54}{00057}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_aa71e0fb55a1f065cd461fc15a3d64a54}{Doctor::modifySchedule}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00058}00058\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Mostrando\ horario\ médico...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00059}00059\ \ \ \ \ \textcolor{comment}{//\ aún\ no\ sé\ muy\ bien\ como\ hacerlo}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00060}00060\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00062}\mbox{\hyperlink{classDoctor_ab036dca9306ff35920f71a167d0065e9}{00062}}\ std::string\ \mbox{\hyperlink{classDoctor_ab036dca9306ff35920f71a167d0065e9}{Doctor::getAgenda}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00063}00063\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Obteniendo\ agenda\ médica...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00064}00064\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}Agenda\ Médica"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00065}00065\ \ \ \ \ \textcolor{comment}{//\ return\ agenda.get();}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00066}00066\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00068}\mbox{\hyperlink{classDoctor_a29938870650f4d579ca329972b3eadaa}{00068}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a29938870650f4d579ca329972b3eadaa}{Doctor::registerAttendance}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00069}00069\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Registrando\ asistencia...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00070}00070\ \ \ \ \ \textcolor{comment}{/*\ }}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00071}00071\ \textcolor{comment}{\ \ \ \ Seleccione\ una\ opción:}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00072}00072\ \textcolor{comment}{\ \ \ \ \ \ \ \ 1.\ El\ paciente\ asistió}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00073}00073\ \textcolor{comment}{\ \ \ \ \ \ \ \ 2.\ El\ paciente\ no\ asistió}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00074}00074\ \textcolor{comment}{\ \ \ \ \ \ \ \ ...}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00075}00075\ \textcolor{comment}{\ \ \ \ */}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00076}00076\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00077}00077\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00078}\mbox{\hyperlink{classDoctor_a8a7966ea2d16e97228beddc0da5afdea}{00078}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a8a7966ea2d16e97228beddc0da5afdea}{Doctor::writeConsultNotes}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00079}00079\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Agregando\ notas\ de\ consulta...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00080}00080\ \ \ \ \ \textcolor{comment}{//\ deberá\ poder\ añadir\ notas\ sobre\ la\ consulta\ mediante\ un\ std::cin}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00081}00081\ \}}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00082}00082\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00083}\mbox{\hyperlink{classDoctor_a2a0aaa81ecdd840f471a939105028404}{00083}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a2a0aaa81ecdd840f471a939105028404}{Doctor::showSchedule}}()\{}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00084}00084\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Mostrando\ su\ agenda...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8cpp_source_l00085}00085\ \}}
+
+\end{DoxyCode}

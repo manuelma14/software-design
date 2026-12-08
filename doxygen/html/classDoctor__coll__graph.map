@@ -1,0 +1,8 @@
+<map id="Doctor" name="Doctor">
+<area shape="rect" id="Node000001" title=" " alt="" coords="32,168,97,193"/>
+<area shape="rect" id="Node000002" href="$classUsers.html" title=" " alt="" coords="93,93,151,119"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="106,131,76,169,72,166,102,128"/>
+<area shape="rect" id="Node000003" href="$structContactData.html" title=" " alt="" coords="5,5,108,31"/>
+<area shape="poly" id="edge3_Node000001_Node000003" title=" " alt="" coords="54,45,49,80,50,118,63,167,58,169,45,119,44,80,48,44"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="76,40,115,91,111,94,72,43"/>
+</map>

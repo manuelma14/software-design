@@ -1,0 +1,112 @@
+\doxysection{Hospital\+Schedule\+Command Class Reference}
+\hypertarget{classHospitalScheduleCommand}{}\label{classHospitalScheduleCommand}\index{HospitalScheduleCommand@{HospitalScheduleCommand}}
+
+
+{\ttfamily \#include $<$Hospital\+Schedule\+Command.\+h$>$}
+
+
+
+Inheritance diagram for Hospital\+Schedule\+Command\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=244pt]{classHospitalScheduleCommand__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Hospital\+Schedule\+Command\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[height=550pt]{classHospitalScheduleCommand__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classHospitalScheduleCommand_acadfc794f018bb74e61336c69f33624c}{Hospital\+Schedule\+Command}} (\mbox{\hyperlink{classAdmin}{Admin}} \texorpdfstring{$\ast$}{*}adm)
+\item 
+void \mbox{\hyperlink{classHospitalScheduleCommand_ac96bb481c1f8bc9f65027a1ed6037904}{execute}} () override
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classCommand}{Command}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classCommand_a83ec1e2b449412901a24b920d4baf3e9}{Command}} (\mbox{\hyperlink{classAdmin}{Admin}} \texorpdfstring{$\ast$}{*}adm)
+\item 
+virtual \mbox{\hyperlink{classCommand_aa545a53d35818f9efb936daf3fa16c61}{\texorpdfstring{$\sim$}{\string~}\+Command}} ()=default
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Additional Inherited Members}
+\doxysubsection*{Protected Attributes inherited from \mbox{\hyperlink{classCommand}{Command}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAdmin}{Admin}} \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classCommand_a84266f1bbe5db9fbd1c4be4e6472aa30}{admin}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{HospitalScheduleCommand_8h_source_l00008}{8}} of file \mbox{\hyperlink{HospitalScheduleCommand_8h_source}{Hospital\+Schedule\+Command.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classHospitalScheduleCommand_acadfc794f018bb74e61336c69f33624c}\label{classHospitalScheduleCommand_acadfc794f018bb74e61336c69f33624c} 
+\index{HospitalScheduleCommand@{HospitalScheduleCommand}!HospitalScheduleCommand@{HospitalScheduleCommand}}
+\index{HospitalScheduleCommand@{HospitalScheduleCommand}!HospitalScheduleCommand@{HospitalScheduleCommand}}
+\doxysubsubsection{\texorpdfstring{HospitalScheduleCommand()}{HospitalScheduleCommand()}}
+{\footnotesize\ttfamily Hospital\+Schedule\+Command\+::\+Hospital\+Schedule\+Command (\begin{DoxyParamCaption}\item[{\mbox{\hyperlink{classAdmin}{Admin}} \texorpdfstring{$\ast$}{*}}]{adm }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line \mbox{\hyperlink{HospitalScheduleCommand_8h_source_l00010}{10}} of file \mbox{\hyperlink{HospitalScheduleCommand_8h_source}{Hospital\+Schedule\+Command.\+h}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00010\ :\ \mbox{\hyperlink{classCommand}{Command}}\ (adm)\{\}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classHospitalScheduleCommand_ac96bb481c1f8bc9f65027a1ed6037904}\label{classHospitalScheduleCommand_ac96bb481c1f8bc9f65027a1ed6037904} 
+\index{HospitalScheduleCommand@{HospitalScheduleCommand}!execute@{execute}}
+\index{execute@{execute}!HospitalScheduleCommand@{HospitalScheduleCommand}}
+\doxysubsubsection{\texorpdfstring{execute()}{execute()}}
+{\footnotesize\ttfamily void Hospital\+Schedule\+Command\+::execute (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}, {\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classCommand_a6fd7d9bd8df8bfc881e4d6c7cd1878b7}{Command}}.
+
+
+
+Definition at line \mbox{\hyperlink{HospitalScheduleCommand_8h_source_l00011}{11}} of file \mbox{\hyperlink{HospitalScheduleCommand_8h_source}{Hospital\+Schedule\+Command.\+h}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00012\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classCommand_a84266f1bbe5db9fbd1c4be4e6472aa30}{admin}}-\/>\mbox{\hyperlink{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7}{hospitalSchedule}}();}
+\DoxyCodeLine{00013\ \ \ \ \ \ \ \ \ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classCommand_a84266f1bbe5db9fbd1c4be4e6472aa30}{Command\+::admin}}, and \mbox{\hyperlink{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7}{Admin\+::hospital\+Schedule()}}.
+
+Here is the call graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classHospitalScheduleCommand_ac96bb481c1f8bc9f65027a1ed6037904_cgraph}
+\end{center}
+\end{figure}
+
+
+The documentation for this class was generated from the following file\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{HospitalScheduleCommand_8h}{Hospital\+Schedule\+Command.\+h}}\end{DoxyCompactItemize}

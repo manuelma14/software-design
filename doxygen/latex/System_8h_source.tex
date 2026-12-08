@@ -1,0 +1,72 @@
+\doxysection{System.\+h}
+\hypertarget{System_8h_source}{}\label{System_8h_source}\mbox{\hyperlink{System_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00001}00001\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00012}00012\ \textcolor{preprocessor}{\#ifndef\ SYSTEM\_H}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00013}00013\ \textcolor{preprocessor}{\#define\ SYSTEM\_H}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00014}00014\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00015}00015\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00016}00016\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00017}00017\ \textcolor{preprocessor}{\#include\ <queue>}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00018}00018\ \textcolor{preprocessor}{\#include\ <sqlite3.h>}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00019}00019\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00020}00020\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Doctor_8h}{Doctor.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00021}00021\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Patient_8h}{Patient.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00022}00022\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Admin_8h}{Admin.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00023}00023\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Appointment_8h}{Appointment.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00024}00024\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Developer_8h}{Developer.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00025}00025\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{AssistantRobot_8h}{AssistantRobot.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00026}00026\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Errors_8h}{Errors.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00027}00027\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00040}\mbox{\hyperlink{classSystem}{00040}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classSystem}{System}}\ \{}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00041}00041\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00045}\mbox{\hyperlink{classSystem_a9c013a1268ed0fa5bd1159c30483b107}{00045}}\ \ \ \ \ std::unique\_ptr<Developer>\ \mbox{\hyperlink{classSystem_a9c013a1268ed0fa5bd1159c30483b107}{developer}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00046}00046\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00050}\mbox{\hyperlink{classSystem_a4059695643eb80777e35c298a9517c06}{00050}}\ \ \ \ \ std::unique\_ptr<Doctor[]>\ \mbox{\hyperlink{classSystem_a4059695643eb80777e35c298a9517c06}{doctors}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00051}00051\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00055}\mbox{\hyperlink{classSystem_a03ab07466fca2faa5e3cc861d58eabb5}{00055}}\ \ \ \ \ std::unique\_ptr<Patient[]>\ \mbox{\hyperlink{classSystem_a03ab07466fca2faa5e3cc861d58eabb5}{patients}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00056}00056\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00060}\mbox{\hyperlink{classSystem_ad174c5ecd46015f75ecf95f0cb046bd0}{00060}}\ \ \ \ \ std::unique\_ptr<Admin[]>\ \mbox{\hyperlink{classSystem_ad174c5ecd46015f75ecf95f0cb046bd0}{admins}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00061}00061\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00065}\mbox{\hyperlink{classSystem_abff92b9b1f6d08f8133990e1c08e29cc}{00065}}\ \ \ \ \ std::unique\_ptr<Appointment[]>\ \mbox{\hyperlink{classSystem_abff92b9b1f6d08f8133990e1c08e29cc}{appointments}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00066}00066\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00070}\mbox{\hyperlink{classSystem_a70327af4470d2cc030056142823617c6}{00070}}\ \ \ \ \ \mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}\ \mbox{\hyperlink{classSystem_a70327af4470d2cc030056142823617c6}{neko}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00071}00071\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00075}\mbox{\hyperlink{classSystem_a0f9b3e6440a8e8384f4b1bc537abeb57}{00075}}\ \ \ \ \ \mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}\ \mbox{\hyperlink{classSystem_a0f9b3e6440a8e8384f4b1bc537abeb57}{trueno}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00076}00076\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00080}\mbox{\hyperlink{classSystem_ae4fbb48fb8cc2f9f8336cfe5ac7079a0}{00080}}\ \ \ \ \ \mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}\ \mbox{\hyperlink{classSystem_ae4fbb48fb8cc2f9f8336cfe5ac7079a0}{nevado}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00081}00081\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00085}\mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{00085}}\ \ \ \ \ std::queue<AssistantRobot*>\ \mbox{\hyperlink{classSystem_a0618d74d329547aa8823a0b24ec1209b}{queueRobot}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00086}00086\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00090}\mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{00090}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00091}00091\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00095}\mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{00095}}\ \ \ \ \ sqlite3*\ \mbox{\hyperlink{classSystem_a2470ff8cba8886557102da4fc48bb090}{db}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00096}00096\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00100}\mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{00100}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classSystem_ac9754e53dbda1eea6de5f4d1ba67b83d}{rc}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00101}00101\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00105}\mbox{\hyperlink{classSystem_a25de95f51cb92b1c2ca8434993cdc10b}{00105}}\ \ \ \ \ \textcolor{keywordtype}{char}*\ \mbox{\hyperlink{classSystem_a25de95f51cb92b1c2ca8434993cdc10b}{errMsg}}\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00106}00106\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00110}\mbox{\hyperlink{classSystem_acb7b1afd5a411be23040983f68f5e744}{00110}}\ \ \ \ \ std::unique\_ptr<Users>\ \mbox{\hyperlink{classSystem_acb7b1afd5a411be23040983f68f5e744}{user}};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00111}00111\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00112}00112\ \ \ \ \ \textcolor{comment}{//\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ FUNCIONES\ INTERNAS\ -\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/}}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00116}00116\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSystem_acf6110aa74958d3b85455824a49d2928}{showMenu}}();}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00117}00117\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00123}00123\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSystem_aeb24369b2d5f490e75a05a382dcdab2f}{handleOption}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{classSystem_abffcad5690b15389dd3b135b92df6f94}{option}});}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00124}00124\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00128}00128\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSystem_a01ac56db3a96444c590c6403f6952c51}{assignRobot}}();}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00129}00129\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00137}00137\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSystem_a4c96729886ae2e4b67888f5616b1ba7d}{registerUser}}();}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00138}00138\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00148}00148\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSystem_a5a9eaad6ba5fb38a8ccda6c1df50436b}{loginUser}}();}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00149}00149\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00155}00155\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSystem_aa7c169dcef67cef0b288222177b7c571}{listUsers}}();}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00156}00156\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00157}00157\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00165}00165\ \ \ \ \ \mbox{\hyperlink{classSystem_ae317936c9bcf1374d61745572e0f2f8a}{System}}();}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00166}00166\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00177}00177\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classSystem_afa39feb75f96798930f4bfb48205f40b}{run}}();}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00178}00178\ \};}
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00179}00179\ }
+\DoxyCodeLine{\Hypertarget{System_8h_source_l00180}00180\ \textcolor{preprocessor}{\#endif\ }\textcolor{comment}{//\ SYSTEM\_H}}
+
+\end{DoxyCode}

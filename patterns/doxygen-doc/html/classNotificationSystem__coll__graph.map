@@ -1,0 +1,5 @@
+<map id="NotificationSystem" name="NotificationSystem">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,173,168,319"/>
+<area shape="rect" id="Node000002" href="$structNotificationInfo.html" title=" " alt="" coords="29,5,144,111"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="89,111,89,157,84,157,84,111"/>
+</map>

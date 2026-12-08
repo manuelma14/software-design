@@ -1,0 +1,157 @@
+\doxysection{Notification\+System Class Reference}
+\hypertarget{classNotificationSystem}{}\label{classNotificationSystem}\index{NotificationSystem@{NotificationSystem}}
+
+
+{\ttfamily \#include $<$Notification\+System.\+h$>$}
+
+
+
+Collaboration diagram for Notification\+System\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=202pt]{classNotificationSystem__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classNotificationSystem_afcf674251addba240e67997f244bb33b}{Notification\+System}} (std\+::string id, \mbox{\hyperlink{structNotificationInfo}{Notification\+Info}} \mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{info}}, \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9}{Notification\+Type}} \mbox{\hyperlink{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42}{type}}, std\+::string \mbox{\hyperlink{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3}{message}})
+\item 
+\mbox{\hyperlink{structNotificationInfo}{Notification\+Info}} \mbox{\hyperlink{classNotificationSystem_adb42c464b0bbdb7a5a9e607275d75508}{get\+Info}} ()
+\item 
+void \mbox{\hyperlink{classNotificationSystem_acf6004f6892880d70ce0bcdaffc165cb}{send\+Notification}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classNotificationSystem_a3d82331e7b55871e454f681831b83e2d}{notification\+Id}}
+\item 
+\mbox{\hyperlink{structNotificationInfo}{Notification\+Info}} \mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{info}}
+\item 
+\mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9}{Notification\+Type}} \mbox{\hyperlink{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42}{type}}
+\item 
+std\+::string \mbox{\hyperlink{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3}{message}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{NotificationSystem_8h_source_l00021}{21}} of file \mbox{\hyperlink{NotificationSystem_8h_source}{Notification\+System.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classNotificationSystem_afcf674251addba240e67997f244bb33b}\label{classNotificationSystem_afcf674251addba240e67997f244bb33b} 
+\index{NotificationSystem@{NotificationSystem}!NotificationSystem@{NotificationSystem}}
+\index{NotificationSystem@{NotificationSystem}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{NotificationSystem()}{NotificationSystem()}}
+{\footnotesize\ttfamily Notification\+System\+::\+Notification\+System (\begin{DoxyParamCaption}\item[{std\+::string}]{id,  }\item[{\mbox{\hyperlink{structNotificationInfo}{Notification\+Info}}}]{info,  }\item[{\mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9}{Notification\+Type}}}]{type,  }\item[{std\+::string}]{message }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{NotificationSystem_8cpp_source_l00005}{5}} of file \mbox{\hyperlink{NotificationSystem_8cpp_source}{Notification\+System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00006\ \ \ \ \ :\ \mbox{\hyperlink{classNotificationSystem_a3d82331e7b55871e454f681831b83e2d}{notificationId}}(\textcolor{keywordtype}{id}),\ \mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{info}}(\mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{info}}),\ \mbox{\hyperlink{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42}{type}}(\mbox{\hyperlink{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42}{type}}),\ \mbox{\hyperlink{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3}{message}}(\mbox{\hyperlink{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3}{message}})\ \{}
+\DoxyCodeLine{00007\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Sistema\ de\ notificación\ creado\ con\ ID:\ "{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00008\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classNotificationSystem_adb42c464b0bbdb7a5a9e607275d75508}\label{classNotificationSystem_adb42c464b0bbdb7a5a9e607275d75508} 
+\index{NotificationSystem@{NotificationSystem}!getInfo@{getInfo}}
+\index{getInfo@{getInfo}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{getInfo()}{getInfo()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structNotificationInfo}{Notification\+Info}} Notification\+System\+::get\+Info (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{NotificationSystem_8cpp_source_l00010}{10}} of file \mbox{\hyperlink{NotificationSystem_8cpp_source}{Notification\+System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{info}};}
+\DoxyCodeLine{00012\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{info}}.
+
+\Hypertarget{classNotificationSystem_acf6004f6892880d70ce0bcdaffc165cb}\label{classNotificationSystem_acf6004f6892880d70ce0bcdaffc165cb} 
+\index{NotificationSystem@{NotificationSystem}!sendNotification@{sendNotification}}
+\index{sendNotification@{sendNotification}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{sendNotification()}{sendNotification()}}
+{\footnotesize\ttfamily void Notification\+System\+::send\+Notification (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{NotificationSystem_8cpp_source_l00014}{14}} of file \mbox{\hyperlink{NotificationSystem_8cpp_source}{Notification\+System.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00014\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00015\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Enviando\ notificación...\(\backslash\)n"{}};}
+\DoxyCodeLine{00016\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}\label{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b} 
+\index{NotificationSystem@{NotificationSystem}!info@{info}}
+\index{info@{info}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{info}{info}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structNotificationInfo}{Notification\+Info}} Notification\+System\+::info\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{NotificationSystem_8h_source_l00024}{24}} of file \mbox{\hyperlink{NotificationSystem_8h_source}{Notification\+System.\+h}}.
+
+
+
+Referenced by \mbox{\hyperlink{classNotificationSystem_adb42c464b0bbdb7a5a9e607275d75508}{get\+Info()}}.
+
+\Hypertarget{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3}\label{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3} 
+\index{NotificationSystem@{NotificationSystem}!message@{message}}
+\index{message@{message}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{message}{message}}
+{\footnotesize\ttfamily std\+::string Notification\+System\+::message\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{NotificationSystem_8h_source_l00026}{26}} of file \mbox{\hyperlink{NotificationSystem_8h_source}{Notification\+System.\+h}}.
+
+\Hypertarget{classNotificationSystem_a3d82331e7b55871e454f681831b83e2d}\label{classNotificationSystem_a3d82331e7b55871e454f681831b83e2d} 
+\index{NotificationSystem@{NotificationSystem}!notificationId@{notificationId}}
+\index{notificationId@{notificationId}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{notificationId}{notificationId}}
+{\footnotesize\ttfamily std\+::string Notification\+System\+::notification\+Id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{NotificationSystem_8h_source_l00023}{23}} of file \mbox{\hyperlink{NotificationSystem_8h_source}{Notification\+System.\+h}}.
+
+\Hypertarget{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42}\label{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42} 
+\index{NotificationSystem@{NotificationSystem}!type@{type}}
+\index{type@{type}!NotificationSystem@{NotificationSystem}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9}{Notification\+Type}} Notification\+System\+::type\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{NotificationSystem_8h_source_l00025}{25}} of file \mbox{\hyperlink{NotificationSystem_8h_source}{Notification\+System.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+notused/\mbox{\hyperlink{NotificationSystem_8h}{Notification\+System.\+h}}\item 
+notused/\mbox{\hyperlink{NotificationSystem_8cpp}{Notification\+System.\+cpp}}\end{DoxyCompactItemize}

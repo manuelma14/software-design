@@ -1,0 +1,236 @@
+\doxysection{Users Class Reference}
+\hypertarget{classUsers}{}\label{classUsers}\index{Users@{Users}}
+
+
+{\ttfamily \#include $<$Users.\+h$>$}
+
+
+
+Inheritance diagram for Users\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classUsers__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Users\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=170pt]{classUsers__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUsers_aba974f615f6764a0972fb7e398b8a770}{Users}} (int \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}}, const std\+::string \&\mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}})
+\item 
+virtual \mbox{\hyperlink{classUsers_a33ff9aadcaef989bf3c8570358f791f6}{\texorpdfstring{$\sim$}{\string~}\+Users}} ()
+\item 
+int \mbox{\hyperlink{classUsers_a89125317b70d49621ca16d6e8d8f1568}{get\+Id}} ()
+\item 
+virtual void \mbox{\hyperlink{classUsers_a344e31848eda421a0e30ad7cf74b9be9}{run}} ()=0
+\item 
+virtual void \mbox{\hyperlink{classUsers_adcdc893f844f37e1e9f900cca113f91a}{show\+Menu}} ()=0
+\item 
+virtual std\+::string \mbox{\hyperlink{classUsers_abe811b82208d664e092da2206f447e17}{get\+Role}} () const =0
+\item 
+virtual std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classUsers}{Users}} $>$ \mbox{\hyperlink{classUsers_ad2876fc5768a4ea27a17b6472af14913}{clone}} (int \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}}, const std\+::string \&\mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}}) const =0
+\item 
+void \mbox{\hyperlink{classUsers_acf7169ce944cb468a985ee9a8208682c}{set\+Id}} (int new\+Id)
+\item 
+void \mbox{\hyperlink{classUsers_a2585872059094b69a9a1fe0b411435e7}{set\+Password}} (const std\+::string \&new\+Password)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Protected Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}}
+\item 
+std\+::string \mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}}
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{structContactData}{Contact\+Data}} \mbox{\hyperlink{classUsers_adb64134edd86abefc1e6cac04d78df03}{data}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{Users_8h_source_l00013}{13}} of file \mbox{\hyperlink{Users_8h_source}{Users.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classUsers_aba974f615f6764a0972fb7e398b8a770}\label{classUsers_aba974f615f6764a0972fb7e398b8a770} 
+\index{Users@{Users}!Users@{Users}}
+\index{Users@{Users}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{Users()}{Users()}}
+{\footnotesize\ttfamily Users\+::\+Users (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{const std\+::string \&}]{password }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Users_8cpp_source_l00004}{4}} of file \mbox{\hyperlink{Users_8cpp_source}{Users.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00004\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ :\ \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}}(\textcolor{keywordtype}{id}),\ \mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}}(\mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}})\ \{}
+\DoxyCodeLine{00005\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classUsers_a33ff9aadcaef989bf3c8570358f791f6}\label{classUsers_a33ff9aadcaef989bf3c8570358f791f6} 
+\index{Users@{Users}!````~Users@{\texorpdfstring{$\sim$}{\string~}Users}}
+\index{````~Users@{\texorpdfstring{$\sim$}{\string~}Users}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{\texorpdfstring{$\sim$}{\string~}Users()}{\string~Users()}}
+{\footnotesize\ttfamily Users\+::\texorpdfstring{$\sim$}{\string~}\+Users (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [virtual]}, {\ttfamily [default]}}
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classUsers_ad2876fc5768a4ea27a17b6472af14913}\label{classUsers_ad2876fc5768a4ea27a17b6472af14913} 
+\index{Users@{Users}!clone@{clone}}
+\index{clone@{clone}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{clone()}{clone()}}
+{\footnotesize\ttfamily virtual std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classUsers}{Users}} $>$ Users\+::clone (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{const std\+::string \&}]{password }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classAdmin_a1aa21e276f80fd7c0a0f19dbc2a4ec1f}{Admin}}, \mbox{\hyperlink{classDoctor_adc1b7dc0aa82fcaf346b8a52f3686d3b}{Doctor}}, and \mbox{\hyperlink{classPatient_ae66bdad0de1e4928cd36249cbd843e22}{Patient}}.
+
+\Hypertarget{classUsers_a89125317b70d49621ca16d6e8d8f1568}\label{classUsers_a89125317b70d49621ca16d6e8d8f1568} 
+\index{Users@{Users}!getId@{getId}}
+\index{getId@{getId}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{getId()}{getId()}}
+{\footnotesize\ttfamily int Users\+::get\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Users_8cpp_source_l00008}{8}} of file \mbox{\hyperlink{Users_8cpp_source}{Users.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00008\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{\ }
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}};\ }
+\DoxyCodeLine{00010\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}}.
+
+\Hypertarget{classUsers_abe811b82208d664e092da2206f447e17}\label{classUsers_abe811b82208d664e092da2206f447e17} 
+\index{Users@{Users}!getRole@{getRole}}
+\index{getRole@{getRole}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{getRole()}{getRole()}}
+{\footnotesize\ttfamily virtual std\+::string Users\+::get\+Role (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classAdmin_a1909a3af75a43b186fddad54ca5e47e5}{Admin}}, \mbox{\hyperlink{classDoctor_abdcd156d93c7aaa8a59af9c444229292}{Doctor}}, and \mbox{\hyperlink{classPatient_ab27a57605f01e0774de87e7e8c0a9ad7}{Patient}}.
+
+\Hypertarget{classUsers_a344e31848eda421a0e30ad7cf74b9be9}\label{classUsers_a344e31848eda421a0e30ad7cf74b9be9} 
+\index{Users@{Users}!run@{run}}
+\index{run@{run}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily virtual void Users\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classAdmin_a5f43de866faaa61d0c8e6fadf54ebc30}{Admin}}, \mbox{\hyperlink{classDoctor_a7d4edd588877c388761ea469d97e75b9}{Doctor}}, and \mbox{\hyperlink{classPatient_a15108c2675c15205cb1c5a69679546e8}{Patient}}.
+
+\Hypertarget{classUsers_acf7169ce944cb468a985ee9a8208682c}\label{classUsers_acf7169ce944cb468a985ee9a8208682c} 
+\index{Users@{Users}!setId@{setId}}
+\index{setId@{setId}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{setId()}{setId()}}
+{\footnotesize\ttfamily void Users\+::set\+Id (\begin{DoxyParamCaption}\item[{int}]{new\+Id }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line \mbox{\hyperlink{Users_8h_source_l00031}{31}} of file \mbox{\hyperlink{Users_8h_source}{Users.\+h}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00031\ \{\ \textcolor{keywordtype}{id}\ =\ newId;\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classUsers_a2585872059094b69a9a1fe0b411435e7}\label{classUsers_a2585872059094b69a9a1fe0b411435e7} 
+\index{Users@{Users}!setPassword@{setPassword}}
+\index{setPassword@{setPassword}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{setPassword()}{setPassword()}}
+{\footnotesize\ttfamily void Users\+::set\+Password (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{new\+Password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [inline]}}
+
+
+
+Definition at line \mbox{\hyperlink{Users_8h_source_l00032}{32}} of file \mbox{\hyperlink{Users_8h_source}{Users.\+h}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00032\ \{\ \mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}}\ =\ newPassword;\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}}.
+
+\Hypertarget{classUsers_adcdc893f844f37e1e9f900cca113f91a}\label{classUsers_adcdc893f844f37e1e9f900cca113f91a} 
+\index{Users@{Users}!showMenu@{showMenu}}
+\index{showMenu@{showMenu}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{showMenu()}{showMenu()}}
+{\footnotesize\ttfamily virtual void Users\+::show\+Menu (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [pure virtual]}}
+
+
+
+Implemented in \mbox{\hyperlink{classAdmin_a4678430f3f060a79b3864ae40c50984e}{Admin}}, \mbox{\hyperlink{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea}{Doctor}}, and \mbox{\hyperlink{classPatient_a037305c60089fdfe1596ec046d32bd5a}{Patient}}.
+
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classUsers_adb64134edd86abefc1e6cac04d78df03}\label{classUsers_adb64134edd86abefc1e6cac04d78df03} 
+\index{Users@{Users}!data@{data}}
+\index{data@{data}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{data}{data}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structContactData}{Contact\+Data}} Users\+::data\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Users_8h_source_l00018}{18}} of file \mbox{\hyperlink{Users_8h_source}{Users.\+h}}.
+
+\Hypertarget{classUsers_a9227a9e924b546e37b745aa152d7ca23}\label{classUsers_a9227a9e924b546e37b745aa152d7ca23} 
+\index{Users@{Users}!id@{id}}
+\index{id@{id}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily int Users\+::id\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Definition at line \mbox{\hyperlink{Users_8h_source_l00015}{15}} of file \mbox{\hyperlink{Users_8h_source}{Users.\+h}}.
+
+
+
+Referenced by \mbox{\hyperlink{classUsers_a89125317b70d49621ca16d6e8d8f1568}{get\+Id()}}.
+
+\Hypertarget{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}\label{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4} 
+\index{Users@{Users}!password@{password}}
+\index{password@{password}!Users@{Users}}
+\doxysubsubsection{\texorpdfstring{password}{password}}
+{\footnotesize\ttfamily std\+::string Users\+::password\hspace{0.3cm}{\ttfamily [protected]}}
+
+
+
+Definition at line \mbox{\hyperlink{Users_8h_source_l00016}{16}} of file \mbox{\hyperlink{Users_8h_source}{Users.\+h}}.
+
+
+
+Referenced by \mbox{\hyperlink{classUsers_a2585872059094b69a9a1fe0b411435e7}{set\+Password()}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Users_8h}{Users.\+h}}\item 
+\mbox{\hyperlink{Users_8cpp}{Users.\+cpp}}\end{DoxyCompactItemize}

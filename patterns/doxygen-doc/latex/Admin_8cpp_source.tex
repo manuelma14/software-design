@@ -1,0 +1,227 @@
+\doxysection{Admin.\+cpp}
+\hypertarget{Admin_8cpp_source}{}\label{Admin_8cpp_source}\mbox{\hyperlink{Admin_8cpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Admin_8h}{Admin.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00002}00002\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{AddDoctorCommand_8h}{AddDoctorCommand.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00003}00003\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{HospitalScheduleCommand_8h}{HospitalScheduleCommand.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00004}00004\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{ShowDoctorsCommand_8h}{ShowDoctorsCommand.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <thread>}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00008}00008\ \textcolor{comment}{//\ constructor}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00009}\mbox{\hyperlink{classAdmin_af75c8c02325d53853171d30661d952d0}{00009}}\ \mbox{\hyperlink{classAdmin_af75c8c02325d53853171d30661d952d0}{Admin::Admin}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ password,\ sqlite3*\ db)\ :\ \mbox{\hyperlink{classUsers}{Users}}(id,\ password),\ db(db),\ rc(0),\ option(0)\ \{\}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00011}\mbox{\hyperlink{classAdmin_a1aa21e276f80fd7c0a0f19dbc2a4ec1f}{00011}}\ std::shared\_ptr<Users>\ \mbox{\hyperlink{classAdmin_a1aa21e276f80fd7c0a0f19dbc2a4ec1f}{Admin::clone}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ password)\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00012}00012\ \ \ \ \ \textcolor{keywordflow}{return}\ std::make\_shared<Admin>(\textcolor{keywordtype}{id},\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}},\ this-\/>\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00013}00013\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00014}00014\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00015}00015\ \textcolor{comment}{//\ Configuración\ de\ comandos}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00016}\mbox{\hyperlink{classAdmin_a0512d8c172440cc7f2c431e88b63e722}{00016}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a0512d8c172440cc7f2c431e88b63e722}{Admin::setupCommands}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00017}00017\ \ \ \ \ \textcolor{comment}{//\ Asignar\ cada\ comando\ a\ su\ opción\ del\ menú}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00018}00018\ \ \ \ \ \mbox{\hyperlink{classAdmin_a606bc9a4e080347a3980e2e87a62dc6d}{commands}}[1]\ =\ std::make\_shared<AddDoctorCommand>(\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00019}00019\ \ \ \ \ \mbox{\hyperlink{classAdmin_a606bc9a4e080347a3980e2e87a62dc6d}{commands}}[2]\ =\ std::make\_shared<HospitalScheduleCommand>(\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00020}00020\ \ \ \ \ \mbox{\hyperlink{classAdmin_a606bc9a4e080347a3980e2e87a62dc6d}{commands}}[3]\ =\ std::make\_shared<ShowDoctorsCommand>(\textcolor{keyword}{this});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00021}00021\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00022}00022\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00023}00023\ \textcolor{comment}{//\ Método\ público\ para\ inicializar\ comandos}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00024}\mbox{\hyperlink{classAdmin_a2c192a226b865868b6197cd917a16fc5}{00024}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a2c192a226b865868b6197cd917a16fc5}{Admin::initializeCommands}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00025}00025\ \ \ \ \ \mbox{\hyperlink{classAdmin_a0512d8c172440cc7f2c431e88b63e722}{setupCommands}}();}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00026}00026\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00027}00027\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00028}\mbox{\hyperlink{classAdmin_a5f43de866faaa61d0c8e6fadf54ebc30}{00028}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a5f43de866faaa61d0c8e6fadf54ebc30}{Admin::run}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00029}00029\ \ \ \ \ \mbox{\hyperlink{classAdmin_a2c192a226b865868b6197cd917a16fc5}{initializeCommands}}();}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00030}00030\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}}\ !=\ 5)\ \{\ \textcolor{comment}{//\ protección\ de\ la\ entrada}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00031}00031\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_a4678430f3f060a79b3864ae40c50984e}{showMenu}}();\ \textcolor{comment}{//\ cout\ del\ menú}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00032}00032\ \ \ \ \ \ \ \ \ std::cin\ >>\ \mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}};\ \textcolor{comment}{//\ lectura\ por\ terminal}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00033}00033\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_a3d86f15760675efd7c6a3d1eb24c73d0}{handleOption}}(\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}});\ \textcolor{comment}{//\ llamada\ a\ la\ función\ que\ deriva\ a\ un\ switch\ para\ cada\ caso}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00034}00034\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00035}00035\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00037}\mbox{\hyperlink{classAdmin_a4678430f3f060a79b3864ae40c50984e}{00037}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a4678430f3f060a79b3864ae40c50984e}{Admin::showMenu}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00038}00038\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00039}00039\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;11m"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00040}00040\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}MENÚ\ ADMINISTRADOR\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00041}00041\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Seleccione\ una\ opción:\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00042}00042\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}1.\ Crear\ doctor\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00043}00043\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}2.\ Asignar\ agenda\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00044}00044\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}3.\ Ver\ lista\ doctores\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00045}00045\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}4.\ Ver\ lista\ citas\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00046}00046\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}5.\ Cerrar\ sesión\(\backslash\)n"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00047}00047\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00048}00048\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00049}00049\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00050}00050\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00051}\mbox{\hyperlink{classAdmin_a3d86f15760675efd7c6a3d1eb24c73d0}{00051}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a3d86f15760675efd7c6a3d1eb24c73d0}{Admin::handleOption}}(\textcolor{keywordtype}{int}\ option)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00052}00052\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}}\ ==\ 5)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00053}00053\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Cerrando\ sesión...\ Regresando\ al\ menú\ principal\ \(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00054}00054\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00055}00055\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00056}00056\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}(\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}}\ ==\ 4)\{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00057}00057\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Mostrando\ citas...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00058}00058\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00059}00059\ \ \ \ \ \}\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00060}00060\ \ \ \ \ \textcolor{keywordflow}{else}\ \textcolor{keywordflow}{if}(\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}}\ >\ 5)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00061}00061\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Opción\ no\ válida.\ Intente\ de\ nuevo.\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00062}00062\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00063}00063\ \ \ \ \ \textcolor{keywordflow}{else}\{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00064}00064\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_a606bc9a4e080347a3980e2e87a62dc6d}{commands}}.at(\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}})-\/>execute();}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00065}00065\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00066}00066\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00067}00067\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00068}\mbox{\hyperlink{classAdmin_a1909a3af75a43b186fddad54ca5e47e5}{00068}}\ std::string\ \mbox{\hyperlink{classAdmin_a1909a3af75a43b186fddad54ca5e47e5}{Admin::getRole}}()\textcolor{keyword}{\ const\ }\{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00069}00069\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}admin"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00070}00070\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00071}00071\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00072}\mbox{\hyperlink{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0}{00072}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0}{Admin::addDoctor}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00073}00073\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Dando\ de\ alta\ un\ médico...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00074}00074\ \ \ \ \ std::string\ enter,\ username,\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00075}00075\ \ \ \ \ std::getline(std::cin,\ enter);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00076}00076\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ usuario:\ "{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00077}00077\ \ \ \ \ std::getline(std::cin,\ username);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00078}00078\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ contraseña:\ "{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00079}00079\ \ \ \ \ std::getline(std::cin,\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00080}00080\ \ \ \ \ std::string\ role\ =\ \textcolor{stringliteral}{"{}doctor"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00081}00081\ \ \ \ \ \textcolor{comment}{//\ Preparación\ de\ la\ sentencia:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00082}00082\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ sql\ =\ \textcolor{stringliteral}{"{}INSERT\ INTO\ USER\ (USERNAME,\ PASSWORD,\ ROLE)\ VALUES\ (?,\ ?,\ 'doctor');"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00083}00083\ \ \ \ \ sqlite3\_stmt*\ stmt;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00084}00084\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ sql,\ -\/1,\ \&stmt,\ NULL);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00085}00085\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00086}00086\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ preparar\ la\ sentencia:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ std::endl;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00087}00087\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00088}00088\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00089}00089\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00090}00090\ \ \ \ \ \textcolor{comment}{//\ Enlazar\ los\ valores:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00091}00091\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 1,\ username.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00092}00092\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 2,\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}}.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00093}00093\ \ \ \ \ \textcolor{comment}{//\ Ejecutar\ la\ sentencia:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00094}00094\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_step(stmt);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00095}00095\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_DONE)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00096}00096\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ insertar\ datos:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ std::endl;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00097}00097\ \ \ \ \ \}\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00098}00098\ \ \ \ \ \textcolor{keywordflow}{else}\ \{\ std::cout\ <<\ \textcolor{stringliteral}{"{}Datos\ insertados\ correctamente.\(\backslash\)n"{}};\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00099}00099\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00100}00100\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00101}00101\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00102}\mbox{\hyperlink{classAdmin_a732836532b3cfa96244d239d58926cfc}{00102}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a732836532b3cfa96244d239d58926cfc}{Admin::showDoctors}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00103}00103\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Listado\ de\ doctores:\ \(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00104}00104\ \ \ \ \ \textcolor{comment}{//\ Preparación\ de\ la\ sentencia:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00105}00105\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ sql\ =\ \textcolor{stringliteral}{"{}SELECT\ ID,\ USERNAME\ FROM\ USER\ WHERE\ ROLE\ =\ ?;"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00106}00106\ \ \ \ \ sqlite3\_stmt*\ stmt;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00107}00107\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ sql,\ -\/1,\ \&stmt,\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00108}00108\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00109}00109\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ preparar\ la\ consulta:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00110}00110\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00111}00111\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00112}00112\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00113}00113\ \ \ \ \ \textcolor{comment}{//\ Añadimos\ doctor\ directamente}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00114}00114\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 1,\ \textcolor{stringliteral}{"{}doctor"{}},\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00115}00115\ \ \ \ \ \textcolor{comment}{//\ Comenzamos\ la\ impresión\ del\ listado:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00116}00116\ \ \ \ \ \textcolor{keywordtype}{bool}\ any\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00117}00117\ \ \ \ \ \textcolor{keywordflow}{while}((\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_step(stmt))\ ==\ SQLITE\_ROW)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00118}00118\ \ \ \ \ \ \ \ \ any\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00119}00119\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id}\ =\ sqlite3\_column\_int(stmt,\ 0);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00120}00120\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}*\ username\ =\ sqlite3\_column\_text(stmt,\ 1);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00121}00121\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}["{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}]\ -\/\ Usuario:\ "{}}\ <<\ username\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00122}00122\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00123}00123\ \ \ \ \ \textcolor{keywordflow}{if}(!any)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00124}00124\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}No\ hay\ doctores\ registrados.\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00125}00125\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00126}00126\ \ \ \ \ \textcolor{keywordflow}{if}(\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_DONE)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00127}00127\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ leer\ resultados\ (showDoctors):\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00128}00128\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00129}00129\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00130}00130\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nEspere\ 2\ segundos...\ \(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00131}00131\ \ \ \ \ std::this\_thread::sleep\_for(std::chrono::seconds(2));}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00132}00132\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00133}00133\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00134}\mbox{\hyperlink{classAdmin_afa05236e7a6550f560d8cb98c61672da}{00134}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_afa05236e7a6550f560d8cb98c61672da}{Admin::showAppointments}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00135}00135\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Mostrando\ citas...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00136}00136\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00137}00137\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00138}\mbox{\hyperlink{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7}{00138}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7}{Admin::hospitalSchedule}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00139}00139\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Accediendo\ a\ la\ agenda\ hospitalaria...\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00140}00140\ \ \ \ \ std::string\ enter,\ username;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00141}00141\ \ \ \ \ std::getline(std::cin,\ enter);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00142}00142\ \ \ \ \ \textcolor{comment}{//\ pedimos\ el\ username\ del\ doctor:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00143}00143\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduce\ el\ usuario\ del\ doctor\ al\ que\ desea\ asignar\ una\ franja\ horaria:\ "{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00144}00144\ \ \ \ \ std::getline(std::cin,\ username);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00145}00145\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00146}00146\ \ \ \ \ \textcolor{comment}{//\ validar\ que\ exista\ el\ doctor\ con\ ese\ username}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00147}00147\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ checkSql\ =\ \textcolor{stringliteral}{"{}SELECT\ ID\ FROM\ USER\ WHERE\ USERNAME\ =\ ?\ AND\ ROLE\ =\ 'doctor';"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00148}00148\ \ \ \ \ sqlite3\_stmt*\ stmt;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00149}00149\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ checkSql,\ -\/1,\ \&stmt,\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00150}00150\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00151}00151\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ preparar\ validación\ (hospitalSchedule):\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00152}00152\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00153}00153\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00154}00154\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00155}00155\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 1,\ username.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00156}00156\ \ \ \ \ \textcolor{keywordtype}{int}\ doctorId\ =\ -\/1;\ \textcolor{comment}{//\ para\ sacar\ el\ id}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00157}00157\ \ \ \ \ \textcolor{keywordflow}{if}\ ((\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_step(stmt))\ ==\ SQLITE\_ROW)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00158}00158\ \ \ \ \ \ \ \ \ doctorId\ =\ sqlite3\_column\_int(stmt,\ 0);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00159}00159\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00160}00160\ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00161}00161\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}No\ existe\ un\ doctor\ con\ usuario\ =\ "{}}\ <<\ username\ <<\ \textcolor{stringliteral}{"{}\ o\ no\ es\ doctor.\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00162}00162\ \ \ \ \ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00163}00163\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00164}00164\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00165}00165\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00166}00166\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00167}00167\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00168}00168\ \ \ \ \ \textcolor{comment}{//\ asegurar\ la\ existencia\ de\ la\ tabla\ SCHEDULE}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00169}00169\ \ \ \ \ std::string\ createScheduleSql\ =\ \textcolor{stringliteral}{"{}CREATE\ TABLE\ IF\ NOT\ EXISTS\ SCHEDULE\ ("{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00170}00170\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}ID\ INTEGER\ PRIMARY\ KEY\ AUTOINCREMENT,\ "{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00171}00171\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}ID\_DOCTOR\ INTEGER\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00172}00172\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}START\ TEXT\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00173}00173\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}END\ TEXT\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00174}00174\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ "{}USERNAME\_DOCTOR\ TEXT\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00175}00175\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}FOREIGN\ KEY(ID\_DOCTOR)\ REFERENCES\ USER(ID));"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00176}00176\ \ \ \ \ \textcolor{keywordtype}{int}\ exit\ =\ sqlite3\_exec(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ createScheduleSql.c\_str(),\ NULL,\ 0,\ \&\mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{errMsg}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00177}00177\ \ \ \ \ \textcolor{keywordflow}{if}\ (exit\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00178}00178\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ crear\ la\ tabla\ SCHEDULE:\ "{}}\ <<\ \mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{errMsg}}\ <<\ std::endl;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00179}00179\ \ \ \ \ \ \ \ \ sqlite3\_free(\mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{errMsg}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00180}00180\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00181}00181\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00182}00182\ \ \ \ \ \textcolor{comment}{//\ pedir\ start\ y\ end}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00183}00183\ \ \ \ \ std::string\ start,\ end;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00184}00184\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduce\ la\ hora\ de\ inicio:\ "{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00185}00185\ \ \ \ \ std::getline(std::cin,\ start);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00186}00186\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduce\ la\ hora\ de\ fin:\ "{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00187}00187\ \ \ \ \ std::getline(std::cin,\ end);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00188}00188\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00189}00189\ \ \ \ \ \textcolor{comment}{//\ insertar\ la\ franja\ en\ la\ tabla:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00190}00190\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ insertSql\ =\ \textcolor{stringliteral}{"{}INSERT\ INTO\ SCHEDULE\ (ID\_DOCTOR,\ START,\ END)\ VALUES\ (?,\ ?,\ ?);"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00191}00191\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ insertSql,\ -\/1,\ \&stmt,\ NULL);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00192}00192\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00193}00193\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ preparar\ la\ sentencia:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ std::endl;}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00194}00194\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00195}00195\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00196}00196\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00197}00197\ \ \ \ \ \textcolor{comment}{//\ Enlazar\ los\ valores:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00198}00198\ \ \ \ \ sqlite3\_bind\_int(stmt,\ 1,\ doctorId);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00199}00199\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 2,\ start.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00200}00200\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 3,\ end.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00201}00201\ \ \ \ \ \textcolor{comment}{//\ Comprobación\ de\ la\ sentencia:}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00202}00202\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_step(stmt);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00203}00203\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_DONE)\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00204}00204\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ insertar\ franja\ en\ SCHEDULE:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00205}00205\ \ \ \ \ \}\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00206}00206\ \ \ \ \ \textcolor{keywordflow}{else}\ \{\ std::cout\ <<\ \textcolor{stringliteral}{"{}Franja\ horaria\ asignada\ correctamente\ al\ doctor\ ID\ "{}}\ <<\ doctorId\ <<\ \textcolor{stringliteral}{"{}.\(\backslash\)n"{}};\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00207}00207\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00208}00208\ \}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00209}00209\ }
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00210}00210\ \textcolor{comment}{/*}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00211}00211\ \textcolor{comment}{Para\ proteger\ la\ entrada\ para\ que\ sea\ un\ string\ concreto\ (no\ implementado\ por\ el\ momento,\ quizás\ en\ el\ futuro):}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00212}00212\ \textcolor{comment}{\#include\ <regex>}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00213}00213\ \textcolor{comment}{}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00214}00214\ \textcolor{comment}{bool\ validarFechaHora(const\ std::string\&\ input)\ \{}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00215}00215\ \textcolor{comment}{\ \ \ \ //\ Formato:\ dd-\/mm-\/aaaa\ hh:mm}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00216}00216\ \textcolor{comment}{\ \ \ \ const\ std::regex\ formato(}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00217}00217\ \textcolor{comment}{\ \ \ \ \ \ \ \ R"{}(\string^\(\backslash\)d\{2\}-\/\(\backslash\)d\{2\}-\/\(\backslash\)d\{4\}\ \(\backslash\)d\{2\}:\(\backslash\)d\{2\}\$)"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00218}00218\ \textcolor{comment}{\ \ \ \ );}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00219}00219\ \textcolor{comment}{\ \ \ \ return\ std::regex\_match(input,\ formato);}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00220}00220\ \textcolor{comment}{\}}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00221}00221\ \textcolor{comment}{}}
+\DoxyCodeLine{\Hypertarget{Admin_8cpp_source_l00222}00222\ \textcolor{comment}{*/}}
+
+\end{DoxyCode}

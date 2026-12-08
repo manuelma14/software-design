@@ -1,0 +1,60 @@
+\doxysection{Assistant\+Robot.\+h}
+\hypertarget{AssistantRobot_8h_source}{}\label{AssistantRobot_8h_source}\mbox{\hyperlink{AssistantRobot_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ ASSISTANTROBOT\_H}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ ASSISTANTROBOT\_H}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <string>}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <chrono>}\ \textcolor{comment}{//\ tiempo}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00008}00008\ \textcolor{preprocessor}{\#include\ <mutex>}\ \textcolor{comment}{//\ acciones\ en\ paralelo}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00009}00009\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00010}00010\ \textcolor{comment}{//\ RELACIONES\ UML}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00011}00011\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00012}00012\ \textcolor{comment}{/*}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00013}00013\ \textcolor{comment}{//\ por\ el\ momento\ no\ sé\ si\ esto\ me\ convence\ del\ todo\ así\ que\ por\ el\ momento\ usaré\ un\ string\ simple}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00014}00014\ \textcolor{comment}{enum\ RobotStatus\ \{}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00015}00015\ \textcolor{comment}{\ \ \ \ escorting,}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00016}00016\ \textcolor{comment}{\ \ \ \ assisting,}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00017}00017\ \textcolor{comment}{\ \ \ \ available\ //\ para\ no\ interferir\ con\ la\ función\ free\ propia\ de\ c++}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00018}00018\ \textcolor{comment}{\};}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00019}00019\ \textcolor{comment}{*/}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00021}\mbox{\hyperlink{classAssistantRobot}{00021}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}\ \{}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00022}00022\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00023}00023\ \textcolor{comment}{//\ Sobrecarga\ del\ operador\ <<}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00024}00024\ \textcolor{keyword}{friend}\ std::ostream\&\ \mbox{\hyperlink{classAssistantRobot_af5d3516a7d216d272888bfd8e28e0572}{operator<<}}(std::ostream\&\ output,\ \textcolor{keyword}{const}\ \mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}\&\ robot);}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00025}00025\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00026}00026\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00027}\mbox{\hyperlink{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}{00027}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}{id}};}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00028}\mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{00028}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}};}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00029}\mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{00029}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}};}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00030}00030\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00031}\mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{00031}}\ \ \ \ \ std::chrono::steady\_clock::time\_point\ \mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}};}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00032}\mbox{\hyperlink{classAssistantRobot_a6fef8eb91a843f69bfd8ee10a9f126b5}{00032}}\ \ \ \ \ std::mutex\ \mbox{\hyperlink{classAssistantRobot_a6fef8eb91a843f69bfd8ee10a9f126b5}{mtx}};\ \textcolor{comment}{//\ protección\ en\ paralelo}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00033}00033\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00034}00034\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00035}00035\ \ \ \ \ \textcolor{comment}{//\ constructor}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00036}00036\ \ \ \ \ \mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ std::string\ \mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}},\ std::string\ \mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}});}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00037}00037\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00038}00038\ \ \ \ \ std::string\ \mbox{\hyperlink{classAssistantRobot_aebb74d63a6cfb16766453016ac3b6cf4}{getPatientId}}();}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00039}00039\ \ \ \ \ std::string\ \mbox{\hyperlink{classAssistantRobot_a562c095257688397e7b0909a467b8d78}{getAppointmentId}}();}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00040}00040\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAssistantRobot_a5df18ff16821464718a008694f157c30}{printTicket}}();\ \textcolor{comment}{//\ imprime\ el\ ticket\ con\ la\ sala\ correspondiente\ tras\ verificar\ el\ paciente\ y\ la\ cita}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00041}00041\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00042}00042\ \ \ \ \ std::string\ \mbox{\hyperlink{classAssistantRobot_a92a1cf674c47b54a07dd3f3518552158}{getStatus}}();}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00043}00043\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classAssistantRobot_afc75dc32cead5f62f13d0e0e432abf85}{getId}}();}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00044}00044\ \ \ \ \ std::string\ \mbox{\hyperlink{classAssistantRobot_a3de1e94b22d8d2697745e615e0aa86d1}{getName}}();}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00045}00045\ \ \ \ \ std::chrono::steady\_clock::time\_point\ \mbox{\hyperlink{classAssistantRobot_aa867482b4dbd12f32d4f257dfd17ccc9}{getActivity}}();}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00046}00046\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00047}00047\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAssistantRobot_a7bd3c04789c73809782d59caff124b56}{guidePatient}}(\textcolor{keywordtype}{int}\ seconds);\ \textcolor{comment}{//\ o\ "{}dummy"{}}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00048}00048\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00049}00049\ \ \ \ \ \textcolor{comment}{//\ Sobrecarga\ del\ operador\ <}}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00050}00050\ \ \ \ \ \textcolor{keywordtype}{bool}\ \mbox{\hyperlink{classAssistantRobot_a795c382eac8bef0e44ea0f35f78f28e1}{operator<}}(\textcolor{keyword}{const}\ \mbox{\hyperlink{classAssistantRobot}{AssistantRobot}}\&\ other)\ \textcolor{keyword}{const};}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00051}00051\ \};}
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00052}00052\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00053}00053\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00054}00054\ }
+\DoxyCodeLine{\Hypertarget{AssistantRobot_8h_source_l00055}00055\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

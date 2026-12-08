@@ -1,0 +1,29 @@
+\doxysection{Developer.\+h}
+\hypertarget{Developer_8h_source}{}\label{Developer_8h_source}\index{notused/Developer.h@{notused/Developer.h}}
+\mbox{\hyperlink{Developer_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ DEVELOPER\_H}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ DEVELOPER\_H}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00006}00006\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Admin_8h}{Admin.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00007}00007\ }
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00008}\mbox{\hyperlink{classDeveloper}{00008}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classDeveloper}{Developer}}\ \{}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00009}00009\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00010}\mbox{\hyperlink{classDeveloper_ac501f0f5ec0702ed0eb844171e0b85d2}{00010}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classDeveloper_ac501f0f5ec0702ed0eb844171e0b85d2}{developerId}};}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00011}\mbox{\hyperlink{classDeveloper_abf6465e4bbff83816f74f161b53a79ce}{00011}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classDeveloper_abf6465e4bbff83816f74f161b53a79ce}{data}};}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00012}\mbox{\hyperlink{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d}{00012}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d}{password}};}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00013}\mbox{\hyperlink{classDeveloper_a1f86c8237d47794ce1c09dd625c9b19b}{00013}}\ \ \ \ \ std::unique\_ptr<Admin[]>\ \mbox{\hyperlink{classDeveloper_a1f86c8237d47794ce1c09dd625c9b19b}{admins}};\ \textcolor{comment}{//\ relación\ 1-\/N}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00014}00014\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00015}00015\ \ \ \ \ \textcolor{comment}{//\ constructor}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00016}00016\ \ \ \ \ \mbox{\hyperlink{classDeveloper}{Developer}}(std::string\ \textcolor{keywordtype}{id},\ std::string\ \mbox{\hyperlink{classDeveloper_abf6465e4bbff83816f74f161b53a79ce}{data}},\ std::string\ \mbox{\hyperlink{classDeveloper_aa8c33c5e6505cd79bb64f17f872a345d}{password}});\ \ \ \ }
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00017}00017\ \ \ \ \ \textcolor{comment}{//\ dar\ de\ alta\ a\ un\ nuevo\ administrador}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00018}00018\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDeveloper_a51097f4466b6dc5d22ad82e7c90bad2d}{addAdmin}}();}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00019}00019\ \ \ \ \ \textcolor{comment}{//\ registro\ del\ developer}}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00020}00020\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDeveloper_a4bd3fe96da9d9c97b67692e77b06336f}{registerUser}}();}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00021}00021\ \};}
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00022}00022\ }
+\DoxyCodeLine{\Hypertarget{Developer_8h_source_l00023}00023\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

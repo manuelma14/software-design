@@ -1,0 +1,45 @@
+\doxysection{Admin.\+h}
+\hypertarget{Admin_8h_source}{}\label{Admin_8h_source}\mbox{\hyperlink{Admin_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ ADMIN\_H}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ ADMIN\_H}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00004}00004\ }
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <sqlite3.h>}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00008}00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Users_8h}{Users.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00009}00009\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Doctor_8h}{Doctor.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00010}00010\ }
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00011}00011\ }
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00012}\mbox{\hyperlink{classAdmin}{00012}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classAdmin}{Admin}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classUsers}{Users}}\ \{}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00013}00013\ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00014}\mbox{\hyperlink{classAdmin_ae473d959482e225840208350cc5eee8d}{00014}}\ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classAdmin_ae473d959482e225840208350cc5eee8d}{id}};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00015}\mbox{\hyperlink{classAdmin_ad265661e91679afc6dfd8b609905bb05}{00015}}\ \ \ \ \ \ \ \mbox{\hyperlink{structContactData}{ContactData}}\ \mbox{\hyperlink{classAdmin_ad265661e91679afc6dfd8b609905bb05}{data}};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00016}\mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{00016}}\ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00017}\mbox{\hyperlink{classAdmin_ad87bed4986ef045bc608b8879fec9400}{00017}}\ \ \ \ \ \ \ std::unique\_ptr<Doctor[]>\ \mbox{\hyperlink{classAdmin_ad87bed4986ef045bc608b8879fec9400}{doctors}};\ \textcolor{comment}{//\ relación\ 1-\/N}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00018}\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{00018}}\ \ \ \ \ \ \ sqlite3*\ \mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00019}\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{00019}}\ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00020}\mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{00020}}\ \ \ \ \ \ \ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{errMsg}}\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00021}\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{00021}}\ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}};\ \textcolor{comment}{//\ será\ nuestro\ std::cin\ para\ seleccionar\ en\ el\ menú}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00022}00022\ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00023}00023\ \ \ \ \ \ \ \textcolor{comment}{//\ constructor}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00024}00024\ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin}{Admin}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}},\ sqlite3*\ \mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00025}00025\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a5f43de866faaa61d0c8e6fadf54ebc30}{run}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00026}00026\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a4678430f3f060a79b3864ae40c50984e}{showMenu}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00027}00027\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a3d86f15760675efd7c6a3d1eb24c73d0}{handleOption}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}});}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00028}00028\ \ \ \ \ \ \ std::string\ \mbox{\hyperlink{classAdmin_a1909a3af75a43b186fddad54ca5e47e5}{getRole}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00029}00029\ \ \ \ \ \ \ \textcolor{comment}{//\ método\ para\ añadir\ un\ doctor\ al\ sistema}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00030}00030\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0}{addDoctor}}();}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00031}00031\ \ \ \ \ \ \ \textcolor{comment}{//\ gestión\ de\ la\ agenda\ hospitalaria}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00032}00032\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7}{hospitalSchedule}}();}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00033}00033\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_a732836532b3cfa96244d239d58926cfc}{showDoctors}}();}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00034}00034\ \ \ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAdmin_afa05236e7a6550f560d8cb98c61672da}{showAppointments}}();}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00035}00035\ \};}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00036}00036\ }
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00037}00037\ }
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00038}00038\ \textcolor{preprocessor}{\#endif}}
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00039}00039\ }
+\DoxyCodeLine{\Hypertarget{Admin_8h_source_l00040}00040\ }
+
+\end{DoxyCode}

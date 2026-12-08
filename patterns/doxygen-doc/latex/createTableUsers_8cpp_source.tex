@@ -1,0 +1,51 @@
+\doxysection{create\+Table\+Users.\+cpp}
+\hypertarget{createTableUsers_8cpp_source}{}\label{createTableUsers_8cpp_source}\mbox{\hyperlink{createTableUsers_8cpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00002}00002\ \textcolor{preprocessor}{\#include\ <sqlite3.h>}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00004}\mbox{\hyperlink{createTableUsers_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{00004}}\ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{createTableUsers_8cpp_ae66f6b31b5ad750f1fe042a706a4e3d4}{main}}()\ \{}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00005}00005\ \ \ \ \ \textcolor{comment}{//\ Datos\ necesarios!}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00006}00006\ \ \ \ \ sqlite3*\ db;}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00007}00007\ \ \ \ \ \textcolor{keywordtype}{int}\ exit\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00008}00008\ \ \ \ \ \textcolor{keywordtype}{char}*\ errorMsg;}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00009}00009\ }
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00010}00010\ \ \ \ \ \textcolor{comment}{//\ 1.\ ABRIR\ LA\ BASE\ DE\ DATOS}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00011}00011\ \ \ \ \ \textcolor{keywordflow}{if}((exit\ =\ sqlite3\_open(\textcolor{stringliteral}{"{}appointment\_system.db"{}},\ \&db)))\{}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00012}00012\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}No\ se\ pudo\ abrir\ la\ base\ de\ datos:\ "{}}\ <<\ sqlite3\_errmsg(db)\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00013}00013\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{return}\ -\/1;}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00014}00014\ \ \ \ \ \}\ }
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00015}00015\ \ \ \ \ \textcolor{keywordflow}{else}\ \{\ std::cout\ <<\ \textcolor{stringliteral}{"{}Base\ de\ datos\ abierta\ correctamente.\(\backslash\)n"{}};\ \}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00016}00016\ \ \ \ \ }
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00017}00017\ \ \ \ \ \textcolor{comment}{//\ 2.\ ACTIVACIÓN\ FOREIGN\ KEYS}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00018}00018\ \ \ \ \ std::string\ enableFK\ =\ \textcolor{stringliteral}{"{}PRAGMA\ foreign\_keys\ =\ ON;"{}};}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00019}00019\ \ \ \ \ \textcolor{keywordflow}{if}\ ((exit\ =\ sqlite3\_exec(db,\ enableFK.c\_str(),\ NULL,\ 0,\ \&errorMsg))\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00020}00020\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ activar\ foreign\ keys:\ "{}}\ <<\ errorMsg\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00021}00021\ \ \ \ \ \ \ \ \ sqlite3\_free(errorMsg);}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00022}00022\ \ \ \ \ \}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00023}00023\ }
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00024}00024\ \ \ \ \ \textcolor{comment}{//\ 3.\ CREACIÓN\ DE\ LA\ TABLA\ USER}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00025}00025\ \ \ \ \ \textcolor{comment}{/*}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00026}00026\ \textcolor{comment}{\ \ \ \ columna\ \ \ \ \ tipo\ de\ dato\ \ \ \ \ \ \ \ restricciones}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00027}00027\ \textcolor{comment}{\ \ \ \ id\ \ \ \ \ \ \ \ \ \ int\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ primary\ key\ autoincrement}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00028}00028\ \textcolor{comment}{\ \ \ \ username\ \ \ \ text\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ not\ null\ unique}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00029}00029\ \textcolor{comment}{\ \ \ \ password\ \ \ \ text\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ not\ null}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00030}00030\ \textcolor{comment}{\ \ \ \ role\ \ \ \ \ \ \ \ text\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ not\ null\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ -\/-\/>\ limitación\ opcional:\ doctor,\ patient,\ admin}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00031}00031\ \textcolor{comment}{\ \ \ \ */}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00032}00032\ \ \ \ \ std::string\ sqlUsers\ =\ \ \textcolor{stringliteral}{"{}CREATE\ TABLE\ IF\ NOT\ EXISTS\ USER("{}}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00033}00033\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}ID\ INTEGER\ PRIMARY\ KEY\ AUTOINCREMENT,\ "{}}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00034}00034\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}USERNAME\ TEXT\ NOT\ NULL\ UNIQUE,\ "{}}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00035}00035\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}PASSWORD\ TEXT\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00036}00036\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}ROLE\ TEXT\ NOT\ NULL\ CHECK(ROLE\ IN\ ('admin',\ 'doctor',\ 'patient')));"{}};}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00037}00037\ \ \ \ \ \textcolor{keywordflow}{if}\ ((exit\ =\ sqlite3\_exec(db,\ sqlUsers.c\_str(),\ NULL,\ 0,\ \&errorMsg))\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00038}00038\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ crear\ la\ tabla\ USER:\ "{}}\ <<\ errorMsg\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00039}00039\ \ \ \ \ \ \ \ \ sqlite3\_free(errorMsg);}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00040}00040\ \ \ \ \ \}\ }
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00041}00041\ \ \ \ \ \textcolor{keywordflow}{else}\ \{\ std::cout\ <<\ \textcolor{stringliteral}{"{}Tabla\ USER\ creada\ correctamente.\(\backslash\)n"{}};\ \}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00042}00042\ }
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00043}00043\ \ \ \ \ \textcolor{comment}{//\ 4.\ CERRAMOS\ LA\ BASE\ DE\ DATOS}}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00044}00044\ \ \ \ \ sqlite3\_close(db);}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00045}00045\ \ \ \ \ \textcolor{keywordflow}{return}\ 0;}
+\DoxyCodeLine{\Hypertarget{createTableUsers_8cpp_source_l00046}00046\ \}}
+
+\end{DoxyCode}

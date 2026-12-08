@@ -1,0 +1,7 @@
+<map id="System::System" name="System::System">
+<area shape="rect" id="Node000001" title="Constructor de la clase System siguiendo el patrón Singlenton." alt="" coords="305,5,433,31"/>
+<area shape="rect" id="Node000002" href="$classSystem.html#afb7a4e0bb717e1f3eb46178609dc54d1" title="Devuelve la instancia del System." alt="" coords="108,5,257,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="292,21,258,21,258,15,292,15"/>
+<area shape="rect" id="Node000003" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>

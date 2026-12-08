@@ -1,0 +1,41 @@
+\doxysection{Notification\+System.\+h}
+\hypertarget{NotificationSystem_8h_source}{}\label{NotificationSystem_8h_source}\index{notused/NotificationSystem.h@{notused/NotificationSystem.h}}
+\mbox{\hyperlink{NotificationSystem_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ NOTIFICATIONSYSTEM\_H}}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ NOTIFICATIONSYSTEM\_H}}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00005}00005\ }
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00006}00006\ \textcolor{comment}{//\ todo\ en\ un\ mismo\ lugar}}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00007}\mbox{\hyperlink{structNotificationInfo}{00007}}\ \textcolor{keyword}{struct\ }\mbox{\hyperlink{structNotificationInfo}{NotificationInfo}}\ \{}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00008}\mbox{\hyperlink{structNotificationInfo_ae420dbff6b6db2f6653ef2afd0de56f0}{00008}}\ \ \ \ \ std::string\ \mbox{\hyperlink{structNotificationInfo_ae420dbff6b6db2f6653ef2afd0de56f0}{place}};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00009}\mbox{\hyperlink{structNotificationInfo_af9258021458f3a833fdd5c81ac54d8ae}{00009}}\ \ \ \ \ std::string\ \mbox{\hyperlink{structNotificationInfo_af9258021458f3a833fdd5c81ac54d8ae}{date}};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00010}\mbox{\hyperlink{structNotificationInfo_ada4edeaad01f7c32e52615f2139af55b}{00010}}\ \ \ \ \ std::string\ \mbox{\hyperlink{structNotificationInfo_ada4edeaad01f7c32e52615f2139af55b}{time}};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00011}00011\ \};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00012}00012\ }
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00013}00013\ \textcolor{comment}{//\ enumerador\ para\ evitar\ arrays}}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00014}\mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9}{00014}}\ \textcolor{keyword}{enum}\ \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9}{NotificationType}}\ \{}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00015}\mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9ac5f95c766362433e8a8147a4a0d26923}{00015}}\ \ \ \ \ \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9ac5f95c766362433e8a8147a4a0d26923}{confirmation}},}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00016}\mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9a57987a4ba06e932d5ccea4a0379e09cd}{00016}}\ \ \ \ \ \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9a57987a4ba06e932d5ccea4a0379e09cd}{reminder}},}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00017}\mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9a672e1ae3722c4429f6489551692bf542}{00017}}\ \ \ \ \ \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9a672e1ae3722c4429f6489551692bf542}{change}},}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00018}00018\ \ \ \ \ \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9a145a46dd769180368b68b48a7f929714}{cancellation}}}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00019}\mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9a145a46dd769180368b68b48a7f929714}{00019}}\ \};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00020}00020\ }
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00021}\mbox{\hyperlink{classNotificationSystem}{00021}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classNotificationSystem}{NotificationSystem}}\ \{}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00022}00022\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00023}\mbox{\hyperlink{classNotificationSystem_a3d82331e7b55871e454f681831b83e2d}{00023}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classNotificationSystem_a3d82331e7b55871e454f681831b83e2d}{notificationId}};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00024}\mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{00024}}\ \ \ \ \ \mbox{\hyperlink{structNotificationInfo}{NotificationInfo}}\ \mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{info}};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00025}\mbox{\hyperlink{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42}{00025}}\ \ \ \ \ \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9}{NotificationType}}\ \mbox{\hyperlink{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42}{type}};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00026}\mbox{\hyperlink{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3}{00026}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3}{message}};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00027}00027\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00028}00028\ \ \ \ \ \textcolor{comment}{//\ constructor}}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00029}00029\ \ \ \ \ \mbox{\hyperlink{classNotificationSystem}{NotificationSystem}}(std::string\ \textcolor{keywordtype}{id},\ \mbox{\hyperlink{structNotificationInfo}{NotificationInfo}}\ \mbox{\hyperlink{classNotificationSystem_a32f275c05147d439f5f86f15d0f2b15b}{info}},\ \mbox{\hyperlink{NotificationSystem_8h_a25a31a4bdc02a0d0adb743e26dd14ba9}{NotificationType}}\ \mbox{\hyperlink{classNotificationSystem_aa152eb4e60874d82bffd83bdd2a9cd42}{type}},\ std::string\ \mbox{\hyperlink{classNotificationSystem_a16f2a4ce0e64d9932e855a764921ecf3}{message}});}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00030}00030\ \ \ \ \ \mbox{\hyperlink{structNotificationInfo}{NotificationInfo}}\ \mbox{\hyperlink{classNotificationSystem_adb42c464b0bbdb7a5a9e607275d75508}{getInfo}}();}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00031}00031\ \ \ \ \ \textcolor{comment}{//\ deberá\ identificar\ el\ remitente\ y\ enviar\ la\ notificación\ correspondiente}}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00032}00032\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classNotificationSystem_acf6004f6892880d70ce0bcdaffc165cb}{sendNotification}}();}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00033}00033\ \};}
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00034}00034\ }
+\DoxyCodeLine{\Hypertarget{NotificationSystem_8h_source_l00035}00035\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

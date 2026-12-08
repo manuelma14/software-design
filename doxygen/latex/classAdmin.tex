@@ -1,0 +1,493 @@
+\doxysection{Admin Class Reference}
+\hypertarget{classAdmin}{}\label{classAdmin}\index{Admin@{Admin}}
+
+
+{\ttfamily \#include $<$Admin.\+h$>$}
+
+
+
+Inheritance diagram for Admin\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=128pt]{classAdmin__inherit__graph}
+\end{center}
+\end{figure}
+
+
+Collaboration diagram for Admin\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=190pt]{classAdmin__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAdmin_af75c8c02325d53853171d30661d952d0}{Admin}} (int \mbox{\hyperlink{classAdmin_ae473d959482e225840208350cc5eee8d}{id}}, const std\+::string \&\mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}}, sqlite3 \texorpdfstring{$\ast$}{*}\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})
+\item 
+void \mbox{\hyperlink{classAdmin_a5f43de866faaa61d0c8e6fadf54ebc30}{run}} () override
+\item 
+void \mbox{\hyperlink{classAdmin_a4678430f3f060a79b3864ae40c50984e}{show\+Menu}} () override
+\item 
+void \mbox{\hyperlink{classAdmin_a3d86f15760675efd7c6a3d1eb24c73d0}{handle\+Option}} (int \mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}})
+\item 
+std\+::string \mbox{\hyperlink{classAdmin_a1909a3af75a43b186fddad54ca5e47e5}{get\+Role}} () const override
+\item 
+void \mbox{\hyperlink{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0}{add\+Doctor}} ()
+\item 
+void \mbox{\hyperlink{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7}{hospital\+Schedule}} ()
+\item 
+void \mbox{\hyperlink{classAdmin_a732836532b3cfa96244d239d58926cfc}{show\+Doctors}} ()
+\item 
+void \mbox{\hyperlink{classAdmin_afa05236e7a6550f560d8cb98c61672da}{show\+Appointments}} ()
+\end{DoxyCompactItemize}
+\doxysubsection*{Public Member Functions inherited from \mbox{\hyperlink{classUsers}{Users}}}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUsers_aba974f615f6764a0972fb7e398b8a770}{Users}} (int \mbox{\hyperlink{classUsers_a9227a9e924b546e37b745aa152d7ca23}{id}}, const std\+::string \&\mbox{\hyperlink{classUsers_a7f0ae4b423977cc0168c50e0b5be93e4}{password}})
+\item 
+virtual \mbox{\hyperlink{classUsers_a33ff9aadcaef989bf3c8570358f791f6}{\texorpdfstring{$\sim$}{\string~}\+Users}} ()
+\item 
+int \mbox{\hyperlink{classUsers_a89125317b70d49621ca16d6e8d8f1568}{get\+Id}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+int \mbox{\hyperlink{classAdmin_ae473d959482e225840208350cc5eee8d}{id}}
+\item 
+\mbox{\hyperlink{structContactData}{Contact\+Data}} \mbox{\hyperlink{classAdmin_ad265661e91679afc6dfd8b609905bb05}{data}}
+\item 
+std\+::string \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classDoctor}{Doctor}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classAdmin_ad87bed4986ef045bc608b8879fec9400}{doctors}}
+\item 
+sqlite3 \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}}
+\item 
+int \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}
+\item 
+char \texorpdfstring{$\ast$}{*} \mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{err\+Msg}} = 0
+\item 
+int \mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00012}{12}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classAdmin_af75c8c02325d53853171d30661d952d0}\label{classAdmin_af75c8c02325d53853171d30661d952d0} 
+\index{Admin@{Admin}!Admin@{Admin}}
+\index{Admin@{Admin}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{Admin()}{Admin()}}
+{\footnotesize\ttfamily Admin\+::\+Admin (\begin{DoxyParamCaption}\item[{int}]{id,  }\item[{const std\+::string \&}]{password,  }\item[{sqlite3 \texorpdfstring{$\ast$}{*}}]{db }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00006}{6}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00006\ :\ \mbox{\hyperlink{classUsers}{Users}}(\textcolor{keywordtype}{id},\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}}),\ \mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}}(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}}),\ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}(0)\ \{\}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0}\label{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0} 
+\index{Admin@{Admin}!addDoctor@{addDoctor}}
+\index{addDoctor@{addDoctor}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{addDoctor()}{addDoctor()}}
+{\footnotesize\ttfamily void Admin\+::add\+Doctor (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00057}{57}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00057\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00058\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Dando\ de\ alta\ un\ médico...\(\backslash\)n"{}};}
+\DoxyCodeLine{00059\ \ \ \ \ std::string\ enter,\ username,\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}};}
+\DoxyCodeLine{00060\ \ \ \ \ std::getline(std::cin,\ enter);}
+\DoxyCodeLine{00061\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ usuario:\ "{}};}
+\DoxyCodeLine{00062\ \ \ \ \ std::getline(std::cin,\ username);}
+\DoxyCodeLine{00063\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduzca\ su\ contraseña:\ "{}};}
+\DoxyCodeLine{00064\ \ \ \ \ std::getline(std::cin,\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}});}
+\DoxyCodeLine{00065\ \ \ \ \ std::string\ role\ =\ \textcolor{stringliteral}{"{}doctor"{}};}
+\DoxyCodeLine{00066\ \ \ \ \ \textcolor{comment}{//\ Preparación\ de\ la\ sentencia:}}
+\DoxyCodeLine{00067\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ sql\ =\ \textcolor{stringliteral}{"{}INSERT\ INTO\ USER\ (USERNAME,\ PASSWORD,\ ROLE)\ VALUES\ (?,\ ?,\ 'doctor');"{}};}
+\DoxyCodeLine{00068\ \ \ \ \ sqlite3\_stmt*\ stmt;}
+\DoxyCodeLine{00069\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ sql,\ -\/1,\ \&stmt,\ NULL);}
+\DoxyCodeLine{00070\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00071\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ preparar\ la\ sentencia:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ std::endl;}
+\DoxyCodeLine{00072\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{00073\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{00074\ \ \ \ \ \}}
+\DoxyCodeLine{00075\ \ \ \ \ \textcolor{comment}{//\ Enlazar\ los\ valores:}}
+\DoxyCodeLine{00076\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 1,\ username.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00077\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 2,\ \mbox{\hyperlink{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}{password}}.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{comment}{//\ Ejecutar\ la\ sentencia:}}
+\DoxyCodeLine{00079\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_step(stmt);}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_DONE)\ \{}
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ insertar\ datos:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ std::endl;}
+\DoxyCodeLine{00082\ \ \ \ \ \}\ }
+\DoxyCodeLine{00083\ \ \ \ \ \textcolor{keywordflow}{else}\ \{\ std::cout\ <<\ \textcolor{stringliteral}{"{}Datos\ insertados\ correctamente.\(\backslash\)n"{}};\ \}}
+\DoxyCodeLine{00084\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00085\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAdmin_a1909a3af75a43b186fddad54ca5e47e5}\label{classAdmin_a1909a3af75a43b186fddad54ca5e47e5} 
+\index{Admin@{Admin}!getRole@{getRole}}
+\index{getRole@{getRole}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{getRole()}{getRole()}}
+{\footnotesize\ttfamily std\+::string Admin\+::get\+Role (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption}) const\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_abe811b82208d664e092da2206f447e17}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00053}{53}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00053\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00054\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{stringliteral}{"{}doctor"{}};}
+\DoxyCodeLine{00055\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAdmin_a3d86f15760675efd7c6a3d1eb24c73d0}\label{classAdmin_a3d86f15760675efd7c6a3d1eb24c73d0} 
+\index{Admin@{Admin}!handleOption@{handleOption}}
+\index{handleOption@{handleOption}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{handleOption()}{handleOption()}}
+{\footnotesize\ttfamily void Admin\+::handle\+Option (\begin{DoxyParamCaption}\item[{int}]{option }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00030}{30}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00030\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00031\ \ \ \ \ \textcolor{keywordflow}{switch}\ (\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}})\ \{}
+\DoxyCodeLine{00032\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 1:}
+\DoxyCodeLine{00033\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_a6b68bc9858ef1b095f9f718f33832fc0}{addDoctor}}();}
+\DoxyCodeLine{00034\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00035\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 2:}
+\DoxyCodeLine{00036\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7}{hospitalSchedule}}();}
+\DoxyCodeLine{00037\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00038\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 3:}
+\DoxyCodeLine{00039\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_a732836532b3cfa96244d239d58926cfc}{showDoctors}}();\ \textcolor{comment}{//\ derivamos\ a\ la\ función\ que\ asigna\ un\ robot\ al\ paciente}}
+\DoxyCodeLine{00040\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00041\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 4:}
+\DoxyCodeLine{00042\ \ \ \ \ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_afa05236e7a6550f560d8cb98c61672da}{showAppointments}}();}
+\DoxyCodeLine{00043\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00044\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{case}\ 5:}
+\DoxyCodeLine{00045\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Cerrando\ sesión...\ Regresando\ al\ menú\ prinicipal\ \(\backslash\)n"{}};}
+\DoxyCodeLine{00046\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00047\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{default}:}
+\DoxyCodeLine{00048\ \ \ \ \ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Opción\ no\ válida.\ Intente\ de\ nuevo.\(\backslash\)n"{}};\ \textcolor{comment}{//\ vuelve\ a\ derivar\ al\ menú\ y\ luego\ al\ cin}}
+\DoxyCodeLine{00049\ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{break};}
+\DoxyCodeLine{00050\ \ \ \ \ \}}
+\DoxyCodeLine{00051\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7}\label{classAdmin_a3537471a45c0fc8e261cb201d1ce6fd7} 
+\index{Admin@{Admin}!hospitalSchedule@{hospitalSchedule}}
+\index{hospitalSchedule@{hospitalSchedule}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{hospitalSchedule()}{hospitalSchedule()}}
+{\footnotesize\ttfamily void Admin\+::hospital\+Schedule (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00123}{123}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00123\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00124\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Accediendo\ a\ la\ agenda\ hospitalaria...\(\backslash\)n"{}};}
+\DoxyCodeLine{00125\ \ \ \ \ std::string\ enter,\ username;}
+\DoxyCodeLine{00126\ \ \ \ \ std::getline(std::cin,\ enter);}
+\DoxyCodeLine{00127\ \ \ \ \ \textcolor{comment}{//\ pedimos\ el\ username\ del\ doctor:}}
+\DoxyCodeLine{00128\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduce\ el\ usuario\ del\ doctor\ al\ que\ desea\ asignar\ una\ franja\ horaria:\ "{}};}
+\DoxyCodeLine{00129\ \ \ \ \ std::getline(std::cin,\ username);}
+\DoxyCodeLine{00130\ }
+\DoxyCodeLine{00131\ \ \ \ \ \textcolor{comment}{//\ validar\ que\ exista\ el\ doctor\ con\ ese\ username}}
+\DoxyCodeLine{00132\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ checkSql\ =\ \textcolor{stringliteral}{"{}SELECT\ ID\ FROM\ USER\ WHERE\ USERNAME\ =\ ?\ AND\ ROLE\ =\ 'doctor';"{}};}
+\DoxyCodeLine{00133\ \ \ \ \ sqlite3\_stmt*\ stmt;}
+\DoxyCodeLine{00134\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ checkSql,\ -\/1,\ \&stmt,\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00135\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00136\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ preparar\ validación\ (hospitalSchedule):\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00137\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{00138\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{00139\ \ \ \ \ \}}
+\DoxyCodeLine{00140\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 1,\ username.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00141\ \ \ \ \ \textcolor{keywordtype}{int}\ doctorId\ =\ -\/1;\ \textcolor{comment}{//\ para\ sacar\ el\ id}}
+\DoxyCodeLine{00142\ \ \ \ \ \textcolor{keywordflow}{if}\ ((\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_step(stmt))\ ==\ SQLITE\_ROW)\ \{}
+\DoxyCodeLine{00143\ \ \ \ \ \ \ \ \ doctorId\ =\ sqlite3\_column\_int(stmt,\ 0);}
+\DoxyCodeLine{00144\ \ \ \ \ \}}
+\DoxyCodeLine{00145\ \ \ \ \ \textcolor{keywordflow}{else}\ \{}
+\DoxyCodeLine{00146\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}No\ existe\ un\ doctor\ con\ usuario\ =\ "{}}\ <<\ username\ <<\ \textcolor{stringliteral}{"{}\ o\ no\ es\ doctor.\(\backslash\)n"{}};}
+\DoxyCodeLine{00147\ \ \ \ \ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00148\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{00149\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{00150\ \ \ \ \ \}}
+\DoxyCodeLine{00151\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00152\ }
+\DoxyCodeLine{00153\ \ \ \ \ \textcolor{comment}{//\ asegurar\ la\ existencia\ de\ la\ tabla\ SCHEDULE}}
+\DoxyCodeLine{00154\ \ \ \ \ std::string\ createScheduleSql\ =\ \textcolor{stringliteral}{"{}CREATE\ TABLE\ IF\ NOT\ EXISTS\ SCHEDULE\ ("{}}}
+\DoxyCodeLine{00155\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}ID\ INTEGER\ PRIMARY\ KEY\ AUTOINCREMENT,\ "{}}}
+\DoxyCodeLine{00156\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}ID\_DOCTOR\ INTEGER\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{00157\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}START\ TEXT\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{00158\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}END\ TEXT\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{00159\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{comment}{//\ "{}USERNAME\_DOCTOR\ TEXT\ NOT\ NULL,\ "{}}}
+\DoxyCodeLine{00160\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \textcolor{stringliteral}{"{}FOREIGN\ KEY(ID\_DOCTOR)\ REFERENCES\ USER(ID));"{}};}
+\DoxyCodeLine{00161\ \ \ \ \ \textcolor{keywordtype}{int}\ exit\ =\ sqlite3\_exec(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ createScheduleSql.c\_str(),\ NULL,\ 0,\ \&\mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{errMsg}});}
+\DoxyCodeLine{00162\ \ \ \ \ \textcolor{keywordflow}{if}\ (exit\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00163\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ crear\ la\ tabla\ SCHEDULE:\ "{}}\ <<\ \mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{errMsg}}\ <<\ std::endl;}
+\DoxyCodeLine{00164\ \ \ \ \ \ \ \ \ sqlite3\_free(\mbox{\hyperlink{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}{errMsg}});}
+\DoxyCodeLine{00165\ \ \ \ \ \}}
+\DoxyCodeLine{00166\ }
+\DoxyCodeLine{00167\ \ \ \ \ \textcolor{comment}{//\ pedir\ start\ y\ end}}
+\DoxyCodeLine{00168\ \ \ \ \ std::string\ start,\ end;}
+\DoxyCodeLine{00169\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduce\ la\ hora\ de\ inicio:\ "{}};}
+\DoxyCodeLine{00170\ \ \ \ \ std::getline(std::cin,\ start);}
+\DoxyCodeLine{00171\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Introduce\ la\ hora\ de\ fin:\ "{}};}
+\DoxyCodeLine{00172\ \ \ \ \ std::getline(std::cin,\ end);}
+\DoxyCodeLine{00173\ }
+\DoxyCodeLine{00174\ \ \ \ \ \textcolor{comment}{//\ insertar\ la\ franja\ en\ la\ tabla:}}
+\DoxyCodeLine{00175\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ insertSql\ =\ \textcolor{stringliteral}{"{}INSERT\ INTO\ SCHEDULE\ (ID\_DOCTOR,\ START,\ END)\ VALUES\ (?,\ ?,\ ?);"{}};}
+\DoxyCodeLine{00176\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ insertSql,\ -\/1,\ \&stmt,\ NULL);}
+\DoxyCodeLine{00177\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00178\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ preparar\ la\ sentencia:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ std::endl;}
+\DoxyCodeLine{00179\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{00180\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{00181\ \ \ \ \ \}}
+\DoxyCodeLine{00182\ \ \ \ \ \textcolor{comment}{//\ Enlazar\ los\ valores:}}
+\DoxyCodeLine{00183\ \ \ \ \ sqlite3\_bind\_int(stmt,\ 1,\ doctorId);}
+\DoxyCodeLine{00184\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 2,\ start.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00185\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 3,\ end.c\_str(),\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00186\ \ \ \ \ \textcolor{comment}{//\ Comprobación\ de\ la\ sentencia:}}
+\DoxyCodeLine{00187\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_step(stmt);}
+\DoxyCodeLine{00188\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_DONE)\ \{}
+\DoxyCodeLine{00189\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ insertar\ franja\ en\ SCHEDULE:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00190\ \ \ \ \ \}\ }
+\DoxyCodeLine{00191\ \ \ \ \ \textcolor{keywordflow}{else}\ \{\ std::cout\ <<\ \textcolor{stringliteral}{"{}Franja\ horaria\ asignada\ correctamente\ al\ doctor\ ID\ "{}}\ <<\ doctorId\ <<\ \textcolor{stringliteral}{"{}.\(\backslash\)n"{}};\ \}}
+\DoxyCodeLine{00192\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00193\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAdmin_a5f43de866faaa61d0c8e6fadf54ebc30}\label{classAdmin_a5f43de866faaa61d0c8e6fadf54ebc30} 
+\index{Admin@{Admin}!run@{run}}
+\index{run@{run}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{run()}{run()}}
+{\footnotesize\ttfamily void Admin\+::run (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_a344e31848eda421a0e30ad7cf74b9be9}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00008}{8}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00008\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00009\ \ \ \ \ \textcolor{keywordflow}{while}\ (\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}}\ !=\ 5)\ \{\ \textcolor{comment}{//\ protección\ de\ la\ entrada}}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_a4678430f3f060a79b3864ae40c50984e}{showMenu}}();\ \textcolor{comment}{//\ cout\ del\ menú}}
+\DoxyCodeLine{00011\ \ \ \ \ \ \ \ \ std::cin\ >>\ \mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}};\ \textcolor{comment}{//\ lectura\ por\ terminal}}
+\DoxyCodeLine{00012\ \ \ \ \ \ \ \ \ \mbox{\hyperlink{classAdmin_a3d86f15760675efd7c6a3d1eb24c73d0}{handleOption}}(\mbox{\hyperlink{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}{option}});\ \textcolor{comment}{//\ llamada\ a\ la\ función\ que\ deriva\ a\ un\ switch\ para\ cada\ caso}}
+\DoxyCodeLine{00013\ \ \ \ \ \}}
+\DoxyCodeLine{00014\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAdmin_afa05236e7a6550f560d8cb98c61672da}\label{classAdmin_afa05236e7a6550f560d8cb98c61672da} 
+\index{Admin@{Admin}!showAppointments@{showAppointments}}
+\index{showAppointments@{showAppointments}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{showAppointments()}{showAppointments()}}
+{\footnotesize\ttfamily void Admin\+::show\+Appointments (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00119}{119}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00119\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00120\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Mostrando\ citas...\(\backslash\)n"{}};}
+\DoxyCodeLine{00121\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAdmin_a732836532b3cfa96244d239d58926cfc}\label{classAdmin_a732836532b3cfa96244d239d58926cfc} 
+\index{Admin@{Admin}!showDoctors@{showDoctors}}
+\index{showDoctors@{showDoctors}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{showDoctors()}{showDoctors()}}
+{\footnotesize\ttfamily void Admin\+::show\+Doctors (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00087}{87}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00087\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00088\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Listado\ de\ doctores:\ \(\backslash\)n"{}};}
+\DoxyCodeLine{00089\ \ \ \ \ \textcolor{comment}{//\ Preparación\ de\ la\ sentencia:}}
+\DoxyCodeLine{00090\ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{char}*\ sql\ =\ \textcolor{stringliteral}{"{}SELECT\ ID,\ USERNAME\ FROM\ USER\ WHERE\ ROLE\ =\ ?;"{}};}
+\DoxyCodeLine{00091\ \ \ \ \ sqlite3\_stmt*\ stmt;}
+\DoxyCodeLine{00092\ \ \ \ \ \mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_prepare\_v2(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}},\ sql,\ -\/1,\ \&stmt,\ \textcolor{keyword}{nullptr});}
+\DoxyCodeLine{00093\ \ \ \ \ \textcolor{keywordflow}{if}\ (\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_OK)\ \{}
+\DoxyCodeLine{00094\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ preparar\ la\ consulta:\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00095\ \ \ \ \ \ \ \ \ sqlite3\_close(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}});}
+\DoxyCodeLine{00096\ \ \ \ \ \ \ \ \ \textcolor{keywordflow}{throw}\ std::runtime\_error(\textcolor{stringliteral}{"{}Database\ error."{}});}
+\DoxyCodeLine{00097\ \ \ \ \ \}}
+\DoxyCodeLine{00098\ \ \ \ \ \textcolor{comment}{//\ Añadimos\ doctor\ directamente}}
+\DoxyCodeLine{00099\ \ \ \ \ sqlite3\_bind\_text(stmt,\ 1,\ \textcolor{stringliteral}{"{}doctor"{}},\ -\/1,\ SQLITE\_TRANSIENT);}
+\DoxyCodeLine{00100\ \ \ \ \ \textcolor{comment}{//\ Comenzamos\ la\ impresión\ del\ listado:}}
+\DoxyCodeLine{00101\ \ \ \ \ \textcolor{keywordtype}{bool}\ any\ =\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00102\ \ \ \ \ \textcolor{keywordflow}{while}((\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ =\ sqlite3\_step(stmt))\ ==\ SQLITE\_ROW)\ \{}
+\DoxyCodeLine{00103\ \ \ \ \ \ \ \ \ any\ =\ \textcolor{keyword}{true};}
+\DoxyCodeLine{00104\ \ \ \ \ \ \ \ \ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id}\ =\ sqlite3\_column\_int(stmt,\ 0);}
+\DoxyCodeLine{00105\ \ \ \ \ \ \ \ \ \textcolor{keyword}{const}\ \textcolor{keywordtype}{unsigned}\ \textcolor{keywordtype}{char}*\ username\ =\ sqlite3\_column\_text(stmt,\ 1);}
+\DoxyCodeLine{00106\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}["{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}]\ -\/\ Usuario:\ "{}}\ <<\ username\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00107\ \ \ \ \ \}}
+\DoxyCodeLine{00108\ \ \ \ \ \textcolor{keywordflow}{if}(!any)\ \{}
+\DoxyCodeLine{00109\ \ \ \ \ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}No\ hay\ doctores\ registrados.\(\backslash\)n"{}};}
+\DoxyCodeLine{00110\ \ \ \ \ \}}
+\DoxyCodeLine{00111\ \ \ \ \ \textcolor{keywordflow}{if}(\mbox{\hyperlink{classAdmin_a83c9936dbb46147c09acbee338e6adfd}{rc}}\ !=\ SQLITE\_DONE)\ \{}
+\DoxyCodeLine{00112\ \ \ \ \ \ \ \ \ std::cerr\ <<\ \textcolor{stringliteral}{"{}Error\ al\ leer\ resultados\ (showDoctors):\ "{}}\ <<\ sqlite3\_errmsg(\mbox{\hyperlink{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}{db}})\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00113\ \ \ \ \ \}}
+\DoxyCodeLine{00114\ \ \ \ \ sqlite3\_finalize(stmt);}
+\DoxyCodeLine{00115\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)nEspere\ 2\ segundos...\ \(\backslash\)n"{}};}
+\DoxyCodeLine{00116\ \ \ \ \ std::this\_thread::sleep\_for(std::chrono::seconds(2));}
+\DoxyCodeLine{00117\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAdmin_a4678430f3f060a79b3864ae40c50984e}\label{classAdmin_a4678430f3f060a79b3864ae40c50984e} 
+\index{Admin@{Admin}!showMenu@{showMenu}}
+\index{showMenu@{showMenu}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{showMenu()}{showMenu()}}
+{\footnotesize\ttfamily void Admin\+::show\+Menu (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [override]}, {\ttfamily [virtual]}}
+
+
+
+Implements \mbox{\hyperlink{classUsers_adcdc893f844f37e1e9f900cca113f91a}{Users}}.
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8cpp_source_l00016}{16}} of file \mbox{\hyperlink{Admin_8cpp_source}{Admin.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00016\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00017\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}}}
+\DoxyCodeLine{00018\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[1;38;5;11m"{}}}
+\DoxyCodeLine{00019\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}MENÚ\ ADMINISTRADOR\(\backslash\)n"{}}}
+\DoxyCodeLine{00020\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}Seleccione\ una\ opción:\(\backslash\)n"{}}}
+\DoxyCodeLine{00021\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}1.\ Crear\ doctor\(\backslash\)n"{}}}
+\DoxyCodeLine{00022\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}2.\ Asignar\ agenda\(\backslash\)n"{}}}
+\DoxyCodeLine{00023\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}3.\ Ver\ lista\ doctores\(\backslash\)n"{}}}
+\DoxyCodeLine{00024\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}4.\ Ver\ lista\ citas\(\backslash\)n"{}}}
+\DoxyCodeLine{00025\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}5.\ Cerrar\ sesión\(\backslash\)n"{}}}
+\DoxyCodeLine{00026\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)033[0m"{}}}
+\DoxyCodeLine{00027\ \ \ \ \ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/-\/\ \(\backslash\)n\(\backslash\)n"{}};}
+\DoxyCodeLine{00028\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classAdmin_ad265661e91679afc6dfd8b609905bb05}\label{classAdmin_ad265661e91679afc6dfd8b609905bb05} 
+\index{Admin@{Admin}!data@{data}}
+\index{data@{data}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{data}{data}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structContactData}{Contact\+Data}} Admin\+::data\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00015}{15}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+\Hypertarget{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e}\label{classAdmin_aee778b3d27ace8c0f8a266ed84b5212e} 
+\index{Admin@{Admin}!db@{db}}
+\index{db@{db}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{db}{db}}
+{\footnotesize\ttfamily sqlite3\texorpdfstring{$\ast$}{*} Admin\+::db\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00018}{18}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+\Hypertarget{classAdmin_ad87bed4986ef045bc608b8879fec9400}\label{classAdmin_ad87bed4986ef045bc608b8879fec9400} 
+\index{Admin@{Admin}!doctors@{doctors}}
+\index{doctors@{doctors}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{doctors}{doctors}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classDoctor}{Doctor}}\mbox{[}$\,$\mbox{]}$>$ Admin\+::doctors\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00017}{17}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+\Hypertarget{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4}\label{classAdmin_a8f3a9ee5e5beaf7dc42fbbbdee667bc4} 
+\index{Admin@{Admin}!errMsg@{errMsg}}
+\index{errMsg@{errMsg}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{errMsg}{errMsg}}
+{\footnotesize\ttfamily char\texorpdfstring{$\ast$}{*} Admin\+::err\+Msg = 0\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00020}{20}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+\Hypertarget{classAdmin_ae473d959482e225840208350cc5eee8d}\label{classAdmin_ae473d959482e225840208350cc5eee8d} 
+\index{Admin@{Admin}!id@{id}}
+\index{id@{id}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{id}{id}}
+{\footnotesize\ttfamily int Admin\+::id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00014}{14}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+\Hypertarget{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd}\label{classAdmin_a4d0e3ac070c6138c427568f9cc1eaffd} 
+\index{Admin@{Admin}!option@{option}}
+\index{option@{option}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{option}{option}}
+{\footnotesize\ttfamily int Admin\+::option\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00021}{21}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+\Hypertarget{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9}\label{classAdmin_aa9510ca7bc620dcf5505d332dc9ef9b9} 
+\index{Admin@{Admin}!password@{password}}
+\index{password@{password}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{password}{password}}
+{\footnotesize\ttfamily std\+::string Admin\+::password\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00016}{16}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+\Hypertarget{classAdmin_a83c9936dbb46147c09acbee338e6adfd}\label{classAdmin_a83c9936dbb46147c09acbee338e6adfd} 
+\index{Admin@{Admin}!rc@{rc}}
+\index{rc@{rc}!Admin@{Admin}}
+\doxysubsubsection{\texorpdfstring{rc}{rc}}
+{\footnotesize\ttfamily int Admin\+::rc\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Admin_8h_source_l00019}{19}} of file \mbox{\hyperlink{Admin_8h_source}{Admin.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Admin_8h}{Admin.\+h}}\item 
+\mbox{\hyperlink{Admin_8cpp}{Admin.\+cpp}}\end{DoxyCompactItemize}

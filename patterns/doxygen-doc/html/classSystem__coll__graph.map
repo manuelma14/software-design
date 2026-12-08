@@ -1,0 +1,6 @@
+<map id="System" name="System">
+<area shape="rect" id="Node000001" title="Clase principal del sistema hospitalario." alt="" coords="21,423,146,788"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="147,562,157,567,165,576,171,589,173,605,170,625,162,639,157,637,165,624,167,605,166,590,161,579,154,571,145,566"/>
+<area shape="rect" id="Node000002" href="$classAssistantRobot.html" title=" " alt="" coords="5,5,161,331"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="86,331,86,407,81,407,81,331"/>
+</map>

@@ -1,0 +1,5 @@
+<map id="System::loginUser" name="System::loginUser">
+<area shape="rect" id="Node000001" title="Inicia sesión verificando usuario y contraseña." alt="" coords="5,5,147,31"/>
+<area shape="rect" id="Node000002" href="$classUsersManager.html#a36d738d872a9f1d0a7f3892c97104631" title=" " alt="" coords="195,5,392,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="147,15,181,15,181,21,147,21"/>
+</map>

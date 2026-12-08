@@ -1,0 +1,96 @@
+\doxysection{LIDARSensor Class Reference}
+\hypertarget{classLIDARSensor}{}\label{classLIDARSensor}\index{LIDARSensor@{LIDARSensor}}
+
+
+{\ttfamily \#include $<$LIDARSensor.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classLIDARSensor_a84814b6efb480333b9026e5658e57428}{LIDARSensor}} (std\+::string \mbox{\hyperlink{classLIDARSensor_a8bf49fe68ee9c494592245cbbe1bff63}{type}}, std\+::string \mbox{\hyperlink{classLIDARSensor_a83d04f86d435670876f2f7b4f7355216}{sensor\+Id}})
+\item 
+void \mbox{\hyperlink{classLIDARSensor_a2eb57b2812181f852bee4dd7997ffe91}{scan\+Environment}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classLIDARSensor_a8bf49fe68ee9c494592245cbbe1bff63}{type}}
+\item 
+std\+::string \mbox{\hyperlink{classLIDARSensor_a83d04f86d435670876f2f7b4f7355216}{sensor\+Id}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{LIDARSensor_8h_source_l00006}{6}} of file \mbox{\hyperlink{LIDARSensor_8h_source}{LIDARSensor.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classLIDARSensor_a84814b6efb480333b9026e5658e57428}\label{classLIDARSensor_a84814b6efb480333b9026e5658e57428} 
+\index{LIDARSensor@{LIDARSensor}!LIDARSensor@{LIDARSensor}}
+\index{LIDARSensor@{LIDARSensor}!LIDARSensor@{LIDARSensor}}
+\doxysubsubsection{\texorpdfstring{LIDARSensor()}{LIDARSensor()}}
+{\footnotesize\ttfamily LIDARSensor\+::\+LIDARSensor (\begin{DoxyParamCaption}\item[{std\+::string}]{type,  }\item[{std\+::string}]{sensor\+Id }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{LIDARSensor_8cpp_source_l00005}{5}} of file \mbox{\hyperlink{LIDARSensor_8cpp_source}{LIDARSensor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00006\ \ \ \ \ :\ \mbox{\hyperlink{classLIDARSensor_a8bf49fe68ee9c494592245cbbe1bff63}{type}}(\mbox{\hyperlink{classLIDARSensor_a8bf49fe68ee9c494592245cbbe1bff63}{type}}),\ \mbox{\hyperlink{classLIDARSensor_a83d04f86d435670876f2f7b4f7355216}{sensorId}}(\mbox{\hyperlink{classLIDARSensor_a83d04f86d435670876f2f7b4f7355216}{sensorId}})\ \{}
+\DoxyCodeLine{00007\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Sensor\ LIDAR\ creado\ con\ ID:\ "{}}\ <<\ \mbox{\hyperlink{classLIDARSensor_a83d04f86d435670876f2f7b4f7355216}{sensorId}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00008\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classLIDARSensor_a2eb57b2812181f852bee4dd7997ffe91}\label{classLIDARSensor_a2eb57b2812181f852bee4dd7997ffe91} 
+\index{LIDARSensor@{LIDARSensor}!scanEnvironment@{scanEnvironment}}
+\index{scanEnvironment@{scanEnvironment}!LIDARSensor@{LIDARSensor}}
+\doxysubsubsection{\texorpdfstring{scanEnvironment()}{scanEnvironment()}}
+{\footnotesize\ttfamily void LIDARSensor\+::scan\+Environment (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{LIDARSensor_8cpp_source_l00010}{10}} of file \mbox{\hyperlink{LIDARSensor_8cpp_source}{LIDARSensor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00011\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Escaneando\ entorno\ con\ LIDAR...\(\backslash\)n"{}};}
+\DoxyCodeLine{00012\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classLIDARSensor_a83d04f86d435670876f2f7b4f7355216}\label{classLIDARSensor_a83d04f86d435670876f2f7b4f7355216} 
+\index{LIDARSensor@{LIDARSensor}!sensorId@{sensorId}}
+\index{sensorId@{sensorId}!LIDARSensor@{LIDARSensor}}
+\doxysubsubsection{\texorpdfstring{sensorId}{sensorId}}
+{\footnotesize\ttfamily std\+::string LIDARSensor\+::sensor\+Id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{LIDARSensor_8h_source_l00009}{9}} of file \mbox{\hyperlink{LIDARSensor_8h_source}{LIDARSensor.\+h}}.
+
+\Hypertarget{classLIDARSensor_a8bf49fe68ee9c494592245cbbe1bff63}\label{classLIDARSensor_a8bf49fe68ee9c494592245cbbe1bff63} 
+\index{LIDARSensor@{LIDARSensor}!type@{type}}
+\index{type@{type}!LIDARSensor@{LIDARSensor}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily std\+::string LIDARSensor\+::type\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{LIDARSensor_8h_source_l00008}{8}} of file \mbox{\hyperlink{LIDARSensor_8h_source}{LIDARSensor.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{LIDARSensor_8h}{LIDARSensor.\+h}}\item 
+\mbox{\hyperlink{LIDARSensor_8cpp}{LIDARSensor.\+cpp}}\end{DoxyCompactItemize}

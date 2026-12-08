@@ -1,0 +1,189 @@
+\doxysection{Appointment Class Reference}
+\hypertarget{classAppointment}{}\label{classAppointment}\index{Appointment@{Appointment}}
+
+
+{\ttfamily \#include $<$Appointment.\+h$>$}
+
+
+
+Collaboration diagram for Appointment\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=178pt]{classAppointment__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classAppointment_a6f5ebbe07e02feaab6600c0f6297e694}{Appointment}} ()
+\item 
+\mbox{\hyperlink{classAppointment_ab9c47c650353914e6d9199c7bbf276ea}{Appointment}} (std\+::string id, \mbox{\hyperlink{structAppointmentInfo}{Appointment\+Info}} \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}, \mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aa}{Appointment\+Status}} \mbox{\hyperlink{classAppointment_aa24711d79171a830352bca32e47c5a64}{status}})
+\item 
+void \mbox{\hyperlink{classAppointment_a8eb6957b744e52467560b0fa0a8e81a5}{show\+Id}} ()
+\item 
+void \mbox{\hyperlink{classAppointment_acf9b4db93d4a29aceb5092d720ad4ba4}{show\+Info}} ()
+\item 
+\mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aa}{Appointment\+Status}} \mbox{\hyperlink{classAppointment_a593c84ebcba95741bde205ff3eab8891}{get\+Status}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classAppointment_aeeb4ae89eea8dd9b8fc0eec2dbf1549c}{appointment\+Id}}
+\item 
+\mbox{\hyperlink{structAppointmentInfo}{Appointment\+Info}} \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}
+\item 
+\mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aa}{Appointment\+Status}} \mbox{\hyperlink{classAppointment_aa24711d79171a830352bca32e47c5a64}{status}}
+\item 
+std\+::unique\+\_\+ptr$<$ \mbox{\hyperlink{classNotificationSystem}{Notification\+System}}\mbox{[}$\,$\mbox{]}$>$ \mbox{\hyperlink{classAppointment_a6373aac65362478ca2fce239183c5e60}{notifications}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{Appointment_8h_source_l00024}{24}} of file \mbox{\hyperlink{Appointment_8h_source}{Appointment.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classAppointment_a6f5ebbe07e02feaab6600c0f6297e694}\label{classAppointment_a6f5ebbe07e02feaab6600c0f6297e694} 
+\index{Appointment@{Appointment}!Appointment@{Appointment}}
+\index{Appointment@{Appointment}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{Appointment()}{Appointment()}\hspace{0.1cm}{\footnotesize\ttfamily [1/2]}}
+{\footnotesize\ttfamily Appointment\+::\+Appointment (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8cpp_source_l00005}{5}} of file \mbox{\hyperlink{Appointment_8cpp_source}{Appointment.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00005\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{\ }
+\DoxyCodeLine{00006\ \ \ \ \ \mbox{\hyperlink{classAppointment_aeeb4ae89eea8dd9b8fc0eec2dbf1549c}{appointmentId}}\ =\ \textcolor{stringliteral}{"{}noID"{}};}
+\DoxyCodeLine{00007\ \ \ \ \ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}\ =\ \{\textcolor{stringliteral}{"{}unknown"{}},\ \textcolor{stringliteral}{"{}00-\/00-\/0000"{}},\ \textcolor{stringliteral}{"{}00:00"{}}\};}
+\DoxyCodeLine{00008\ \ \ \ \ \mbox{\hyperlink{classAppointment_aa24711d79171a830352bca32e47c5a64}{status}}\ =\ \mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aaaf24f3e9f2dfead4337a2d15f87722ece}{scheduled}};}
+\DoxyCodeLine{00009\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAppointment_ab9c47c650353914e6d9199c7bbf276ea}\label{classAppointment_ab9c47c650353914e6d9199c7bbf276ea} 
+\index{Appointment@{Appointment}!Appointment@{Appointment}}
+\index{Appointment@{Appointment}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{Appointment()}{Appointment()}\hspace{0.1cm}{\footnotesize\ttfamily [2/2]}}
+{\footnotesize\ttfamily Appointment\+::\+Appointment (\begin{DoxyParamCaption}\item[{std\+::string}]{id,  }\item[{\mbox{\hyperlink{structAppointmentInfo}{Appointment\+Info}}}]{info,  }\item[{\mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aa}{Appointment\+Status}}}]{status }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8cpp_source_l00012}{12}} of file \mbox{\hyperlink{Appointment_8cpp_source}{Appointment.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00013\ \ \ \ \ :\ \mbox{\hyperlink{classAppointment_aeeb4ae89eea8dd9b8fc0eec2dbf1549c}{appointmentId}}(\textcolor{keywordtype}{id}),\ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}(\mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}),\ \mbox{\hyperlink{classAppointment_aa24711d79171a830352bca32e47c5a64}{status}}(\mbox{\hyperlink{classAppointment_aa24711d79171a830352bca32e47c5a64}{status}})\ \{}
+\DoxyCodeLine{00014\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Cita\ creada\ con\ ID:\ "{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00015\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classAppointment_a593c84ebcba95741bde205ff3eab8891}\label{classAppointment_a593c84ebcba95741bde205ff3eab8891} 
+\index{Appointment@{Appointment}!getStatus@{getStatus}}
+\index{getStatus@{getStatus}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{getStatus()}{getStatus()}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aa}{Appointment\+Status}} Appointment\+::get\+Status (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8cpp_source_l00026}{26}} of file \mbox{\hyperlink{Appointment_8cpp_source}{Appointment.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00026\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00027\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAppointment_aa24711d79171a830352bca32e47c5a64}{status}};}
+\DoxyCodeLine{00028\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAppointment_a8eb6957b744e52467560b0fa0a8e81a5}\label{classAppointment_a8eb6957b744e52467560b0fa0a8e81a5} 
+\index{Appointment@{Appointment}!showId@{showId}}
+\index{showId@{showId}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{showId()}{showId()}}
+{\footnotesize\ttfamily void Appointment\+::show\+Id (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8cpp_source_l00017}{17}} of file \mbox{\hyperlink{Appointment_8cpp_source}{Appointment.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00018\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}ID\ de\ la\ cita:\ "{}}\ <<\ \mbox{\hyperlink{classAppointment_aeeb4ae89eea8dd9b8fc0eec2dbf1549c}{appointmentId}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00019\ \ \ \ \ \textcolor{comment}{//\ getID();}}
+\DoxyCodeLine{00020\ \}}
+
+\end{DoxyCode}
+\Hypertarget{classAppointment_acf9b4db93d4a29aceb5092d720ad4ba4}\label{classAppointment_acf9b4db93d4a29aceb5092d720ad4ba4} 
+\index{Appointment@{Appointment}!showInfo@{showInfo}}
+\index{showInfo@{showInfo}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{showInfo()}{showInfo()}}
+{\footnotesize\ttfamily void Appointment\+::show\+Info (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8cpp_source_l00022}{22}} of file \mbox{\hyperlink{Appointment_8cpp_source}{Appointment.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00022\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00023\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Lugar:\ "{}}\ <<\ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}.\mbox{\hyperlink{structAppointmentInfo_a7aa3bdb04c60cd45dbee5e667f45e22c}{place}}\ <<\ \textcolor{stringliteral}{"{},\ Fecha:\ "{}}\ <<\ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}.\mbox{\hyperlink{structAppointmentInfo_a2d410756fe23cf8a7acc491a93e88374}{date}}\ <<\ \textcolor{stringliteral}{"{},\ Hora:\ "{}}\ <<\ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}.\mbox{\hyperlink{structAppointmentInfo_a9ac1dbfb1e2b37c6141d3c11a6d4a4fc}{time}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00024\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classAppointment_aeeb4ae89eea8dd9b8fc0eec2dbf1549c}\label{classAppointment_aeeb4ae89eea8dd9b8fc0eec2dbf1549c} 
+\index{Appointment@{Appointment}!appointmentId@{appointmentId}}
+\index{appointmentId@{appointmentId}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{appointmentId}{appointmentId}}
+{\footnotesize\ttfamily std\+::string Appointment\+::appointment\+Id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8h_source_l00026}{26}} of file \mbox{\hyperlink{Appointment_8h_source}{Appointment.\+h}}.
+
+\Hypertarget{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}\label{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056} 
+\index{Appointment@{Appointment}!info@{info}}
+\index{info@{info}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{info}{info}}
+{\footnotesize\ttfamily \mbox{\hyperlink{structAppointmentInfo}{Appointment\+Info}} Appointment\+::info\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8h_source_l00027}{27}} of file \mbox{\hyperlink{Appointment_8h_source}{Appointment.\+h}}.
+
+\Hypertarget{classAppointment_a6373aac65362478ca2fce239183c5e60}\label{classAppointment_a6373aac65362478ca2fce239183c5e60} 
+\index{Appointment@{Appointment}!notifications@{notifications}}
+\index{notifications@{notifications}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{notifications}{notifications}}
+{\footnotesize\ttfamily std\+::unique\+\_\+ptr$<$\mbox{\hyperlink{classNotificationSystem}{Notification\+System}}\mbox{[}$\,$\mbox{]}$>$ Appointment\+::notifications\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8h_source_l00029}{29}} of file \mbox{\hyperlink{Appointment_8h_source}{Appointment.\+h}}.
+
+\Hypertarget{classAppointment_aa24711d79171a830352bca32e47c5a64}\label{classAppointment_aa24711d79171a830352bca32e47c5a64} 
+\index{Appointment@{Appointment}!status@{status}}
+\index{status@{status}!Appointment@{Appointment}}
+\doxysubsubsection{\texorpdfstring{status}{status}}
+{\footnotesize\ttfamily \mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aa}{Appointment\+Status}} Appointment\+::status\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{Appointment_8h_source_l00028}{28}} of file \mbox{\hyperlink{Appointment_8h_source}{Appointment.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{Appointment_8h}{Appointment.\+h}}\item 
+\mbox{\hyperlink{Appointment_8cpp}{Appointment.\+cpp}}\end{DoxyCompactItemize}

@@ -1,0 +1,137 @@
+\doxysection{Users\+Manager Class Reference}
+\hypertarget{classUsersManager}{}\label{classUsersManager}\index{UsersManager@{UsersManager}}
+
+
+{\ttfamily \#include $<$Users\+Manager.\+h$>$}
+
+
+
+Collaboration diagram for Users\+Manager\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=184pt]{classUsersManager__coll__graph}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Static Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+static void \mbox{\hyperlink{classUsersManager_a05b936ed1ed6260b98d14903e4852d68}{start\+Prototypes}} (sqlite3 \texorpdfstring{$\ast$}{*}db)
+\item 
+static std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classUsers}{Users}} $>$ \mbox{\hyperlink{classUsersManager_a36d738d872a9f1d0a7f3892c97104631}{make\+Users}} (const std\+::string \&role, int id, const std\+::string \&password)
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Static Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+static std\+::map$<$ std\+::string, std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classUsers}{Users}} $>$ $>$ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{users\+Types}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{UsersManager_8h_source_l00010}{10}} of file \mbox{\hyperlink{UsersManager_8h_source}{Users\+Manager.\+h}}.
+
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classUsersManager_a36d738d872a9f1d0a7f3892c97104631}\label{classUsersManager_a36d738d872a9f1d0a7f3892c97104631} 
+\index{UsersManager@{UsersManager}!makeUsers@{makeUsers}}
+\index{makeUsers@{makeUsers}!UsersManager@{UsersManager}}
+\doxysubsubsection{\texorpdfstring{makeUsers()}{makeUsers()}}
+{\footnotesize\ttfamily std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classUsers}{Users}} $>$ Users\+Manager\+::make\+Users (\begin{DoxyParamCaption}\item[{const std\+::string \&}]{role,  }\item[{int}]{id,  }\item[{const std\+::string \&}]{password }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \mbox{\hyperlink{UsersManager_8cpp_source_l00017}{17}} of file \mbox{\hyperlink{UsersManager_8cpp_source}{Users\+Manager.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00017\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00018\ \ \ \ \ \textcolor{comment}{/*}}
+\DoxyCodeLine{00019\ \textcolor{comment}{\ \ \ \ auto\ it\ =\ usersTypes.find(role);}}
+\DoxyCodeLine{00020\ \textcolor{comment}{\ \ \ \ if\ (it\ !=\ usersTypes.end())\{}}
+\DoxyCodeLine{00021\ \textcolor{comment}{\ \ \ \ \ \ \ \ return\ it-\/>second-\/>clone(id,\ password);}}
+\DoxyCodeLine{00022\ \textcolor{comment}{\ \ \ \ \}}}
+\DoxyCodeLine{00023\ \textcolor{comment}{\ \ \ \ return\ nullptr;}}
+\DoxyCodeLine{00024\ \textcolor{comment}{\ \ \ \ */}}
+\DoxyCodeLine{00025\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}}.at(role)-\/>clone(\textcolor{keywordtype}{id},\ password);}
+\DoxyCodeLine{00026\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{users\+Types}}.
+
+
+
+Referenced by \mbox{\hyperlink{classSystem_a5a9eaad6ba5fb38a8ccda6c1df50436b}{System\+::login\+User()}}.
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classUsersManager_a36d738d872a9f1d0a7f3892c97104631_icgraph}
+\end{center}
+\end{figure}
+\Hypertarget{classUsersManager_a05b936ed1ed6260b98d14903e4852d68}\label{classUsersManager_a05b936ed1ed6260b98d14903e4852d68} 
+\index{UsersManager@{UsersManager}!startPrototypes@{startPrototypes}}
+\index{startPrototypes@{startPrototypes}!UsersManager@{UsersManager}}
+\doxysubsubsection{\texorpdfstring{startPrototypes()}{startPrototypes()}}
+{\footnotesize\ttfamily void Users\+Manager\+::start\+Prototypes (\begin{DoxyParamCaption}\item[{sqlite3 \texorpdfstring{$\ast$}{*}}]{db }\end{DoxyParamCaption})\hspace{0.3cm}{\ttfamily [static]}}
+
+
+
+Definition at line \mbox{\hyperlink{UsersManager_8cpp_source_l00010}{10}} of file \mbox{\hyperlink{UsersManager_8cpp_source}{Users\+Manager.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00011\ \ \ \ \ \textcolor{comment}{//\ IMPORTANTE:\ Guardamos\ la\ conexión\ a\ BD\ en\ los\ prototipos}}
+\DoxyCodeLine{00012\ \ \ \ \ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}}[\textcolor{stringliteral}{"{}doctor"{}}]\ =\ std::make\_shared<Doctor>(0,\ \textcolor{stringliteral}{"{}"{}},\ db);\ \textcolor{comment}{//\ prototipos\ vacíos}}
+\DoxyCodeLine{00013\ \ \ \ \ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}}[\textcolor{stringliteral}{"{}patient"{}}]\ =\ std::make\_shared<Patient>(0,\ \textcolor{stringliteral}{"{}"{}},\ db);}
+\DoxyCodeLine{00014\ \ \ \ \ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}}[\textcolor{stringliteral}{"{}admin"{}}]\ =\ std::make\_shared<Admin>(0,\ \textcolor{stringliteral}{"{}"{}},\ db);}
+\DoxyCodeLine{00015\ \}}
+
+\end{DoxyCode}
+
+
+References \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{users\+Types}}.
+
+
+
+Referenced by \mbox{\hyperlink{classSystem_ae317936c9bcf1374d61745572e0f2f8a}{System\+::\+System()}}.
+
+Here is the caller graph for this function\+:
+\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{classUsersManager_a05b936ed1ed6260b98d14903e4852d68_icgraph}
+\end{center}
+\end{figure}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}\label{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152} 
+\index{UsersManager@{UsersManager}!usersTypes@{usersTypes}}
+\index{usersTypes@{usersTypes}!UsersManager@{UsersManager}}
+\doxysubsubsection{\texorpdfstring{usersTypes}{usersTypes}}
+{\footnotesize\ttfamily std\+::map$<$ std\+::string, std\+::shared\+\_\+ptr$<$ \mbox{\hyperlink{classUsers}{Users}} $>$ $>$ Users\+Manager\+::users\+Types\hspace{0.3cm}{\ttfamily [static]}, {\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{UsersManager_8h_source_l00012}{12}} of file \mbox{\hyperlink{UsersManager_8h_source}{Users\+Manager.\+h}}.
+
+
+
+Referenced by \mbox{\hyperlink{classUsersManager_a36d738d872a9f1d0a7f3892c97104631}{make\+Users()}}, and \mbox{\hyperlink{classUsersManager_a05b936ed1ed6260b98d14903e4852d68}{start\+Prototypes()}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{UsersManager_8h}{Users\+Manager.\+h}}\item 
+\mbox{\hyperlink{UsersManager_8cpp}{Users\+Manager.\+cpp}}\end{DoxyCompactItemize}

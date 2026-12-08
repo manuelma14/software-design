@@ -1,0 +1,46 @@
+\doxysection{Doctor.\+h}
+\hypertarget{Doctor_8h_source}{}\label{Doctor_8h_source}\mbox{\hyperlink{Doctor_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ DOCTOR\_H}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ DOCTOR\_H}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <sqlite3.h>}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00007}00007\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Users_8h}{Users.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00008}00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Schedule_8h}{Schedule.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00009}00009\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00010}\mbox{\hyperlink{classDoctor}{00010}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classDoctor}{Doctor}}\ :\ \textcolor{keyword}{public}\ \mbox{\hyperlink{classUsers}{Users}}\ \{}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00011}00011\ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00012}\mbox{\hyperlink{classDoctor_aa24051d1f302af4b03d502551c7361c7}{00012}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classDoctor_aa24051d1f302af4b03d502551c7361c7}{id}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00013}00013\ \ \ \ \ \textcolor{comment}{//\ estructura\ con\ los\ datos\ importantes:\ se\ encuentra\ en\ "{}ContactData.h"{}}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00014}\mbox{\hyperlink{classDoctor_a9985051e0177276839b82e7d2d0b3704}{00014}}\ \ \ \ \ \mbox{\hyperlink{structContactData}{ContactData}}\ \mbox{\hyperlink{classDoctor_a9985051e0177276839b82e7d2d0b3704}{data}};\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00015}\mbox{\hyperlink{classDoctor_aad4bf4c3ad8420a3f45b72cbf01474bd}{00015}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classDoctor_aad4bf4c3ad8420a3f45b72cbf01474bd}{password}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00016}\mbox{\hyperlink{classDoctor_a0af6906851207d4d36aac959dd747d11}{00016}}\ \ \ \ \ std::string\ \mbox{\hyperlink{classDoctor_a0af6906851207d4d36aac959dd747d11}{specialty}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00017}00017\ \ \ \ \ \textcolor{comment}{//\ relación\ 1-\/1\ con\ la\ clase\ Agenda}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00018}\mbox{\hyperlink{classDoctor_a29554930d6ffb9b064a0e4560f7f99af}{00018}}\ \ \ \ \ std::unique\_ptr<Schedule>\ \mbox{\hyperlink{classDoctor_a29554930d6ffb9b064a0e4560f7f99af}{doctorAgenda}};\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00019}\mbox{\hyperlink{classDoctor_acb606109c10a45b727b2e511c599131d}{00019}}\ \ \ \ \ sqlite3*\ \mbox{\hyperlink{classDoctor_acb606109c10a45b727b2e511c599131d}{db}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00020}\mbox{\hyperlink{classDoctor_a8760c8b74a8bd99172fb1cf1dbb2b6b5}{00020}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classDoctor_a8760c8b74a8bd99172fb1cf1dbb2b6b5}{rc}};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00021}\mbox{\hyperlink{classDoctor_a3e0dc9aff52336ae558441f43f738326}{00021}}\ \ \ \ \ \textcolor{keywordtype}{char}\ *\mbox{\hyperlink{classDoctor_a3e0dc9aff52336ae558441f43f738326}{errMsg}}\ =\ 0;}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00022}\mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{00022}}\ \ \ \ \ \textcolor{keywordtype}{int}\ \mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}};\ \textcolor{comment}{//\ será\ nuestro\ std::cin\ para\ seleccionar\ en\ el\ menú}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00023}00023\ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00024}00024\ \ \ \ \ \textcolor{comment}{//\ constructor:\ inicializa\ el\ id,\ los\ datos\ personales\ y\ la\ especialidad}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00025}00025\ \ \ \ \ \mbox{\hyperlink{classDoctor}{Doctor}}(\textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ \mbox{\hyperlink{classDoctor_aad4bf4c3ad8420a3f45b72cbf01474bd}{password}},\ sqlite3*\ \mbox{\hyperlink{classDoctor_acb606109c10a45b727b2e511c599131d}{db}});}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00026}00026\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a7d4edd588877c388761ea469d97e75b9}{run}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00027}00027\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a0276ca3bb4a6e18ca1fcf8a67dfd31ea}{showMenu}}()\ \textcolor{keyword}{override};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00028}00028\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a00d4b1de8aba5561527f429cd8b94501}{handleOption}}(\textcolor{keywordtype}{int}\ \mbox{\hyperlink{classDoctor_ad7ebc0c389981fa8253c83dfa489d563}{option}});}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00029}00029\ \ \ \ \ std::string\ \mbox{\hyperlink{classDoctor_abdcd156d93c7aaa8a59af9c444229292}{getRole}}()\ \textcolor{keyword}{const\ override};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00030}00030\ \ \ \ \ \textcolor{comment}{//\ muestra\ el\ horario/agenda\ médica:\ deberá\ mostrar\ horas\ y\ lugar\ de\ atención}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00031}00031\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_aa71e0fb55a1f065cd461fc15a3d64a54}{modifySchedule}}();\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00032}00032\ \ \ \ \ \textcolor{comment}{//\ método\ get\ para\ su\ modificación/posibles\ usos}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00033}00033\ \ \ \ \ std::string\ \mbox{\hyperlink{classDoctor_ab036dca9306ff35920f71a167d0065e9}{getAgenda}}();\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00034}00034\ \ \ \ \ \textcolor{comment}{//\ permite\ registrar\ la\ asistencia\ del\ paciente\ a\ la\ cita\ médica}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00035}00035\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a29938870650f4d579ca329972b3eadaa}{registerAttendance}}();}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00036}00036\ \ \ \ \ \textcolor{comment}{//\ permite\ añadir\ notas\ de\ consulta}}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00037}00037\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a8a7966ea2d16e97228beddc0da5afdea}{writeConsultNotes}}();}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00038}00038\ \ \ \ \ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classDoctor_a2a0aaa81ecdd840f471a939105028404}{showSchedule}}();}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00039}00039\ \};}
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00040}00040\ }
+\DoxyCodeLine{\Hypertarget{Doctor_8h_source_l00041}00041\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

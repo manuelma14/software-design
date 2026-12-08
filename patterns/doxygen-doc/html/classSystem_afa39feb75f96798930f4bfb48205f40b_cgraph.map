@@ -1,0 +1,31 @@
+<map id="System::run" name="System::run">
+<area shape="rect" id="Node000001" title="Ejecuta el bucle principal del sistema." alt="" coords="5,315,105,340"/>
+<area shape="rect" id="Node000002" href="$classSystem.html#aeb24369b2d5f490e75a05a382dcdab2f" title="Gestiona la opción seleccionada por el usuario." alt="" coords="153,289,320,315"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="105,318,139,313,140,318,106,323"/>
+<area shape="rect" id="Node000015" href="$classSystem.html#acf6110aa74958d3b85455824a49d2928" title="Muestra el menú principal del sistema." alt="" coords="162,339,311,364"/>
+<area shape="poly" id="edge14_Node000001_Node000015" title=" " alt="" coords="106,331,149,337,148,342,105,337"/>
+<area shape="rect" id="Node000003" href="$classSystem.html#a01ac56db3a96444c590c6403f6952c51" title="Asigna el robot asistente disponible con mayor tiempo libre." alt="" coords="368,179,527,204"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="261,287,408,208,411,213,263,292"/>
+<area shape="rect" id="Node000011" href="$classSystem.html#aa7c169dcef67cef0b288222177b7c571" title="Muestra todos los usuarios registrados en la base de datos." alt="" coords="379,264,515,289"/>
+<area shape="poly" id="edge10_Node000002_Node000011" title=" " alt="" coords="320,289,365,284,366,289,321,295"/>
+<area shape="rect" id="Node000012" href="$classSystem.html#a5a9eaad6ba5fb38a8ccda6c1df50436b" title="Inicia sesión verificando usuario y contraseña." alt="" coords="377,313,518,339"/>
+<area shape="poly" id="edge11_Node000002_Node000012" title=" " alt="" coords="321,309,363,314,363,319,320,314"/>
+<area shape="rect" id="Node000014" href="$classSystem.html#a4c96729886ae2e4b67888f5616b1ba7d" title="Registra un nuevo usuario en la base de datos." alt="" coords="368,363,527,388"/>
+<area shape="poly" id="edge13_Node000002_Node000014" title=" " alt="" coords="287,312,321,324,369,348,391,356,389,361,367,352,319,328,286,317"/>
+<area shape="rect" id="Node000004" href="$classAssistantRobot.html#a562c095257688397e7b0909a467b8d78" title=" " alt="" coords="575,5,820,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="453,177,470,148,497,110,532,72,573,40,586,33,588,38,576,44,535,76,501,114,475,151,458,180"/>
+<area shape="rect" id="Node000005" href="$classAssistantRobot.html#afc75dc32cead5f62f13d0e0e432abf85" title=" " alt="" coords="617,55,778,80"/>
+<area shape="poly" id="edge4_Node000003_Node000005" title=" " alt="" coords="459,177,506,133,538,109,574,89,603,78,604,83,576,94,541,113,509,137,462,181"/>
+<area shape="rect" id="Node000006" href="$classAssistantRobot.html#a3de1e94b22d8d2697745e615e0aa86d1" title=" " alt="" coords="603,104,791,129"/>
+<area shape="poly" id="edge5_Node000003_Node000006" title=" " alt="" coords="475,176,521,157,574,138,606,130,608,135,575,143,523,162,477,181"/>
+<area shape="rect" id="Node000007" href="$classAssistantRobot.html#aebb74d63a6cfb16766453016ac3b6cf4" title=" " alt="" coords="594,153,801,179"/>
+<area shape="poly" id="edge6_Node000003_Node000007" title=" " alt="" coords="527,181,580,175,580,181,527,186"/>
+<area shape="rect" id="Node000008" href="$classAssistantRobot.html#a92a1cf674c47b54a07dd3f3518552158" title=" " alt="" coords="602,203,793,228"/>
+<area shape="poly" id="edge7_Node000003_Node000008" title=" " alt="" coords="527,196,589,202,588,208,527,202"/>
+<area shape="rect" id="Node000009" href="$classAssistantRobot.html#a7bd3c04789c73809782d59caff124b56" title=" " alt="" coords="593,252,802,277"/>
+<area shape="poly" id="edge8_Node000003_Node000009" title=" " alt="" coords="479,202,575,237,613,246,612,252,574,242,477,207"/>
+<area shape="rect" id="Node000010" href="$classAssistantRobot.html#a5df18ff16821464718a008694f157c30" title=" " alt="" coords="599,301,796,327"/>
+<area shape="poly" id="edge9_Node000003_Node000010" title=" " alt="" coords="467,202,528,249,551,270,576,286,598,295,596,300,573,291,548,274,525,253,464,206"/>
+<area shape="rect" id="Node000013" href="$classUsersManager.html#a36d738d872a9f1d0a7f3892c97104631" title=" " alt="" coords="599,351,796,376"/>
+<area shape="poly" id="edge12_Node000012_Node000013" title=" " alt="" coords="519,334,599,346,598,351,518,339"/>
+</map>

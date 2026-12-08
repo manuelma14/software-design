@@ -1,0 +1,97 @@
+\doxysection{Ultrasonic\+Sensor Class Reference}
+\hypertarget{classUltrasonicSensor}{}\label{classUltrasonicSensor}\index{UltrasonicSensor@{UltrasonicSensor}}
+
+
+{\ttfamily \#include $<$Ultrasonic\+Sensor.\+h$>$}
+
+\doxysubsubsection*{Public Member Functions}
+\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{classUltrasonicSensor_a7964d704d3cfff9c545961f8b5e39958}{Ultrasonic\+Sensor}} (std\+::string \mbox{\hyperlink{classUltrasonicSensor_a909d9c1b43fa3ecddf280bf3b7097962}{type}}, std\+::string \mbox{\hyperlink{classUltrasonicSensor_ad51d0f7630457aca9b38fc2d7bbb0773}{sensor\+Id}})
+\item 
+bool \mbox{\hyperlink{classUltrasonicSensor_a5a1e5089a0412a46c224894328d8fe79}{detect\+Obstacle}} ()
+\end{DoxyCompactItemize}
+\doxysubsubsection*{Private Attributes}
+\begin{DoxyCompactItemize}
+\item 
+std\+::string \mbox{\hyperlink{classUltrasonicSensor_a909d9c1b43fa3ecddf280bf3b7097962}{type}}
+\item 
+std\+::string \mbox{\hyperlink{classUltrasonicSensor_ad51d0f7630457aca9b38fc2d7bbb0773}{sensor\+Id}}
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Detailed Description}
+
+
+Definition at line \mbox{\hyperlink{UltrasonicSensor_8h_source_l00006}{6}} of file \mbox{\hyperlink{UltrasonicSensor_8h_source}{Ultrasonic\+Sensor.\+h}}.
+
+
+
+\doxysubsection{Constructor \& Destructor Documentation}
+\Hypertarget{classUltrasonicSensor_a7964d704d3cfff9c545961f8b5e39958}\label{classUltrasonicSensor_a7964d704d3cfff9c545961f8b5e39958} 
+\index{UltrasonicSensor@{UltrasonicSensor}!UltrasonicSensor@{UltrasonicSensor}}
+\index{UltrasonicSensor@{UltrasonicSensor}!UltrasonicSensor@{UltrasonicSensor}}
+\doxysubsubsection{\texorpdfstring{UltrasonicSensor()}{UltrasonicSensor()}}
+{\footnotesize\ttfamily Ultrasonic\+Sensor\+::\+Ultrasonic\+Sensor (\begin{DoxyParamCaption}\item[{std\+::string}]{type,  }\item[{std\+::string}]{sensor\+Id }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{UltrasonicSensor_8cpp_source_l00005}{5}} of file \mbox{\hyperlink{UltrasonicSensor_8cpp_source}{Ultrasonic\+Sensor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00006\ \ \ \ \ :\ \mbox{\hyperlink{classUltrasonicSensor_a909d9c1b43fa3ecddf280bf3b7097962}{type}}(\mbox{\hyperlink{classUltrasonicSensor_a909d9c1b43fa3ecddf280bf3b7097962}{type}}),\ \mbox{\hyperlink{classUltrasonicSensor_ad51d0f7630457aca9b38fc2d7bbb0773}{sensorId}}(\mbox{\hyperlink{classUltrasonicSensor_ad51d0f7630457aca9b38fc2d7bbb0773}{sensorId}})\ \{}
+\DoxyCodeLine{00007\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Sensor\ de\ ultrasonidos\ creado\ con\ ID:\ "{}}\ <<\ \mbox{\hyperlink{classUltrasonicSensor_ad51d0f7630457aca9b38fc2d7bbb0773}{sensorId}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{00008\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Function Documentation}
+\Hypertarget{classUltrasonicSensor_a5a1e5089a0412a46c224894328d8fe79}\label{classUltrasonicSensor_a5a1e5089a0412a46c224894328d8fe79} 
+\index{UltrasonicSensor@{UltrasonicSensor}!detectObstacle@{detectObstacle}}
+\index{detectObstacle@{detectObstacle}!UltrasonicSensor@{UltrasonicSensor}}
+\doxysubsubsection{\texorpdfstring{detectObstacle()}{detectObstacle()}}
+{\footnotesize\ttfamily bool Ultrasonic\+Sensor\+::detect\+Obstacle (\begin{DoxyParamCaption}{ }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{UltrasonicSensor_8cpp_source_l00010}{10}} of file \mbox{\hyperlink{UltrasonicSensor_8cpp_source}{Ultrasonic\+Sensor.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00010\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00011\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Detectando\ obstáculo...\(\backslash\)n"{}};}
+\DoxyCodeLine{00012\ \ \ \ \ \textcolor{keywordflow}{return}\ \textcolor{keyword}{false};}
+\DoxyCodeLine{00013\ \}}
+
+\end{DoxyCode}
+
+
+\doxysubsection{Member Data Documentation}
+\Hypertarget{classUltrasonicSensor_ad51d0f7630457aca9b38fc2d7bbb0773}\label{classUltrasonicSensor_ad51d0f7630457aca9b38fc2d7bbb0773} 
+\index{UltrasonicSensor@{UltrasonicSensor}!sensorId@{sensorId}}
+\index{sensorId@{sensorId}!UltrasonicSensor@{UltrasonicSensor}}
+\doxysubsubsection{\texorpdfstring{sensorId}{sensorId}}
+{\footnotesize\ttfamily std\+::string Ultrasonic\+Sensor\+::sensor\+Id\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{UltrasonicSensor_8h_source_l00009}{9}} of file \mbox{\hyperlink{UltrasonicSensor_8h_source}{Ultrasonic\+Sensor.\+h}}.
+
+\Hypertarget{classUltrasonicSensor_a909d9c1b43fa3ecddf280bf3b7097962}\label{classUltrasonicSensor_a909d9c1b43fa3ecddf280bf3b7097962} 
+\index{UltrasonicSensor@{UltrasonicSensor}!type@{type}}
+\index{type@{type}!UltrasonicSensor@{UltrasonicSensor}}
+\doxysubsubsection{\texorpdfstring{type}{type}}
+{\footnotesize\ttfamily std\+::string Ultrasonic\+Sensor\+::type\hspace{0.3cm}{\ttfamily [private]}}
+
+
+
+Definition at line \mbox{\hyperlink{UltrasonicSensor_8h_source_l00008}{8}} of file \mbox{\hyperlink{UltrasonicSensor_8h_source}{Ultrasonic\+Sensor.\+h}}.
+
+
+
+The documentation for this class was generated from the following files\+:\begin{DoxyCompactItemize}
+\item 
+\mbox{\hyperlink{UltrasonicSensor_8h}{Ultrasonic\+Sensor.\+h}}\item 
+\mbox{\hyperlink{UltrasonicSensor_8cpp}{Ultrasonic\+Sensor.\+cpp}}\end{DoxyCompactItemize}

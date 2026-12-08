@@ -1,0 +1,15 @@
+<map id="Doctor::run" name="Doctor::run">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,105,100,131"/>
+<area shape="rect" id="Node000002" href="$classDoctor.html#a00d4b1de8aba5561527f429cd8b94501" title=" " alt="" coords="148,80,308,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="100,109,134,104,135,109,101,114"/>
+<area shape="rect" id="Node000007" href="$classDoctor.html#a0276ca3bb4a6e18ca1fcf8a67dfd31ea" title=" " alt="" coords="157,129,299,155"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="101,122,143,128,142,133,100,127"/>
+<area shape="rect" id="Node000003" href="$classDoctor.html#aa71e0fb55a1f065cd461fc15a3d64a54" title=" " alt="" coords="366,5,543,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="257,77,355,39,382,32,383,37,357,45,259,82"/>
+<area shape="rect" id="Node000004" href="$classDoctor.html#a29938870650f4d579ca329972b3eadaa" title=" " alt="" coords="356,55,553,80"/>
+<area shape="poly" id="edge3_Node000002_Node000004" title=" " alt="" coords="308,81,342,77,343,83,309,86"/>
+<area shape="rect" id="Node000005" href="$classDoctor.html#a2a0aaa81ecdd840f471a939105028404" title=" " alt="" coords="371,104,538,129"/>
+<area shape="poly" id="edge4_Node000002_Node000005" title=" " alt="" coords="309,98,358,104,357,109,308,104"/>
+<area shape="rect" id="Node000006" href="$classDoctor.html#a8a7966ea2d16e97228beddc0da5afdea" title=" " alt="" coords="358,153,551,179"/>
+<area shape="poly" id="edge5_Node000002_Node000006" title=" " alt="" coords="276,103,309,114,357,138,384,147,382,152,355,143,307,119,275,108"/>
+</map>

@@ -1,0 +1,23 @@
+\doxysection{Users\+Manager.\+h}
+\hypertarget{UsersManager_8h_source}{}\label{UsersManager_8h_source}\mbox{\hyperlink{UsersManager_8h}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00001}00001\ \textcolor{preprocessor}{\#ifndef\ USERSMANAGER\_H}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00002}00002\ \textcolor{preprocessor}{\#define\ USERSMANAGER\_H}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00004}00004\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00005}00005\ \textcolor{preprocessor}{\#include\ <memory>}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00006}00006\ \textcolor{preprocessor}{\#include\ <map>}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00007}00007\ \textcolor{preprocessor}{\#include\ <sqlite3.h>}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00008}00008\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Users_8h}{Users.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00009}00009\ }
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00010}\mbox{\hyperlink{classUsersManager}{00010}}\ \textcolor{keyword}{class\ }\mbox{\hyperlink{classUsersManager}{UsersManager}}\{}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00011}00011\ \ \ \ \ \textcolor{keyword}{private}:}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00012}\mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{00012}}\ \ \ \ \ \ \ \ \ \textcolor{keyword}{static}\ std::map<std::string,\ std::shared\_ptr<Users>>\ \mbox{\hyperlink{classUsersManager_a40e5673e7a22635e8d38fd8d320e9152}{usersTypes}};}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00013}00013\ \ \ \ \ \textcolor{keyword}{public}:}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00014}00014\ \ \ \ \ \ \ \ \ \textcolor{keyword}{static}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classUsersManager_a05b936ed1ed6260b98d14903e4852d68}{startPrototypes}}(sqlite3*\ db);}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00015}00015\ \ \ \ \ \ \ \ \ \textcolor{keyword}{static}\ std::shared\_ptr<Users>\ \mbox{\hyperlink{classUsersManager_a36d738d872a9f1d0a7f3892c97104631}{makeUsers}}(\textcolor{keyword}{const}\ std::string\&\ role,\ \textcolor{keywordtype}{int}\ \textcolor{keywordtype}{id},\ \textcolor{keyword}{const}\ std::string\&\ password);}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00016}00016\ \};}
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00017}00017\ }
+\DoxyCodeLine{\Hypertarget{UsersManager_8h_source_l00018}00018\ \textcolor{preprocessor}{\#endif}}
+
+\end{DoxyCode}

@@ -1,0 +1,12 @@
+<map id="HospitalScheduleCommand" name="HospitalScheduleCommand">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,1091,224,1176"/>
+<area shape="rect" id="Node000002" href="$classCommand.html" title=" " alt="" coords="56,936,173,1041"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="117,1055,117,1090,112,1090,112,1055"/>
+<area shape="rect" id="Node000003" href="$classAdmin.html" title=" " alt="" coords="30,468,199,873"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="117,873,117,919,112,919,112,873"/>
+<area shape="rect" id="Node000004" href="$classUsers.html" title=" " alt="" coords="139,173,259,419"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="171,433,163,468,158,467,166,432"/>
+<area shape="rect" id="Node000005" href="$structContactData.html" title=" " alt="" coords="50,5,145,111"/>
+<area shape="poly" id="edge5_Node000003_Node000005" title=" " alt="" coords="95,111,91,173,87,296,91,419,93,451,87,452,85,419,81,296,85,173,90,111"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="122,110,142,157,138,159,117,112"/>
+</map>

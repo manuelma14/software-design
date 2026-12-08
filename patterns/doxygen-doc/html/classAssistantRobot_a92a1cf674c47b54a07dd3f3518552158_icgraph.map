@@ -1,0 +1,11 @@
+<map id="AssistantRobot::getStatus" name="AssistantRobot::getStatus">
+<area shape="rect" id="Node000001" title=" " alt="" coords="677,5,868,31"/>
+<area shape="rect" id="Node000002" href="$classSystem.html#a01ac56db3a96444c590c6403f6952c51" title="Asigna el robot asistente disponible con mayor tiempo libre." alt="" coords="471,5,629,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="663,21,630,21,630,15,663,15"/>
+<area shape="rect" id="Node000003" href="$classSystem.html#aeb24369b2d5f490e75a05a382dcdab2f" title="Gestiona la opción seleccionada por el usuario." alt="" coords="256,5,423,31"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="457,21,423,21,423,15,457,15"/>
+<area shape="rect" id="Node000004" href="$classSystem.html#afa39feb75f96798930f4bfb48205f40b" title="Ejecuta el bucle principal del sistema." alt="" coords="108,5,208,31"/>
+<area shape="poly" id="edge3_Node000003_Node000004" title=" " alt="" coords="243,21,208,21,208,15,243,15"/>
+<area shape="rect" id="Node000005" href="$main_8cpp.html#ae66f6b31b5ad750f1fe042a706a4e3d4" title=" " alt="" coords="5,5,60,31"/>
+<area shape="poly" id="edge4_Node000004_Node000005" title=" " alt="" coords="94,21,60,21,60,15,94,15"/>
+</map>

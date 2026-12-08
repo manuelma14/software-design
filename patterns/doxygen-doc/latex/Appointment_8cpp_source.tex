@@ -1,0 +1,34 @@
+\doxysection{Appointment.\+cpp}
+\hypertarget{Appointment_8cpp_source}{}\label{Appointment_8cpp_source}\index{notused/Appointment.cpp@{notused/Appointment.cpp}}
+\mbox{\hyperlink{Appointment_8cpp}{Go to the documentation of this file.}}
+\begin{DoxyCode}{0}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00001}00001\ \textcolor{preprocessor}{\#include\ "{}\mbox{\hyperlink{Appointment_8h}{Appointment.h}}"{}}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00002}00002\ \textcolor{preprocessor}{\#include\ <iostream>}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00003}00003\ }
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00004}00004\ \textcolor{comment}{//\ para\ el\ retorno\ de\ las\ funciones\ que\ deben\ devolver\ una\ cita\ en\ la\ clase\ Paciente}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00005}\mbox{\hyperlink{classAppointment_a6f5ebbe07e02feaab6600c0f6297e694}{00005}}\ \mbox{\hyperlink{classAppointment_a6f5ebbe07e02feaab6600c0f6297e694}{Appointment::Appointment}}()\ \{\ }
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00006}00006\ \ \ \ \ \mbox{\hyperlink{classAppointment_aeeb4ae89eea8dd9b8fc0eec2dbf1549c}{appointmentId}}\ =\ \textcolor{stringliteral}{"{}noID"{}};}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00007}00007\ \ \ \ \ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}\ =\ \{\textcolor{stringliteral}{"{}unknown"{}},\ \textcolor{stringliteral}{"{}00-\/00-\/0000"{}},\ \textcolor{stringliteral}{"{}00:00"{}}\};}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00008}00008\ \ \ \ \ \mbox{\hyperlink{classAppointment_aa24711d79171a830352bca32e47c5a64}{status}}\ =\ \mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aaaf24f3e9f2dfead4337a2d15f87722ece}{scheduled}};}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00009}00009\ \}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00010}00010\ \textcolor{comment}{//\ a\ futuro\ este\ método\ será\ eliminado\ por\ lo\ que\ es\ temporal}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00011}00011\ }
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00012}\mbox{\hyperlink{classAppointment_ab9c47c650353914e6d9199c7bbf276ea}{00012}}\ \mbox{\hyperlink{classAppointment_a6f5ebbe07e02feaab6600c0f6297e694}{Appointment::Appointment}}(std::string\ \textcolor{keywordtype}{id},\ \mbox{\hyperlink{structAppointmentInfo}{AppointmentInfo}}\ info,\ \mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aa}{AppointmentStatus}}\ status)}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00013}00013\ \ \ \ \ :\ appointmentId(id),\ info(info),\ status(status)\ \{}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00014}00014\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Cita\ creada\ con\ ID:\ "{}}\ <<\ \textcolor{keywordtype}{id}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00015}00015\ \}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00016}00016\ }
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00017}\mbox{\hyperlink{classAppointment_a8eb6957b744e52467560b0fa0a8e81a5}{00017}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAppointment_a8eb6957b744e52467560b0fa0a8e81a5}{Appointment::showId}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00018}00018\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}ID\ de\ la\ cita:\ "{}}\ <<\ \mbox{\hyperlink{classAppointment_aeeb4ae89eea8dd9b8fc0eec2dbf1549c}{appointmentId}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00019}00019\ \ \ \ \ \textcolor{comment}{//\ getID();}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00020}00020\ \}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00021}00021\ }
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00022}\mbox{\hyperlink{classAppointment_acf9b4db93d4a29aceb5092d720ad4ba4}{00022}}\ \textcolor{keywordtype}{void}\ \mbox{\hyperlink{classAppointment_acf9b4db93d4a29aceb5092d720ad4ba4}{Appointment::showInfo}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00023}00023\ \ \ \ \ std::cout\ <<\ \textcolor{stringliteral}{"{}Lugar:\ "{}}\ <<\ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}.\mbox{\hyperlink{structAppointmentInfo_a7aa3bdb04c60cd45dbee5e667f45e22c}{place}}\ <<\ \textcolor{stringliteral}{"{},\ Fecha:\ "{}}\ <<\ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}.\mbox{\hyperlink{structAppointmentInfo_a2d410756fe23cf8a7acc491a93e88374}{date}}\ <<\ \textcolor{stringliteral}{"{},\ Hora:\ "{}}\ <<\ \mbox{\hyperlink{classAppointment_ad1ca5ae92e1def6903e9692fd7ef3056}{info}}.\mbox{\hyperlink{structAppointmentInfo_a9ac1dbfb1e2b37c6141d3c11a6d4a4fc}{time}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)n"{}};}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00024}00024\ \}}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00025}00025\ }
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00026}\mbox{\hyperlink{classAppointment_a593c84ebcba95741bde205ff3eab8891}{00026}}\ \mbox{\hyperlink{Appointment_8h_ad2ef5a2f66b07c7fd2ba5fef9d24a1aa}{AppointmentStatus}}\ \mbox{\hyperlink{classAppointment_a593c84ebcba95741bde205ff3eab8891}{Appointment::getStatus}}()\ \{}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00027}00027\ \ \ \ \ \textcolor{keywordflow}{return}\ \mbox{\hyperlink{classAppointment_aa24711d79171a830352bca32e47c5a64}{status}};}
+\DoxyCodeLine{\Hypertarget{Appointment_8cpp_source_l00028}00028\ \}}
+
+\end{DoxyCode}

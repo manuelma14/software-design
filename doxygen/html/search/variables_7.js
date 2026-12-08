@@ -1,0 +1,8 @@
+var searchData=
+[
+  ['name_0',['name',['../classAssistantRobot.html#a36312642ea369823297f37006fc5705a',1,'AssistantRobot::name'],['../structContactData.html#ab5decaede6e6eb52efd0256be94cb324',1,'ContactData::name']]],
+  ['neko_1',['neko',['../classSystem.html#a70327af4470d2cc030056142823617c6',1,'System']]],
+  ['nevado_2',['nevado',['../classSystem.html#ae4fbb48fb8cc2f9f8336cfe5ac7079a0',1,'System']]],
+  ['notificationid_3',['notificationId',['../classNotificationSystem.html#a3d82331e7b55871e454f681831b83e2d',1,'NotificationSystem']]],
+  ['notifications_4',['notifications',['../classAppointment.html#a6373aac65362478ca2fce239183c5e60',1,'Appointment']]]
+];

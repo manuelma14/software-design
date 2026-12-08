@@ -1,0 +1,45 @@
+\doxysection{Assistant\+Robot.\+cpp File Reference}
+\hypertarget{AssistantRobot_8cpp}{}\label{AssistantRobot_8cpp}\index{AssistantRobot.cpp@{AssistantRobot.cpp}}
+{\ttfamily \#include "{}Assistant\+Robot.\+h"{}}\newline
+{\ttfamily \#include $<$iostream$>$}\newline
+{\ttfamily \#include $<$thread$>$}\newline
+{\ttfamily \#include $<$chrono$>$}\newline
+Include dependency graph for Assistant\+Robot.\+cpp\+:\nopagebreak
+\begin{figure}[H]
+\begin{center}
+\leavevmode
+\includegraphics[width=350pt]{AssistantRobot_8cpp__incl}
+\end{center}
+\end{figure}
+\doxysubsubsection*{Functions}
+\begin{DoxyCompactItemize}
+\item 
+std\+::ostream \& \mbox{\hyperlink{AssistantRobot_8cpp_af5d3516a7d216d272888bfd8e28e0572}{operator$<$$<$}} (std\+::ostream \&output, const \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \&robot)
+\end{DoxyCompactItemize}
+
+
+\doxysubsection{Function Documentation}
+\Hypertarget{AssistantRobot_8cpp_af5d3516a7d216d272888bfd8e28e0572}\label{AssistantRobot_8cpp_af5d3516a7d216d272888bfd8e28e0572} 
+\index{AssistantRobot.cpp@{AssistantRobot.cpp}!operator$<$$<$@{operator$<$$<$}}
+\index{operator$<$$<$@{operator$<$$<$}!AssistantRobot.cpp@{AssistantRobot.cpp}}
+\doxysubsubsection{\texorpdfstring{operator$<$$<$()}{operator<<()}}
+{\footnotesize\ttfamily std\+::ostream \& operator$<$$<$ (\begin{DoxyParamCaption}\item[{std\+::ostream \&}]{output,  }\item[{const \mbox{\hyperlink{classAssistantRobot}{Assistant\+Robot}} \&}]{robot }\end{DoxyParamCaption})}
+
+
+
+Definition at line \mbox{\hyperlink{AssistantRobot_8cpp_source_l00075}{75}} of file \mbox{\hyperlink{AssistantRobot_8cpp_source}{Assistant\+Robot.\+cpp}}.
+
+
+\begin{DoxyCode}{0}
+\DoxyCodeLine{00075\ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \ \{}
+\DoxyCodeLine{00076\ \ \ \ \ \textcolor{comment}{//\ Calculamos\ el\ tiempo\ transcurrido\ desde\ la\ última\ actividad}}
+\DoxyCodeLine{00077\ \ \ \ \ \textcolor{keyword}{auto}\ now\ =\ std::chrono::steady\_clock::now();}
+\DoxyCodeLine{00078\ \ \ \ \ \textcolor{keyword}{auto}\ elapsed\ =\ std::chrono::duration\_cast<std::chrono::seconds>(now\ -\/\ robot.\mbox{\hyperlink{classAssistantRobot_a80ca054ba07e76dd57cae93cf8e858a0}{activity}}).count();}
+\DoxyCodeLine{00079\ \ \ \ \ output\ <<\ \textcolor{stringliteral}{"{}Nombre:\ "{}}\ <<\ robot.\mbox{\hyperlink{classAssistantRobot_a36312642ea369823297f37006fc5705a}{name}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)t\ -\/\ ID:\ "{}}\ <<\ robot.\mbox{\hyperlink{classAssistantRobot_ad1a2478839344fe5357f17d8a53206fe}{id}}\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)t\ -\/\ Estado:\ "{}}\ <<\ robot.\mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}};}
+\DoxyCodeLine{00080\ \ \ \ \ \textcolor{keywordflow}{if}(robot.\mbox{\hyperlink{classAssistantRobot_ae4da37510c3cf7edb09541914c7c4e11}{status}}\ ==\ \textcolor{stringliteral}{"{}available"{}})\{\ }
+\DoxyCodeLine{00081\ \ \ \ \ \ \ \ \ output\ <<\ \textcolor{stringliteral}{"{}\(\backslash\)t\ -\/\ Tiempo\ libre:\ "{}}\ <<\ elapsed\ <<\ \textcolor{stringliteral}{"{}\ s"{}};}
+\DoxyCodeLine{00082\ \ \ \ \ \}}
+\DoxyCodeLine{00083\ \ \ \ \ \textcolor{keywordflow}{return}\ output;}
+\DoxyCodeLine{00084\ \}}
+
+\end{DoxyCode}
